@@ -1,0 +1,29 @@
+{
+  "name": "atlas-ocoro-backend",
+  "version": "1.0.0",
+  "description": "API de la plataforma Atlas Ocoro · Southwinds: autenticación, permisos por rol, colecciones, archivos, conjuntos de datos y tiempo real.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=../.env src/server.js",
+    "start": "node --env-file-if-exists=../.env src/server.js",
+    "db:migrar": "node --env-file-if-exists=../.env scripts/migrar.js",
+    "db:sembrar": "node --env-file-if-exists=../.env scripts/sembrar.js",
+    "db:reiniciar": "node --env-file-if-exists=../.env scripts/migrar.js --reiniciar && node --env-file-if-exists=../.env scripts/sembrar.js",
+    "usuario:crear": "node --env-file-if-exists=../.env scripts/crear-usuario.js",
+    "build:frontend": "node scripts/empaquetar-frontend.js",
+    "test": "node --env-file-if-exists=../.env --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "express": "^5.1.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0",
+    "pg": "^8.13.1"
+  }
+}

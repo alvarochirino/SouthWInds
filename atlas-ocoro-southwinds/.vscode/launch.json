@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Backend (API + frontend)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/backend",
+      "runtimeArgs": ["--env-file-if-exists=../.env", "--watch"],
+      "program": "${workspaceFolder}/backend/src/server.js",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"]
+    },
+    {
+      "name": "Frontend en Chrome (http://localhost:3000)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:3000",
+      "webRoot": "${workspaceFolder}/frontend"
+    },
+    {
+      "name": "Pruebas de la API",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/backend",
+      "runtimeArgs": ["--env-file-if-exists=../.env", "--test", "test/api.test.js"],
+      "console": "integratedTerminal"
+    }
+  ],
+  "compounds": [
+    { "name": "Plataforma completa", "configurations": ["Backend (API + frontend)", "Frontend en Chrome (http://localhost:3000)"] }
+  ]
+}

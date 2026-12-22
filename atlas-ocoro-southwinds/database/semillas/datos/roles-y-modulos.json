@@ -1,0 +1,407 @@
+[
+ {
+  "codigo": "admin",
+  "nombre": "Administrador general",
+  "insignia": "Administrador general",
+  "clase_css": "rb-admin",
+  "descripcion": "Todo el sistema, usuarios y marca",
+  "elige_proyecto": true,
+  "solo_lectura_total": false,
+  "modulos": [
+   {
+    "modulo": "portal",
+    "etiqueta": "Portal de módulos",
+    "grupo": "Dirección",
+    "orden": 1,
+    "acceso": "E"
+   },
+   {
+    "modulo": "resumen",
+    "etiqueta": "Resumen",
+    "grupo": "Dirección",
+    "orden": 2,
+    "acceso": "E"
+   },
+   {
+    "modulo": "imagenes",
+    "etiqueta": "Imágenes del sistema",
+    "grupo": "Dirección",
+    "orden": 3,
+    "acceso": "E"
+   },
+   {
+    "modulo": "usuarios",
+    "etiqueta": "Usuarios y permisos",
+    "grupo": "Dirección",
+    "orden": 4,
+    "acceso": "E"
+   },
+   {
+    "modulo": "residentes",
+    "etiqueta": "App de residentes",
+    "grupo": "Dirección",
+    "orden": 5,
+    "acceso": "E"
+   },
+   {
+    "modulo": "comercial",
+    "etiqueta": "Comercialización",
+    "grupo": "Comercial",
+    "orden": 6,
+    "acceso": "E"
+   },
+   {
+    "modulo": "alquiler",
+    "etiqueta": "Alquileres vacacionales",
+    "grupo": "Comercial",
+    "orden": 7,
+    "acceso": "E"
+   },
+   {
+    "modulo": "geohabitat",
+    "etiqueta": "Visor de avance GEOHABITAT",
+    "grupo": "Seguimiento de obra",
+    "orden": 8,
+    "acceso": "E"
+   },
+   {
+    "modulo": "obras",
+    "etiqueta": "Obras y unidades",
+    "grupo": "Seguimiento de obra",
+    "orden": 9,
+    "acceso": "E"
+   },
+   {
+    "modulo": "gestionobras",
+    "etiqueta": "Gestión de obras GEOHABITAD",
+    "grupo": "Seguimiento de obra",
+    "orden": 10,
+    "acceso": "E"
+   },
+   {
+    "modulo": "dataroom",
+    "etiqueta": "Data Room",
+    "grupo": "Seguimiento de obra",
+    "orden": 11,
+    "acceso": "E"
+   },
+   {
+    "modulo": "urbano",
+    "etiqueta": "Análisis urbano–construcción",
+    "grupo": "Análisis urbano",
+    "orden": 12,
+    "acceso": "E"
+   },
+   {
+    "modulo": "poa",
+    "etiqueta": "POA 2027 · Presupuesto",
+    "grupo": "Finanzas",
+    "orden": 13,
+    "acceso": "E"
+   },
+   {
+    "modulo": "finanzas",
+    "etiqueta": "Administración financiera",
+    "grupo": "Finanzas",
+    "orden": 14,
+    "acceso": "E"
+   },
+   {
+    "modulo": "conta",
+    "etiqueta": "Contabilidad",
+    "grupo": "Finanzas",
+    "orden": 15,
+    "acceso": "E"
+   },
+   {
+    "modulo": "energia",
+    "etiqueta": "Energía solar",
+    "grupo": "Servicios urbanos",
+    "orden": 16,
+    "acceso": "E"
+   },
+   {
+    "modulo": "agua",
+    "etiqueta": "Agua y desalinización",
+    "grupo": "Servicios urbanos",
+    "orden": 17,
+    "acceso": "E"
+   },
+   {
+    "modulo": "mrv",
+    "etiqueta": "MRV de carbono",
+    "grupo": "Servicios urbanos",
+    "orden": 18,
+    "acceso": "E"
+   },
+   {
+    "modulo": "respaldos",
+    "etiqueta": "Finanzas climáticas y agua",
+    "grupo": "Respaldos climáticos",
+    "orden": 19,
+    "acceso": "E"
+   }
+  ]
+ },
+ {
+  "codigo": "operativo",
+  "nombre": "Administrador operativo",
+  "insignia": "Administrador operativo",
+  "clase_css": "rb-op",
+  "descripcion": "Seguimiento de obra, análisis urbano, servicios y respaldos climáticos",
+  "elige_proyecto": true,
+  "solo_lectura_total": false,
+  "modulos": [
+   {
+    "modulo": "portal",
+    "etiqueta": "Portal de módulos",
+    "grupo": "Dirección",
+    "orden": 1,
+    "acceso": "E"
+   },
+   {
+    "modulo": "resumen",
+    "etiqueta": "Resumen",
+    "grupo": "Dirección",
+    "orden": 2,
+    "acceso": "E"
+   },
+   {
+    "modulo": "poa",
+    "etiqueta": "POA 2027 · Presupuesto",
+    "grupo": "Dirección",
+    "orden": 3,
+    "acceso": "E"
+   },
+   {
+    "modulo": "residentes",
+    "etiqueta": "App de residentes",
+    "grupo": "Dirección",
+    "orden": 4,
+    "acceso": "E"
+   },
+   {
+    "modulo": "geohabitat",
+    "etiqueta": "Visor de avance GEOHABITAT",
+    "grupo": "Seguimiento de obra",
+    "orden": 5,
+    "acceso": "E"
+   },
+   {
+    "modulo": "obras",
+    "etiqueta": "Obras y unidades",
+    "grupo": "Seguimiento de obra",
+    "orden": 6,
+    "acceso": "E"
+   },
+   {
+    "modulo": "gestionobras",
+    "etiqueta": "Gestión de obras GEOHABITAD",
+    "grupo": "Seguimiento de obra",
+    "orden": 7,
+    "acceso": "E"
+   },
+   {
+    "modulo": "dataroom",
+    "etiqueta": "Data Room",
+    "grupo": "Seguimiento de obra",
+    "orden": 8,
+    "acceso": "E"
+   },
+   {
+    "modulo": "urbano",
+    "etiqueta": "Análisis urbano–construcción",
+    "grupo": "Análisis urbano",
+    "orden": 9,
+    "acceso": "E"
+   },
+   {
+    "modulo": "energia",
+    "etiqueta": "Energía solar",
+    "grupo": "Servicios urbanos",
+    "orden": 10,
+    "acceso": "E"
+   },
+   {
+    "modulo": "agua",
+    "etiqueta": "Agua y desalinización",
+    "grupo": "Servicios urbanos",
+    "orden": 11,
+    "acceso": "E"
+   },
+   {
+    "modulo": "mrv",
+    "etiqueta": "MRV de carbono",
+    "grupo": "Servicios urbanos",
+    "orden": 12,
+    "acceso": "E"
+   },
+   {
+    "modulo": "respaldos",
+    "etiqueta": "Finanzas climáticas y agua",
+    "grupo": "Respaldos climáticos",
+    "orden": 13,
+    "acceso": "E"
+   },
+   {
+    "modulo": "comercial",
+    "etiqueta": "Comercialización",
+    "grupo": "Comercial · consulta",
+    "orden": 14,
+    "acceso": "L"
+   },
+   {
+    "modulo": "alquiler",
+    "etiqueta": "Alquileres vacacionales",
+    "grupo": "Comercial · consulta",
+    "orden": 15,
+    "acceso": "L"
+   }
+  ]
+ },
+ {
+  "codigo": "tecnico",
+  "nombre": "Consultor técnico",
+  "insignia": "Consultor técnico",
+  "clase_css": "rb-tec",
+  "descripcion": "Análisis urbano–construcción y verificación de parámetros",
+  "elige_proyecto": false,
+  "solo_lectura_total": false,
+  "modulos": [
+   {
+    "modulo": "portal",
+    "etiqueta": "Portal de módulos",
+    "grupo": "Inicio",
+    "orden": 1,
+    "acceso": "E"
+   },
+   {
+    "modulo": "urbano",
+    "etiqueta": "Análisis urbano–construcción",
+    "grupo": "Análisis urbano",
+    "orden": 2,
+    "acceso": "E"
+   },
+   {
+    "modulo": "geohabitat",
+    "etiqueta": "Visor de avance GEOHABITAT",
+    "grupo": "Seguimiento de obra",
+    "orden": 3,
+    "acceso": "L"
+   },
+   {
+    "modulo": "dataroom",
+    "etiqueta": "Data Room",
+    "grupo": "Seguimiento de obra",
+    "orden": 4,
+    "acceso": "L"
+   }
+  ]
+ },
+ {
+  "codigo": "inversor",
+  "nombre": "Inversor · banco",
+  "insignia": "Inversor · banco",
+  "clase_css": "rb-inv",
+  "descripcion": "Lectura de avance, finanzas y preparación climática",
+  "elige_proyecto": false,
+  "solo_lectura_total": true,
+  "modulos": [
+   {
+    "modulo": "portal",
+    "etiqueta": "Portal de módulos",
+    "grupo": "Inicio",
+    "orden": 1,
+    "acceso": "L"
+   },
+   {
+    "modulo": "resumen",
+    "etiqueta": "Resumen",
+    "grupo": "Inicio",
+    "orden": 2,
+    "acceso": "L"
+   },
+   {
+    "modulo": "geohabitat",
+    "etiqueta": "Visor de avance GEOHABITAT",
+    "grupo": "Seguimiento de obra",
+    "orden": 3,
+    "acceso": "L"
+   },
+   {
+    "modulo": "poa",
+    "etiqueta": "POA 2027 · Presupuesto",
+    "grupo": "Finanzas",
+    "orden": 4,
+    "acceso": "L"
+   },
+   {
+    "modulo": "finanzas",
+    "etiqueta": "Administración financiera",
+    "grupo": "Finanzas",
+    "orden": 5,
+    "acceso": "L"
+   },
+   {
+    "modulo": "respaldos",
+    "etiqueta": "Finanzas climáticas y agua",
+    "grupo": "Respaldos climáticos",
+    "orden": 6,
+    "acceso": "L"
+   }
+  ]
+ },
+ {
+  "codigo": "prop",
+  "nombre": "Propietario",
+  "insignia": "Propietario",
+  "clase_css": "rb-prop",
+  "descripcion": "Su unidad, pagos, consumos y alquiler",
+  "elige_proyecto": false,
+  "solo_lectura_total": false,
+  "modulos": [
+   {
+    "modulo": "portal",
+    "etiqueta": "Portal",
+    "grupo": "Inicio",
+    "orden": 1,
+    "acceso": "E"
+   },
+   {
+    "modulo": "mi",
+    "etiqueta": "Mi unidad",
+    "grupo": "Mi propiedad",
+    "orden": 2,
+    "acceso": "E"
+   },
+   {
+    "modulo": "cuenta",
+    "etiqueta": "Estado de cuenta",
+    "grupo": "Mi propiedad",
+    "orden": 3,
+    "acceso": "E"
+   },
+   {
+    "modulo": "consumos",
+    "etiqueta": "Mis consumos",
+    "grupo": "Mi propiedad",
+    "orden": 4,
+    "acceso": "E"
+   },
+   {
+    "modulo": "renta",
+    "etiqueta": "Mi alquiler",
+    "grupo": "Mi propiedad",
+    "orden": 5,
+    "acceso": "E"
+   },
+   {
+    "modulo": "servicios",
+    "etiqueta": "Servicios",
+    "grupo": "Mi propiedad",
+    "orden": 6,
+    "acceso": "E"
+   }
+  ]
+ }
+]

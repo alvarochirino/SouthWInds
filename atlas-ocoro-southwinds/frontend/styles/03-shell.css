@@ -1,0 +1,18 @@
+/* ===== Imágenes ===== */
+.hero{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0E2433;position:relative}
+.hero svg{display:block;width:100%;height:100%}
+.ph{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:16/9}
+#loginPic svg,#loginPic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .cap{position:absolute;left:0;right:0;bottom:0;padding:48px 18px 14px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.4);background:linear-gradient(180deg,transparent,rgba(8,20,30,.6))}
+.hero .cap h3{color:#fff;font-size:clamp(18px,2.4vw,26px)}
+.gallery{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px}
+.gallery button{all:unset;cursor:pointer;flex:0 0 150px;border-radius:8px;overflow:hidden;border:2px solid transparent}
+.gallery button[aria-pressed="true"]{border-color:var(--sea)}
+.gallery button svg{display:block;width:100%;height:auto}
+.gallery span{display:block;font-size:12px;padding:4px 6px;background:var(--surface)}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card svg{display:block;width:100%;height:auto}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .price{font:800 20px var(--f-display)}
+

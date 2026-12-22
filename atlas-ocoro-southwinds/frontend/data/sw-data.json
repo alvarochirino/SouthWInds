@@ -1,0 +1,8096 @@
+{
+ "meta": {
+  "proyecto": "Southwinds Health & Wellness Integrated Development",
+  "ubicacion": "Sarteneja · Distrito de Corozal · Belice",
+  "modo": "demo",
+  "periodo": "Año operativo tipo (ene–dic)",
+  "corte": "2026-09-29",
+  "estado_real": "Al 29-09-2026 el proyecto está en preinversión (viabilidad, aprobaciones y financiamiento; crédito puente de US$150 M en gestión). No hay obra ni operación: las cifras de avance, ventas y servicios de este visor son de demostración y deben reemplazarse con datos verificados.",
+  "nota_numeracion": "Numeración de distritos según el análisis volumétrico técnico. El material de marca usa otro orden (p. ej. 03 Eco Villages, 08 Golf); conviene unificarla.",
+  "tope_llaves": 1500,
+  "actualizado": "2026-09-29",
+  "dataroom_url": "https://claude.ai/artifact/7jCXoC6Cvkp2Qf4n9p8M6k",
+  "drive_root": "https://drive.google.com/drive/folders/1nVqECTkpD0TxmOH287i0b0fIYtDgRrb8",
+  "dataroom_sync": "2026-09-29T22:45:00Z",
+  "version_visor": "3 · final"
+ },
+ "ciclo": [
+  "Datos territoriales",
+  "Diagnóstico",
+  "Identificación de déficits",
+  "Análisis de riesgos",
+  "Priorización",
+  "Proyecto",
+  "Viabilidad",
+  "Financiamiento",
+  "Licitación",
+  "Ejecución",
+  "Operación",
+  "Conservación",
+  "Evaluación",
+  "Nueva medición"
+ ],
+ "variables": [
+  {
+   "id": "V1",
+   "nombre": "Planificación urbana integrada"
+  },
+  {
+   "id": "V2",
+   "nombre": "Movilidad y estructura urbana"
+  },
+  {
+   "id": "V3",
+   "nombre": "Resiliencia urbana y ambiental"
+  },
+  {
+   "id": "V4",
+   "nombre": "Gobernanza, innovación institucional e inversión social"
+  }
+ ],
+ "infra": [
+  {
+   "id": "vias",
+   "nombre": "Vías y movilidad"
+  },
+  {
+   "id": "agua",
+   "nombre": "Agua potable (ósmosis inversa)"
+  },
+  {
+   "id": "saneamiento",
+   "nombre": "Aguas grises y saneamiento"
+  },
+  {
+   "id": "energia",
+   "nombre": "Energía y red inteligente"
+  },
+  {
+   "id": "residuos",
+   "nombre": "Residuos y reciclaje"
+  },
+  {
+   "id": "telecom",
+   "nombre": "Telecomunicaciones"
+  },
+  {
+   "id": "canales",
+   "nombre": "Canales, muelles y marina"
+  },
+  {
+   "id": "edificacion",
+   "nombre": "Edificación y equipamientos"
+  }
+ ],
+ "finanzas": {
+  "moneda": "US$ M",
+  "programa_total": 1200,
+  "nota": "Presupuestos de D1 (US$290 M) y D7 (US$40 M) según documentos del proyecto; el resto es reparto de demostración del programa de US$1.200 M.",
+  "reparto_infra": {
+   "vias": 14,
+   "agua": 8,
+   "saneamiento": 8,
+   "energia": 10,
+   "residuos": 3,
+   "telecom": 3,
+   "canales": 12,
+   "edificacion": 42
+  },
+  "paquetes": [
+   {
+    "id": "P1",
+    "monto": 150,
+    "fuente": "Crédito puente",
+    "estado": "En gestión"
+   },
+   {
+    "id": "P2",
+    "monto": 150,
+    "fuente": "Paquete de inversión privada",
+    "estado": "Por estructurar"
+   },
+   {
+    "id": "P3",
+    "monto": 150,
+    "fuente": "Paquete de inversión privada",
+    "estado": "Por estructurar"
+   },
+   {
+    "id": "P4",
+    "monto": 150,
+    "fuente": "Paquete de inversión privada",
+    "estado": "Por estructurar"
+   },
+   {
+    "id": "P5",
+    "monto": 150,
+    "fuente": "Paquete de inversión privada",
+    "estado": "Por estructurar"
+   },
+   {
+    "id": "P6",
+    "monto": 150,
+    "fuente": "Paquete de inversión privada",
+    "estado": "Por estructurar"
+   },
+   {
+    "id": "P7",
+    "monto": 150,
+    "fuente": "Paquete de inversión privada",
+    "estado": "Por estructurar"
+   },
+   {
+    "id": "P8",
+    "monto": 150,
+    "fuente": "Paquete de inversión privada",
+    "estado": "Por estructurar"
+   }
+  ],
+  "desembolso_plan": [
+   18,
+   20,
+   24,
+   28,
+   30,
+   32,
+   34,
+   34,
+   32,
+   30,
+   26,
+   22
+  ],
+  "desembolso_real": [
+   15,
+   19,
+   22,
+   27,
+   29,
+   28,
+   33,
+   31,
+   26,
+   0,
+   0,
+   0
+  ],
+  "tasa_pct": 9,
+  "plazo_anios": 10,
+  "poliza_pct": 10,
+  "margen_noi_pct": 35
+ },
+ "meses": [
+  "Ene",
+  "Feb",
+  "Mar",
+  "Abr",
+  "May",
+  "Jun",
+  "Jul",
+  "Ago",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dic"
+ ],
+ "distritos": [
+  {
+   "id": "D1",
+   "nombre": "Verobel · Salud y Bienestar",
+   "corto": "Verobel",
+   "entidad": "Verobel",
+   "area_ac": 112.2,
+   "referencia": "45,4 ha (plataforma de salud y bienestar); obra directa US$290 M; 360 llaves de salud",
+   "paquetes": "P1–P4",
+   "modelo": [
+    "Hotel de salud y rejuvenecimiento",
+    "Clínica wellness",
+    "Residencias wellness",
+    "Programas de estancia"
+   ],
+   "etapa": 11,
+   "fisico": 78,
+   "programado": 80,
+   "financiero": 74,
+   "presupuesto_musd": 290,
+   "infra": {
+    "vias": 91,
+    "agua": 89,
+    "saneamiento": 86,
+    "energia": 86,
+    "residuos": 79,
+    "telecom": 86,
+    "canales": 80,
+    "edificacion": 64
+   },
+   "geo": {
+    "V1": 86,
+    "V2": 79,
+    "V3": 83,
+    "V4": 81
+   },
+   "ventas": {
+    "unidades": 140,
+    "precio_kusd": 680,
+    "reservadas": 14,
+    "mensual": [
+     10,
+     4,
+     7,
+     10,
+     7,
+     3,
+     7,
+     4,
+     5,
+     4,
+     7,
+     5
+    ],
+    "ingresos_musd": [
+     6.88,
+     2.91,
+     4.38,
+     6.9,
+     4.93,
+     1.89,
+     5.06,
+     2.77,
+     3.42,
+     2.73,
+     4.76,
+     3.47
+    ]
+   },
+   "hotel": {
+    "llaves": 360,
+    "adr_usd": 520,
+    "ocupacion": [
+     87,
+     87,
+     86,
+     82,
+     69,
+     60,
+     67,
+     67,
+     51,
+     57,
+     70,
+     83
+    ]
+   },
+   "pos": [
+    -88.185,
+    18.334
+   ]
+  },
+  {
+   "id": "D2",
+   "nombre": "Big Island Eco Resort",
+   "corto": "Big Island",
+   "entidad": "Southwinds",
+   "area_ac": 737,
+   "referencia": "737 ac (análisis volumétrico)",
+   "paquetes": "P2–P6",
+   "modelo": [
+    "Eco-resort",
+    "Villas",
+    "Planes vacacionales",
+    "Marina interna"
+   ],
+   "etapa": 10,
+   "fisico": 62,
+   "programado": 59,
+   "financiero": 58,
+   "presupuesto_musd": 260,
+   "infra": {
+    "vias": 72,
+    "agua": 71,
+    "saneamiento": 72,
+    "energia": 78,
+    "residuos": 66,
+    "telecom": 67,
+    "canales": 57,
+    "edificacion": 44
+   },
+   "geo": {
+    "V1": 74,
+    "V2": 67,
+    "V3": 62,
+    "V4": 66
+   },
+   "ventas": {
+    "unidades": 320,
+    "precio_kusd": 540,
+    "reservadas": 29,
+    "mensual": [
+     12,
+     16,
+     21,
+     11,
+     13,
+     11,
+     14,
+     17,
+     9,
+     8,
+     11,
+     12
+    ],
+    "ingresos_musd": [
+     6.44,
+     8.75,
+     11.33,
+     6.05,
+     6.8,
+     6.26,
+     7.16,
+     9.5,
+     4.57,
+     4.14,
+     6.02,
+     6.37
+    ]
+   },
+   "hotel": {
+    "llaves": 400,
+    "adr_usd": 410,
+    "ocupacion": [
+     82,
+     83,
+     85,
+     75,
+     64,
+     58,
+     66,
+     66,
+     51,
+     56,
+     69,
+     82
+    ]
+   },
+   "pos": [
+    -88.203,
+    18.343
+   ]
+  },
+  {
+   "id": "D3",
+   "nombre": "Arcadia Art District",
+   "corto": "Arcadia",
+   "entidad": "Southwinds",
+   "area_ac": 390,
+   "referencia": "390 ac (análisis volumétrico)",
+   "paquetes": "P3–P6",
+   "modelo": [
+    "Distrito de arte y comercio",
+    "Residencias",
+    "Hotel boutique",
+    "Talleres y galerías"
+   ],
+   "etapa": 9,
+   "fisico": 44,
+   "programado": 48,
+   "financiero": 40,
+   "presupuesto_musd": 120,
+   "infra": {
+    "vias": 62,
+    "agua": 47,
+    "saneamiento": 50,
+    "energia": 62,
+    "residuos": 52,
+    "telecom": 50,
+    "canales": 48,
+    "edificacion": 27
+   },
+   "geo": {
+    "V1": 57,
+    "V2": 50,
+    "V3": 48,
+    "V4": 41
+   },
+   "ventas": {
+    "unidades": 260,
+    "precio_kusd": 390,
+    "reservadas": 17,
+    "mensual": [
+     9,
+     8,
+     9,
+     2,
+     8,
+     5,
+     6,
+     4,
+     4,
+     5,
+     5,
+     9
+    ],
+    "ingresos_musd": [
+     3.63,
+     3.14,
+     3.37,
+     0.76,
+     3.03,
+     2.05,
+     2.26,
+     1.65,
+     1.52,
+     2.06,
+     1.95,
+     3.62
+    ]
+   },
+   "hotel": {
+    "llaves": 110,
+    "adr_usd": 290,
+    "ocupacion": [
+     70,
+     70,
+     70,
+     64,
+     53,
+     51,
+     54,
+     53,
+     43,
+     47,
+     56,
+     68
+    ]
+   },
+   "pos": [
+    -88.176,
+    18.322
+   ]
+  },
+  {
+   "id": "D4",
+   "nombre": "Golf Club – Marina",
+   "corto": "Golf–Marina",
+   "entidad": "Southwinds",
+   "area_ac": 303,
+   "referencia": "303 ac (análisis volumétrico)",
+   "paquetes": "P3–P7",
+   "modelo": [
+    "Campo de golf",
+    "Marina",
+    "Villas",
+    "Hotel club"
+   ],
+   "etapa": 10,
+   "fisico": 55,
+   "programado": 62,
+   "financiero": 52,
+   "presupuesto_musd": 180,
+   "infra": {
+    "vias": 73,
+    "agua": 65,
+    "saneamiento": 63,
+    "energia": 71,
+    "residuos": 62,
+    "telecom": 64,
+    "canales": 52,
+    "edificacion": 45
+   },
+   "geo": {
+    "V1": 64,
+    "V2": 54,
+    "V3": 59,
+    "V4": 53
+   },
+   "ventas": {
+    "unidades": 180,
+    "precio_kusd": 820,
+    "reservadas": 15,
+    "mensual": [
+     8,
+     8,
+     6,
+     5,
+     5,
+     8,
+     6,
+     5,
+     3,
+     6,
+     7,
+     12
+    ],
+    "ingresos_musd": [
+     6.58,
+     6.17,
+     5.06,
+     4.15,
+     4.12,
+     6.57,
+     4.56,
+     3.99,
+     2.39,
+     4.61,
+     5.78,
+     9.98
+    ]
+   },
+   "hotel": {
+    "llaves": 250,
+    "adr_usd": 460,
+    "ocupacion": [
+     78,
+     78,
+     78,
+     70,
+     60,
+     55,
+     64,
+     63,
+     46,
+     50,
+     63,
+     76
+    ]
+   },
+   "pos": [
+    -88.196,
+    18.31
+   ]
+  },
+  {
+   "id": "D5",
+   "nombre": "Comunidad Cultural Maya",
+   "corto": "Maya",
+   "entidad": "Southwinds",
+   "area_ac": 292,
+   "referencia": "292 ac (análisis volumétrico)",
+   "paquetes": "P4–P7",
+   "modelo": [
+    "Turismo cultural",
+    "Eco-lodge",
+    "Mercado artesanal",
+    "Vivienda comunitaria"
+   ],
+   "etapa": 8,
+   "fisico": 30,
+   "programado": 24,
+   "financiero": 26,
+   "presupuesto_musd": 60,
+   "infra": {
+    "vias": 45,
+    "agua": 35,
+    "saneamiento": 41,
+    "energia": 40,
+    "residuos": 40,
+    "telecom": 35,
+    "canales": 24,
+    "edificacion": 14
+   },
+   "geo": {
+    "V1": 40,
+    "V2": 36,
+    "V3": 35,
+    "V4": 41
+   },
+   "ventas": {
+    "unidades": 90,
+    "precio_kusd": 160,
+    "reservadas": 8,
+    "mensual": [
+     4,
+     2,
+     1,
+     1,
+     1,
+     2,
+     0,
+     1,
+     2,
+     1,
+     1,
+     3
+    ],
+    "ingresos_musd": [
+     0.59,
+     0.31,
+     0.15,
+     0.15,
+     0.15,
+     0.34,
+     0.0,
+     0.17,
+     0.34,
+     0.16,
+     0.17,
+     0.46
+    ]
+   },
+   "hotel": {
+    "llaves": 60,
+    "adr_usd": 180,
+    "ocupacion": [
+     62,
+     62,
+     61,
+     58,
+     49,
+     45,
+     52,
+     48,
+     40,
+     43,
+     52,
+     65
+    ]
+   },
+   "pos": [
+    -88.214,
+    18.302
+   ]
+  },
+  {
+   "id": "D6",
+   "nombre": "Private Islands",
+   "corto": "Islas",
+   "entidad": "Southwinds",
+   "area_ac": 166,
+   "referencia": "166 ac (informe integral D6)",
+   "paquetes": "P5–P8",
+   "modelo": [
+    "Villas en islas privadas",
+    "Hotel boutique",
+    "Charter náutico",
+    "Planes vacacionales"
+   ],
+   "etapa": 9,
+   "fisico": 36,
+   "programado": 30,
+   "financiero": 34,
+   "presupuesto_musd": 110,
+   "infra": {
+    "vias": 47,
+    "agua": 39,
+    "saneamiento": 46,
+    "energia": 45,
+    "residuos": 41,
+    "telecom": 45,
+    "canales": 37,
+    "edificacion": 21
+   },
+   "geo": {
+    "V1": 47,
+    "V2": 28,
+    "V3": 44,
+    "V4": 40
+   },
+   "ventas": {
+    "unidades": 40,
+    "precio_kusd": 2400,
+    "reservadas": 3,
+    "mensual": [
+     0,
+     1,
+     2,
+     0,
+     0,
+     1,
+     2,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "ingresos_musd": [
+     0.0,
+     2.32,
+     4.56,
+     0.0,
+     0.0,
+     2.45,
+     5.05,
+     2.31,
+     2.38,
+     0.0,
+     2.43,
+     2.28
+    ]
+   },
+   "hotel": {
+    "llaves": 80,
+    "adr_usd": 950,
+    "ocupacion": [
+     69,
+     74,
+     76,
+     67,
+     60,
+     52,
+     58,
+     59,
+     47,
+     50,
+     58,
+     74
+    ]
+   },
+   "pos": [
+    -88.226,
+    18.352
+   ]
+  },
+  {
+   "id": "D7",
+   "nombre": "Hub Turístico y Terminal Aérea · BENEHOR",
+   "corto": "BENEHOR",
+   "entidad": "BENEHOR",
+   "area_ac": 195.27,
+   "referencia": "195,27 ac; obra directa US$40 M; plan maestro 198 lotes y 3 hoteles",
+   "paquetes": "P1–P3",
+   "modelo": [
+    "Terminal aérea y vuelos programados",
+    "Lotes comerciales",
+    "Hoteles de tránsito",
+    "Alquiler de vehículos"
+   ],
+   "etapa": 11,
+   "fisico": 81,
+   "programado": 90,
+   "financiero": 79,
+   "presupuesto_musd": 40,
+   "infra": {
+    "vias": 91,
+    "agua": 87,
+    "saneamiento": 84,
+    "energia": 96,
+    "residuos": 90,
+    "telecom": 92,
+    "canales": 74,
+    "edificacion": 66
+   },
+   "geo": {
+    "V1": 91,
+    "V2": 88,
+    "V3": 87,
+    "V4": 91
+   },
+   "ventas": {
+    "unidades": 198,
+    "precio_kusd": 210,
+    "reservadas": 19,
+    "mensual": [
+     1,
+     15,
+     15,
+     10,
+     13,
+     5,
+     13,
+     9,
+     7,
+     13,
+     6,
+     9
+    ],
+    "ingresos_musd": [
+     0.22,
+     3.0,
+     3.1,
+     2.25,
+     2.77,
+     0.97,
+     2.74,
+     1.78,
+     1.58,
+     2.7,
+     1.17,
+     1.97
+    ]
+   },
+   "hotel": {
+    "llaves": 240,
+    "adr_usd": 210,
+    "ocupacion": [
+     79,
+     82,
+     82,
+     75,
+     63,
+     57,
+     65,
+     62,
+     51,
+     55,
+     63,
+     81
+    ]
+   },
+   "pos": [
+    -88.163,
+    18.346
+   ]
+  },
+  {
+   "id": "D8",
+   "nombre": "Conservación y Energía Renovable",
+   "corto": "Energía",
+   "entidad": "Southwinds",
+   "area_ac": 271,
+   "referencia": "271 ac (informe integral D8)",
+   "paquetes": "P1–P2",
+   "modelo": [
+    "Parque solar y red inteligente",
+    "Venta de energía",
+    "Créditos de carbono",
+    "Conservación marina"
+   ],
+   "etapa": 11,
+   "fisico": 70,
+   "programado": 75,
+   "financiero": 68,
+   "presupuesto_musd": 100,
+   "infra": {
+    "vias": 81,
+    "agua": 82,
+    "saneamiento": 73,
+    "energia": 91,
+    "residuos": 69,
+    "telecom": 79,
+    "canales": 64,
+    "edificacion": 58
+   },
+   "geo": {
+    "V1": 85,
+    "V2": 69,
+    "V3": 74,
+    "V4": 68
+   },
+   "ventas": {
+    "unidades": 0,
+    "precio_kusd": 0,
+    "reservadas": 0,
+    "mensual": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ingresos_musd": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "hotel": {
+    "llaves": 0,
+    "adr_usd": 0,
+    "ocupacion": []
+   },
+   "pos": [
+    -88.158,
+    18.312
+   ]
+  },
+  {
+   "id": "RN",
+   "nombre": "Reserva Natural (UGA-1 a UGA-5)",
+   "corto": "Reserva",
+   "entidad": "Southwinds",
+   "area_ac": 934.1,
+   "referencia": "378 ha en cinco unidades de gestión ambiental",
+   "paquetes": "Transversal",
+   "modelo": [
+    "Conservación",
+    "Senderos y observación",
+    "Monitoreo ambiental",
+    "Carbono azul"
+   ],
+   "etapa": 12,
+   "fisico": 48,
+   "programado": 42,
+   "financiero": 45,
+   "presupuesto_musd": 40,
+   "infra": {
+    "vias": 58,
+    "agua": 60,
+    "saneamiento": 51,
+    "energia": 66,
+    "residuos": 55,
+    "telecom": 57,
+    "canales": 12,
+    "edificacion": 11
+   },
+   "geo": {
+    "V1": 55,
+    "V2": 51,
+    "V3": 49,
+    "V4": 49
+   },
+   "ventas": {
+    "unidades": 0,
+    "precio_kusd": 0,
+    "reservadas": 0,
+    "mensual": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ingresos_musd": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "hotel": {
+    "llaves": 0,
+    "adr_usd": 0,
+    "ocupacion": []
+   },
+   "pos": [
+    -88.19,
+    18.285
+   ]
+  }
+ ],
+ "dataroom": {
+  "tipo": "southwinds-dataroom",
+  "version": 1,
+  "generado": "2026-09-29T22:45:00Z",
+  "corte": "2026-09-29",
+  "drive_root": "https://drive.google.com/drive/folders/1nVqECTkpD0TxmOH287i0b0fIYtDgRrb8",
+  "drive_master_plan": "https://drive.google.com/drive/folders/1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+  "totales": {
+   "documentos": 395,
+   "carpetas_vinculadas": 20,
+   "presupuesto_usd": 1113029385,
+   "alertas_abiertas": 70,
+   "contratos": 0
+  },
+  "paquetes": [
+   {
+    "id": "P1",
+    "anios": "2027–2028",
+    "monto_musd": 150,
+    "estado": "En gestión",
+    "distritos": [
+     "D1",
+     "D8",
+     "GEN"
+    ]
+   },
+   {
+    "id": "P2",
+    "anios": "2028–2029",
+    "monto_musd": 150,
+    "estado": "Por estructurar",
+    "distritos": [
+     "D8",
+     "D1"
+    ]
+   },
+   {
+    "id": "P3",
+    "anios": "2029–2030",
+    "monto_musd": 150,
+    "estado": "Por estructurar",
+    "distritos": [
+     "D1",
+     "D2"
+    ]
+   },
+   {
+    "id": "P4",
+    "anios": "2030–2031",
+    "monto_musd": 150,
+    "estado": "Por estructurar",
+    "distritos": [
+     "D2",
+     "D3"
+    ]
+   },
+   {
+    "id": "P5",
+    "anios": "2031–2032",
+    "monto_musd": 150,
+    "estado": "Por estructurar",
+    "distritos": [
+     "D4",
+     "D5"
+    ]
+   },
+   {
+    "id": "P6",
+    "anios": "2032–2033",
+    "monto_musd": 150,
+    "estado": "Por estructurar",
+    "distritos": [
+     "D6",
+     "D2"
+    ]
+   },
+   {
+    "id": "P7",
+    "anios": "2033–2034",
+    "monto_musd": 150,
+    "estado": "Por estructurar",
+    "distritos": [
+     "D7",
+     "D5"
+    ]
+   },
+   {
+    "id": "P8",
+    "anios": "2034–2035",
+    "monto_musd": 150,
+    "estado": "Por estructurar",
+    "distritos": [
+     "D2",
+     "D3",
+     "RN"
+    ]
+   }
+  ],
+  "distritos": [
+   {
+    "id": "GEN",
+    "nombre": "Plan maestro general y ordenamiento territorial",
+    "entidad": "Southwinds · Verobel · BENEHOR",
+    "drive": "1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+    "indicadores": {},
+    "fuente": "",
+    "paquetes": "",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+      "documentos": 4
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+      "documentos": 3
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+      "documentos": 0
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+      "documentos": 0
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 7,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 7
+    },
+    "obras": {
+     "partidas": 0,
+     "presupuesto_usd": 0,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 0,
+     "avance_pct": 0,
+     "duracion_meses": 0
+    },
+    "alertas_abiertas": [
+     {
+      "prioridad": "Alta",
+      "texto": "Cupo hotelero: la suma de llaves de los distritos (≈ 4.270) supera el tope de 1.500 comprometido ante el NEAC; hay que repartir el cupo antes de cerrar programas."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Numeración de distritos: el material de marca usa otro orden (03 Eco Villages, 08 Golf) que el análisis técnico."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Carpetas 0–3 de los distritos 6, 7 y 8 no son visibles en Drive; los documentos del ZIP apuntan a la carpeta del distrito."
+     }
+    ],
+    "contratos": []
+   },
+   {
+    "id": "D1",
+    "nombre": "Centro exclusivo de salud y rejuvenecimiento",
+    "entidad": "Verobel",
+    "drive": "1s4ctG65ATAnXIU9WFjdc6H-_HrNsg_32",
+    "indicadores": {
+     "area_ac": 112.2,
+     "area_ha": 45.4,
+     "construida_m2": 120140,
+     "huella_m2": 47162,
+     "fos": 0.1,
+     "fot": 0.26,
+     "llaves": 360,
+     "viviendas": 336,
+     "agua_m3d": 500,
+     "aguas_res_m3d": 430,
+     "energia_gwh": 30,
+     "pico_mw": 5.4,
+     "fv_mwp": 7,
+     "capex_musd": 290
+    },
+    "fuente": "Southwinds H&W — Programa, índices y volumetría (45,4 ha), 24-09-2026",
+    "paquetes": "P1–P3",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": "https://drive.google.com/drive/folders/1V5jzY_4NGQLZ-TtWEbnIonb1rnxLvOdm",
+      "drive_padre": "https://drive.google.com/drive/folders/1s4ctG65ATAnXIU9WFjdc6H-_HrNsg_32",
+      "documentos": 1
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": "https://drive.google.com/drive/folders/1rpu9Li1daXTi-UusOXamUze53rRHfl88",
+      "drive_padre": "https://drive.google.com/drive/folders/1s4ctG65ATAnXIU9WFjdc6H-_HrNsg_32",
+      "documentos": 1
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": "https://drive.google.com/drive/folders/1-o_L7md221-eJt_T1bRu41xYhEUqDxw3",
+      "drive_padre": "https://drive.google.com/drive/folders/1s4ctG65ATAnXIU9WFjdc6H-_HrNsg_32",
+      "documentos": 0
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": "https://drive.google.com/drive/folders/1b_LLVyjB-yOrgX5sPra9j6FncWLFgMNi",
+      "drive_padre": "https://drive.google.com/drive/folders/1s4ctG65ATAnXIU9WFjdc6H-_HrNsg_32",
+      "documentos": 78
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1s4ctG65ATAnXIU9WFjdc6H-_HrNsg_32",
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1s4ctG65ATAnXIU9WFjdc6H-_HrNsg_32",
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1s4ctG65ATAnXIU9WFjdc6H-_HrNsg_32",
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1s4ctG65ATAnXIU9WFjdc6H-_HrNsg_32",
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 80,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 80
+    },
+    "obras": {
+     "partidas": 0,
+     "presupuesto_usd": 0,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 0,
+     "avance_pct": 0,
+     "duracion_meses": 0
+    },
+    "alertas_abiertas": [],
+    "contratos": []
+   },
+   {
+    "id": "D2",
+    "nombre": "Big Island Eco Resort",
+    "entidad": "Southwinds",
+    "drive": "15PUXtf4Ye8iAVW46UCYYKh1nK8m-6Csk",
+    "indicadores": {
+     "area_ac": 737,
+     "area_ha": 298.3,
+     "neto_ac": 529.0,
+     "parcelas": 824,
+     "construida_m2": 389466,
+     "huella_m2": 221639,
+     "fos": 0.074,
+     "fot": 0.131,
+     "llaves": 830,
+     "viviendas": 775,
+     "pob_pico": 6120,
+     "agua_m3d": 2110,
+     "aguas_res_m3d": 1800,
+     "energia_gwh": 60,
+     "pico_mw": 7.0,
+     "fv_mwp": 17,
+     "residuos_td": 7.5,
+     "estacionamiento": 3167
+    },
+    "fuente": "Distrito 2 · Áreas, índices e ingenierías urbanas, 24-09-2026",
+    "paquetes": "P3–P6",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": "https://drive.google.com/drive/folders/1p8U58tCRNTcqmSjLNV9xkTcbjAIl_XM0",
+      "drive_padre": "https://drive.google.com/drive/folders/15PUXtf4Ye8iAVW46UCYYKh1nK8m-6Csk",
+      "documentos": 2
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": "https://drive.google.com/drive/folders/159s2_P3RpGiSFyklt4z1x3mto7RYYoyg",
+      "drive_padre": "https://drive.google.com/drive/folders/15PUXtf4Ye8iAVW46UCYYKh1nK8m-6Csk",
+      "documentos": 4
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": "https://drive.google.com/drive/folders/15W2RCZ6FU7z-rxWZN9m1kItdOtrM4Gel",
+      "drive_padre": "https://drive.google.com/drive/folders/15PUXtf4Ye8iAVW46UCYYKh1nK8m-6Csk",
+      "documentos": 1
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": "https://drive.google.com/drive/folders/1y-oE6ZcLfKS9HcJycavvuHSPNMGRbkL6",
+      "drive_padre": "https://drive.google.com/drive/folders/15PUXtf4Ye8iAVW46UCYYKh1nK8m-6Csk",
+      "documentos": 35
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/15PUXtf4Ye8iAVW46UCYYKh1nK8m-6Csk",
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/15PUXtf4Ye8iAVW46UCYYKh1nK8m-6Csk",
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/15PUXtf4Ye8iAVW46UCYYKh1nK8m-6Csk",
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/15PUXtf4Ye8iAVW46UCYYKh1nK8m-6Csk",
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 42,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 42
+    },
+    "obras": {
+     "partidas": 0,
+     "presupuesto_usd": 0,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 0,
+     "avance_pct": 0,
+     "duracion_meses": 0
+    },
+    "alertas_abiertas": [
+     {
+      "prioridad": "Alta",
+      "texto": "Cupo hotelero: repartir las 1.500 habitaciones entre los distritos, o fijar Big Island en unas 400 a 500 llaves y destinar parte de las parcelas hoteleras a villas de renta."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Bungalows sobre el agua (180 llaves): requieren permiso del DOE y de la CZMAI y las medidas de protección del manatí comprometidas en la EIA: zonas de baja velocidad y observador de fauna marina durante el dragado."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Reserva de Cayo Falso (33,12 ac): confirmar que no se superpone con el norte de Big Island ni con los accesos a las islas privadas."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Vigencia de los planos: las láminas son de abril de 2022 y el cuadro de usos es preliminar. D.101 lista 781 lotes, pero el plano tiene 824 parcelas etiquetadas; hay que confirmar si el loteo sigue vigente."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Poligonal perimetral: faltan los vértices P60 a P71. Con ellos se podrá cerrar el cálculo de los 737 ac, hoy con 719,6 ac con coordenadas y 741 ac medidos en planta."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Parcelas sin clasificar: hay 12 parcelas (4,24 ac) cuya etiqueta no quedó sobre un color de uso."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Relleno y cotas: geotecnia del material de dragado, asentamientos y nivel de piso frente a la marea de tormenta."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Arqueología: el Instituto de Arqueología exige supervisión en los cortes profundos de canales y vías."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Supuestos del programa por confirmar con el cliente: 12 llaves por hectárea hotelera, casas de 280 y 380 m², 2 unidades por lote multifamiliar y 60 % de uso de las viviendas."
+     }
+    ],
+    "contratos": []
+   },
+   {
+    "id": "D3",
+    "nombre": "Arcadia Art District",
+    "entidad": "Southwinds",
+    "drive": "1NifRTYGZb6JZgRk4RTBpYWAfDahCK4_I",
+    "indicadores": {
+     "area_ac": 390,
+     "area_ha": 157.8,
+     "neto_ac": 317.7,
+     "parcelas": 338,
+     "construida_m2": 293934,
+     "fos": 0.094,
+     "fot": 0.186,
+     "llaves": 870,
+     "viviendas": 374,
+     "pob_pico": 7470,
+     "agua_m3d": 2120,
+     "aguas_res_m3d": 1800,
+     "energia_gwh": 66.6,
+     "pico_mw": 7.9,
+     "fv_mwp": 11.4,
+     "residuos_td": 10.7
+    },
+    "fuente": "Distrito 3 · Áreas, índices e ingenierías urbanas, 24-09-2026",
+    "paquetes": "P4–P6",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": "https://drive.google.com/drive/folders/1kiZAIPUYqCbGSu6Vl1RcGBlRh8tMC8NR",
+      "drive_padre": "https://drive.google.com/drive/folders/1NifRTYGZb6JZgRk4RTBpYWAfDahCK4_I",
+      "documentos": 2
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": "https://drive.google.com/drive/folders/17dJ3J9Ik_G7-WBXvwe0BhpKHO4EiIC6O",
+      "drive_padre": "https://drive.google.com/drive/folders/1NifRTYGZb6JZgRk4RTBpYWAfDahCK4_I",
+      "documentos": 2
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": "https://drive.google.com/drive/folders/1q1YXTbQbanZSe74PkhPaHNLphfXsxtKW",
+      "drive_padre": "https://drive.google.com/drive/folders/1NifRTYGZb6JZgRk4RTBpYWAfDahCK4_I",
+      "documentos": 0
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": "https://drive.google.com/drive/folders/1Msg-_tFGAtTmEX_WyTurO_rAYy8PCeb6",
+      "drive_padre": "https://drive.google.com/drive/folders/1NifRTYGZb6JZgRk4RTBpYWAfDahCK4_I",
+      "documentos": 6
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1NifRTYGZb6JZgRk4RTBpYWAfDahCK4_I",
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1NifRTYGZb6JZgRk4RTBpYWAfDahCK4_I",
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1NifRTYGZb6JZgRk4RTBpYWAfDahCK4_I",
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1NifRTYGZb6JZgRk4RTBpYWAfDahCK4_I",
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 10,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 10
+    },
+    "obras": {
+     "partidas": 0,
+     "presupuesto_usd": 0,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 0,
+     "avance_pct": 0,
+     "duracion_meses": 0
+    },
+    "alertas_abiertas": [
+     {
+      "prioridad": "Alta",
+      "texto": "Cupo hotelero: repartirlo entre distritos. Una opción es dejar Arcadia en los 6 resorts (600 llaves) y pasar las 9 parcelas pequeñas a U1 de uso mixto."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Lote mínimo U4: 9 parcelas hoteleras (12,23 ac) miden menos de 2,18 ac. Hay que fusionarlas o reclasificarlas."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "FOS de la ficha U4: la tabla dice 40 % y el esquema 20 %; el Addendum a la EIA declara 20 %. Conviene unificar en 20 %."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Centro de TV (72,05 ac): el programa de 45.000 m² es una propuesta. Falta confirmar el operador (Telemundo en el plano conceptual) y sus necesidades de platós y exteriores."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Musik Island: eventos de 8.000 personas exigen plan de evacuación por una sola vía, servicios temporales y control de ruido hacia las viviendas cercanas."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Relleno y cotas: I.305 indica relleno de 1 a 2 ft con material del canal. Faltan la geotecnia y la verificación de las cotas mínimas de 3 a 7 ft sobre la vía."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Vigencia del loteo: la tabla de D.101 (321 lotes y 14 áreas abiertas, 315,95 ac) no coincide del todo con las 338 etiquetas del plano (317,71 ac)."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Parcelas sin uso: 5 parcelas (2,63 ac)."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Cifras del proyecto ante el DOE: actualizar la energía y los residuos de la EIA, que Arcadia y Big Island casi agotan por sí solas."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Supuestos por confirmar: llaves por hotel, m² por vivienda, apartamentos por lote mixto y programa del Centro de TV (celdas amarillas del Excel)."
+     }
+    ],
+    "contratos": []
+   },
+   {
+    "id": "D4",
+    "nombre": "Golf Club – Marina",
+    "entidad": "Southwinds",
+    "drive": "1Y-153Mm48PXZOcBV4cv6gWSRsU4YZPRr",
+    "indicadores": {
+     "area_ac": 303,
+     "area_ha": 122.6,
+     "neto_ac": 254.4,
+     "parcelas": 25,
+     "construida_m2": 125830,
+     "fos": 0.061,
+     "fot": 0.103,
+     "llaves": 160,
+     "viviendas": 227,
+     "agua_m3d": 543,
+     "aguas_res_m3d": 461,
+     "riego_m3d": 1946,
+     "energia_gwh": 16.3,
+     "pico_mw": 2.1,
+     "fv_mwp": 5.7,
+     "residuos_td": 2.2,
+     "estacionamiento": 811,
+     "capex_musd": 70
+    },
+    "fuente": "Distrito 4 · Áreas, índices e ingenierías urbanas, 25-09-2026",
+    "paquetes": "P5",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": "https://drive.google.com/drive/folders/1tI9G8AOKuSPOHURbI-eQU4iGeaB4X558",
+      "drive_padre": "https://drive.google.com/drive/folders/1Y-153Mm48PXZOcBV4cv6gWSRsU4YZPRr",
+      "documentos": 2
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": "https://drive.google.com/drive/folders/1u-kAZJOL8rTxtRpAa_CnQRWNIq3tzpe8",
+      "drive_padre": "https://drive.google.com/drive/folders/1Y-153Mm48PXZOcBV4cv6gWSRsU4YZPRr",
+      "documentos": 1
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": "https://drive.google.com/drive/folders/1cUDfv5jqtgbhHKnY-3CNtkWnQjLtS249",
+      "drive_padre": "https://drive.google.com/drive/folders/1Y-153Mm48PXZOcBV4cv6gWSRsU4YZPRr",
+      "documentos": 4
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": "https://drive.google.com/drive/folders/1TbjPRiUfeVsGXVouBqUt2FeCjvMEQa7z",
+      "drive_padre": "https://drive.google.com/drive/folders/1Y-153Mm48PXZOcBV4cv6gWSRsU4YZPRr",
+      "documentos": 9
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1Y-153Mm48PXZOcBV4cv6gWSRsU4YZPRr",
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1Y-153Mm48PXZOcBV4cv6gWSRsU4YZPRr",
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1Y-153Mm48PXZOcBV4cv6gWSRsU4YZPRr",
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1Y-153Mm48PXZOcBV4cv6gWSRsU4YZPRr",
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 16,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 16
+    },
+    "obras": {
+     "partidas": 0,
+     "presupuesto_usd": 0,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 0,
+     "avance_pct": 0,
+     "duracion_meses": 0
+    },
+    "alertas_abiertas": [
+     {
+      "prioridad": "Alta",
+      "texto": "Cupo hotelero: repartir las 1.500 habitaciones entre todos los distritos antes de cerrar los programas."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Plano vigente: fijar una versión entre D.100 (303 ac), el plan de julio de 2022 (260,98 ac) y el plano de usos (250,31 ac parcelados)."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Marina: definir amarres, calado y ubicación. Requiere permiso del DOE y de la CZMAI y las medidas de protección del manatí comprometidas en la EIA."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Riego: hacer un plan hídrico conjunto con Arcadia y Big Island, con red de agua tratada y lagunas de almacenamiento, para cubrir unos 1.650 m³/día en estiaje."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Lotes: los 227 lotes se contaron por color (±10 %); hay que confirmarlos con un plano de loteo."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Relleno y drenaje: D.100 indica relleno con material del canal y consolidación de zonas bajas. Faltan la geotecnia y el drenaje de los fairways."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Diseño del campo: el concepto de 2026 menciona un Jack Nicklaus Signature. Si se contrata, el trazado y las superficies pueden cambiar."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Supuestos por confirmar: llaves por hotel, m² por vivienda, uso de las viviendas y superficie regada del campo (celdas amarillas del Excel)."
+     }
+    ],
+    "contratos": []
+   },
+   {
+    "id": "D5",
+    "nombre": "Mayan Cultural Community",
+    "entidad": "Southwinds",
+    "drive": "1cOGj-z6di9HsT8C3qTq8LHbt_WJqNLfT",
+    "indicadores": {
+     "area_ac": 292,
+     "area_ha": 118.2,
+     "neto_ac": 105.8,
+     "construida_m2": 143555,
+     "fos": 0.056,
+     "fot": 0.121,
+     "llaves": 560,
+     "viviendas": 536,
+     "pob_pico": 4940,
+     "agua_m3d": 1144,
+     "aguas_res_m3d": 973,
+     "energia_gwh": 23.6,
+     "pico_mw": 2.7,
+     "fv_mwp": 5.2,
+     "residuos_td": 4.7,
+     "estacionamiento": 1391,
+     "capex_musd": 30
+    },
+    "fuente": "Distrito 5 · Áreas, índices e ingenierías urbanas, 25-09-2026",
+    "paquetes": "P5–P7",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": "https://drive.google.com/drive/folders/10ImlC6nOA6KFdlINZd0t2CUDgzA4Kj06",
+      "drive_padre": "https://drive.google.com/drive/folders/1cOGj-z6di9HsT8C3qTq8LHbt_WJqNLfT",
+      "documentos": 2
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": "https://drive.google.com/drive/folders/11RHtrsEhJC1TSy0Q1-BFhWsct1AOc4Bd",
+      "drive_padre": "https://drive.google.com/drive/folders/1cOGj-z6di9HsT8C3qTq8LHbt_WJqNLfT",
+      "documentos": 2
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": "https://drive.google.com/drive/folders/1WFJ6V49HWQn1gDK0w-tqRO4oMgGLmZQB",
+      "drive_padre": "https://drive.google.com/drive/folders/1cOGj-z6di9HsT8C3qTq8LHbt_WJqNLfT",
+      "documentos": 2
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": "https://drive.google.com/drive/folders/1n0am0UTllneCPfw3tg7shMcztTW0ZpSX",
+      "drive_padre": "https://drive.google.com/drive/folders/1cOGj-z6di9HsT8C3qTq8LHbt_WJqNLfT",
+      "documentos": 16
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1cOGj-z6di9HsT8C3qTq8LHbt_WJqNLfT",
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1cOGj-z6di9HsT8C3qTq8LHbt_WJqNLfT",
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1cOGj-z6di9HsT8C3qTq8LHbt_WJqNLfT",
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1cOGj-z6di9HsT8C3qTq8LHbt_WJqNLfT",
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 22,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 22
+    },
+    "obras": {
+     "partidas": 0,
+     "presupuesto_usd": 0,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 0,
+     "avance_pct": 0,
+     "duracion_meses": 0
+    },
+    "alertas_abiertas": [
+     {
+      "prioridad": "Alta",
+      "texto": "Cupo hotelero: hay que repartirlo ya entre distritos. Las 184 cabañas comunitarias quedan fuera del cupo, pero hay que confirmarlo con el BTB y el DOE."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Alcance del distrito: D.100 define 292 ac, pero el plano “Fourth phase” de 2023 suma 518,66 ac porque incluye Ecovillage (unos 227 ac). Hay que decidir si Ecovillage se calcula como distrito aparte."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Loteo: no existe en el repositorio. Los 184 lotes y 352 apartamentos son estimaciones con los parámetros de la EIA."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Cuadrángulo central: en 2022 es complejo de apartamentos y en 2023 es “Mayan Community Hotel”. Si pasa a hotel, suma llaves y agrava el cupo."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Canal navegable (23,2 ac): está dentro del límite maya; confirmar si computa en el distrito o en el sistema de canales."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "“E.T.” en la parcela comercial: confirmar si es estación de transferencia, subestación u otro uso."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Arqueología: la EIA exige supervisión en cortes profundos, y el carácter maya del distrito lo hace aún más sensible."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Supuestos por confirmar: lote de 0,25 ac, 80 llaves por hotel, cabañas por lote y uso de las viviendas (celdas amarillas del Excel)."
+     }
+    ],
+    "contratos": []
+   },
+   {
+    "id": "D6",
+    "nombre": "Private Islands",
+    "entidad": "Southwinds",
+    "drive": "1WaY1j35i4OCFDegpqlRJpVuWzOfplSLU",
+    "indicadores": {
+     "area_ac": 166,
+     "area_ha": 67.2,
+     "neto_ac": 129.2,
+     "parcelas": 97,
+     "construida_m2": 124670,
+     "fos": 0.093,
+     "fot": 0.186,
+     "llaves": 741,
+     "viviendas": 0,
+     "pob_pico": 4075,
+     "agua_m3d": 1193,
+     "aguas_res_m3d": 1014,
+     "energia_gwh": 33.4,
+     "pico_mw": 6.35,
+     "residuos_td": 4.5,
+     "estacionamiento": 1005,
+     "inversion_musd": 556.4,
+     "hh_millones": 4.53,
+     "pico_obra": 815,
+     "empleo_perm": 1860
+    },
+    "fuente": "Distrito 6 · Informe integral y memoria de ejecución, 25-09-2026 (escenario 2022, 3 islas)",
+    "paquetes": "P6",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1WaY1j35i4OCFDegpqlRJpVuWzOfplSLU",
+      "documentos": 3
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1WaY1j35i4OCFDegpqlRJpVuWzOfplSLU",
+      "documentos": 1
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1WaY1j35i4OCFDegpqlRJpVuWzOfplSLU",
+      "documentos": 1
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1WaY1j35i4OCFDegpqlRJpVuWzOfplSLU",
+      "documentos": 3
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1WaY1j35i4OCFDegpqlRJpVuWzOfplSLU",
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1WaY1j35i4OCFDegpqlRJpVuWzOfplSLU",
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1WaY1j35i4OCFDegpqlRJpVuWzOfplSLU",
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1WaY1j35i4OCFDegpqlRJpVuWzOfplSLU",
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 8,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 8
+    },
+    "obras": {
+     "partidas": 36,
+     "presupuesto_usd": 556351378,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 30,
+     "avance_pct": 0,
+     "duracion_meses": 92
+    },
+    "alertas_abiertas": [
+     {
+      "prioridad": "Alta",
+      "texto": "Cupo hotelero: sumando los Distritos 2 a 6, las llaves multiplican el cupo de 1.500 del NEAC."
+     },
+     {
+      "prioridad": "Alta",
+      "texto": "Escenario 2023: la Isla I pasa a área protegida (coherente con el compromiso de Cayo Falso de la EIA)."
+     },
+     {
+      "prioridad": "Alta",
+      "texto": "Superficie: D.100 = 166 ac; poligonal D.101 = 203 ac; plano 2023 = 144,94 ac."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Relleno con material del canal maestro: islas sobre relleno, expuestas a marejada; cota y protección costera."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Helipuertos (3): requieren aprobación de la Autoridad de Aviación Civil."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Trampas de pesca: 200 ft de protección (EIA, recomendación 4)."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Uso por lote: se estimó por tamaño; D.101 no asigna uso a cada lote."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Demanda pico revisada con factor de carga 0,6 (el pico de diseño subestimaba)."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Inversión total del distrito en paquetes de 150 MM."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Espesor de relleno supuesto (1,2 m): controla el costo de obras marinas."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Pico de personal en obra: requiere campamento o transporte diario desde Sarteneja/Corozal."
+     }
+    ],
+    "contratos": []
+   },
+   {
+    "id": "D7",
+    "nombre": "Tourist Hub & Air Terminal · BENEHOR",
+    "entidad": "BENEHOR",
+    "drive": "19eaBaXPDwbPAZFr88hjJoqrargdriqbh",
+    "indicadores": {
+     "area_ac": 195.27,
+     "area_ha": 79.02,
+     "neto_ac": 115.39,
+     "parcelas": 189,
+     "construida_m2": 182100,
+     "huella_m2": 85150,
+     "fos": 0.108,
+     "fot": 0.23,
+     "llaves": 750,
+     "viviendas": 296,
+     "pob_pico": 3930,
+     "agua_m3d": 1220,
+     "aguas_res_m3d": 1037,
+     "energia_gwh": 37.3,
+     "pico_mw": 7.09,
+     "residuos_td": 4.6,
+     "estacionamiento": 1583,
+     "capex_musd": 40,
+     "inversion_musd": 480,
+     "hh_millones": 4.33,
+     "pico_obra": 840
+    },
+    "fuente": "Distrito 7 · Informe integral y memoria de ejecución, 25-09-2026",
+    "paquetes": "P7",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/19eaBaXPDwbPAZFr88hjJoqrargdriqbh",
+      "documentos": 3
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/19eaBaXPDwbPAZFr88hjJoqrargdriqbh",
+      "documentos": 5
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/19eaBaXPDwbPAZFr88hjJoqrargdriqbh",
+      "documentos": 4
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/19eaBaXPDwbPAZFr88hjJoqrargdriqbh",
+      "documentos": 8
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/19eaBaXPDwbPAZFr88hjJoqrargdriqbh",
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/19eaBaXPDwbPAZFr88hjJoqrargdriqbh",
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/19eaBaXPDwbPAZFr88hjJoqrargdriqbh",
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/19eaBaXPDwbPAZFr88hjJoqrargdriqbh",
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 20,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 20
+    },
+    "obras": {
+     "partidas": 44,
+     "presupuesto_usd": 479847251,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 28,
+     "avance_pct": 0,
+     "duracion_meses": 80
+    },
+    "alertas_abiertas": [
+     {
+      "prioridad": "Alta",
+      "texto": "Error de unidades en el cálculo de agua del proyecto: el caudal medio sale 0,049 L/s cuando con sus propios datos es 15,1 L/s."
+     },
+     {
+      "prioridad": "Alta",
+      "texto": "Viviendas: la Rev. 2 prevé 200 casas y 80 lotes, pero D.100 solo aprueba 116 lotes residenciales."
+     },
+     {
+      "prioridad": "Alta",
+      "texto": "Pista: el promotor declara 2.000 ft; el registro público indica 765 m (2.510 ft). La ampliación a 5.000 ft depende de la DCA y la Autoridad de Aeropuertos."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Hangares: D.100 muestra 22 lotes; la Rev. 2 cuenta 29."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Cupo hotelero: BENEHOR tiene aprobación ambiental propia (PRO-SUB-11-355-21 DOE); confirmar si sus 750 llaves cuentan dentro del cupo de Southwinds."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Aprobaciones provisionales de subdivisión (LUA 2021) probablemente vencidas (Rev. 2)."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Terreno bajo (≈ 5 m s. n. m.) con relleno de fase 2 y canales cerrados: calidad del agua de los canales y drenaje."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Demanda pico revisada con factor de carga 0,6."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Inversión del desarrollador en paquetes de 150 MM."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Cómputos de agua potable del proyecto 2022 con errores de referencia y plantilla de otro proyecto."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Pico de personal en obra."
+     },
+     {
+      "prioridad": "Alta",
+      "texto": "El informe integral de D7 presupuesta USD 480 M del desarrollador (plan maestro BENEHOR completo), mientras el CAPEX consolidado asigna US$40 M al hub y terminal."
+     }
+    ],
+    "contratos": []
+   },
+   {
+    "id": "D8",
+    "nombre": "Conservación terrestre y marina y energía renovable",
+    "entidad": "Southwinds",
+    "drive": "1CYLR6SY6t7DdKqRp2valva4LRfUeiSRV",
+    "indicadores": {
+     "area_ac": 271,
+     "area_ha": 109.7,
+     "construida_m2": 5690,
+     "fos": 0.005,
+     "llaves": 0,
+     "viviendas": 0,
+     "fv_mwp": 39.96,
+     "energia_prod_gwh": 57.9,
+     "capex_musd": 35,
+     "inversion_musd": 76.8,
+     "hh_millones": 0.35,
+     "pico_obra": 210,
+     "empleo_perm": 45
+    },
+    "fuente": "Distrito 8 · Informe integral y memoria de ejecución, 25-09-2026",
+    "paquetes": "P1–P2",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1CYLR6SY6t7DdKqRp2valva4LRfUeiSRV",
+      "documentos": 3
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1CYLR6SY6t7DdKqRp2valva4LRfUeiSRV",
+      "documentos": 184
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1CYLR6SY6t7DdKqRp2valva4LRfUeiSRV",
+      "documentos": 3
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1CYLR6SY6t7DdKqRp2valva4LRfUeiSRV",
+      "documentos": 0
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1CYLR6SY6t7DdKqRp2valva4LRfUeiSRV",
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1CYLR6SY6t7DdKqRp2valva4LRfUeiSRV",
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1CYLR6SY6t7DdKqRp2valva4LRfUeiSRV",
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": "https://drive.google.com/drive/folders/1CYLR6SY6t7DdKqRp2valva4LRfUeiSRV",
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 190,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 104
+    },
+    "obras": {
+     "partidas": 31,
+     "presupuesto_usd": 76830756,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 26,
+     "avance_pct": 0,
+     "duracion_meses": 58
+    },
+    "alertas_abiertas": [
+     {
+      "prioridad": "Alta",
+      "texto": "El cálculo del proyecto toma 22,38 MW × 16 h como energía diaria (358 MWh); la producción real de 40 MWp es de unos 159 MWh/día."
+     },
+     {
+      "prioridad": "Alta",
+      "texto": "Almacenamiento con 8.232 baterías de gel de plomo: tecnología inadecuada a escala de 40 MW; proponer baterías de litio (LFP)."
+     },
+     {
+      "prioridad": "Alta",
+      "texto": "Densidad de 1,1 MWp/ha: exige ocupación de paneles del 55 %; verificar sombras, pasillos y drenaje."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Demanda pico de los modelos de los Distritos 2 a 7 subestimada: con factor de carga 0,6 el pico conjunto supera ampliamente los 20,7 MW de la EIA."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Granja solar en tierras bajas (G.100.1) y dentro de la reserva: cota de equipos, drenaje y convenio de manejo ambiental."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "El ZIP del distrito está vacío y no hay láminas de conservación marina; la reserva de Cayo Falso proviene de la EIA."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Interconexión con BEL: la memoria prevé vender excedentes a la red nacional; requiere acuerdo con BEL y la PUC."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Inversión total del distrito frente al presupuesto del cálculo del proyecto (con baterías de gel)."
+     },
+     {
+      "prioridad": "Media",
+      "texto": "Línea de alta tensión: longitud supuesta hasta el punto de conexión."
+     }
+    ],
+    "contratos": []
+   },
+   {
+    "id": "RN",
+    "nombre": "Reserva natural (UGA-1 a UGA-5)",
+    "entidad": "Southwinds",
+    "drive": "1HF-ninATxEtz_e0PAn0rDL7fWg8K6HSj",
+    "indicadores": {
+     "area_ac": 934.1,
+     "area_ha": 378,
+     "capex_musd": 10
+    },
+    "fuente": "",
+    "paquetes": "Transversal",
+    "carpetas": [
+     {
+      "codigo": "A0",
+      "nombre": "Áreas, índices e ingenierías urbanas",
+      "drive": null,
+      "drive_padre": null,
+      "documentos": 0
+     },
+     {
+      "codigo": "A1",
+      "nombre": "Plan conceptual",
+      "drive": null,
+      "drive_padre": null,
+      "documentos": 0
+     },
+     {
+      "codigo": "A2",
+      "nombre": "Ingeniería e infraestructura",
+      "drive": null,
+      "drive_padre": null,
+      "documentos": 0
+     },
+     {
+      "codigo": "A3",
+      "nombre": "Arquitectura",
+      "drive": null,
+      "drive_padre": null,
+      "documentos": 0
+     },
+     {
+      "codigo": "A4",
+      "nombre": "Obras civiles: cómputos y presupuesto",
+      "drive": null,
+      "drive_padre": null,
+      "documentos": 0
+     },
+     {
+      "codigo": "A5",
+      "nombre": "Licitación y contratos",
+      "drive": null,
+      "drive_padre": null,
+      "documentos": 0
+     },
+     {
+      "codigo": "A6",
+      "nombre": "Permisos y ambiente",
+      "drive": null,
+      "drive_padre": null,
+      "documentos": 0
+     },
+     {
+      "codigo": "A7",
+      "nombre": "Ejecución, supervisión y as-built",
+      "drive": null,
+      "drive_padre": null,
+      "documentos": 0
+     }
+    ],
+    "documentos": {
+     "total": 0,
+     "aprobados": 0,
+     "en_revision": 0,
+     "recibidos": 0
+    },
+    "obras": {
+     "partidas": 0,
+     "presupuesto_usd": 0,
+     "ejecutado_usd": 0,
+     "avance_fisico_pct": 0
+    },
+    "cronograma": {
+     "actividades": 0,
+     "avance_pct": 0,
+     "duracion_meses": 0
+    },
+    "alertas_abiertas": [],
+    "contratos": []
+   }
+  ]
+ },
+ "gcp": [
+  [
+   "AUX1",
+   18.327712407,
+   -88.212371017,
+   3.183
+  ],
+  [
+   "AUX2",
+   18.327196986,
+   -88.211702139,
+   3.932
+  ],
+  [
+   "AUX3",
+   18.327196812,
+   -88.211702109,
+   3.915
+  ],
+  [
+   "AUX4",
+   18.31864691,
+   -88.183761658,
+   6.468
+  ],
+  [
+   "AUX6",
+   18.305356753,
+   -88.207274475,
+   7.172
+  ],
+  [
+   "BASE",
+   18.354405701,
+   -88.147776277,
+   11.578
+  ],
+  [
+   "GC10",
+   18.324526353,
+   -88.179466103,
+   4.887
+  ],
+  [
+   "GCP2",
+   18.306650189,
+   -88.194338423,
+   6.608
+  ],
+  [
+   "GCP3",
+   18.30554574,
+   -88.214753516,
+   6.881
+  ],
+  [
+   "GCP4",
+   18.33842577,
+   -88.18436842,
+   4.564
+  ],
+  [
+   "GCP5",
+   18.338830027,
+   -88.196669163,
+   4.419
+  ],
+  [
+   "GCP6",
+   18.327404229,
+   -88.212060522,
+   4.037
+  ],
+  [
+   "GCP7",
+   18.337918263,
+   -88.184023606,
+   4.327
+  ],
+  [
+   "GCP8",
+   18.336572158,
+   -88.185064836,
+   4.381
+  ],
+  [
+   "GCP9",
+   18.334084238,
+   -88.186363535,
+   4.836
+  ]
+ ],
+ "coast": {
+  "bbox": [
+   -88.42,
+   18.12,
+   -87.92,
+   18.52
+  ],
+  "polys": [
+   {
+    "t": 1,
+    "p": [
+     [
+      -88.2708,
+      18.52
+     ],
+     [
+      -88.2708,
+      18.5197
+     ],
+     [
+      -88.2707,
+      18.5192
+     ],
+     [
+      -88.2709,
+      18.5188
+     ],
+     [
+      -88.2715,
+      18.5183
+     ],
+     [
+      -88.2723,
+      18.5174
+     ],
+     [
+      -88.2725,
+      18.5167
+     ],
+     [
+      -88.273,
+      18.516
+     ],
+     [
+      -88.274,
+      18.5149
+     ],
+     [
+      -88.2745,
+      18.5142
+     ],
+     [
+      -88.2752,
+      18.514
+     ],
+     [
+      -88.2766,
+      18.5141
+     ],
+     [
+      -88.2773,
+      18.514
+     ],
+     [
+      -88.2776,
+      18.514
+     ],
+     [
+      -88.2781,
+      18.5136
+     ],
+     [
+      -88.2787,
+      18.5128
+     ],
+     [
+      -88.2799,
+      18.5116
+     ],
+     [
+      -88.2806,
+      18.5108
+     ],
+     [
+      -88.2807,
+      18.5104
+     ],
+     [
+      -88.2809,
+      18.5099
+     ],
+     [
+      -88.2812,
+      18.5096
+     ],
+     [
+      -88.2814,
+      18.5093
+     ],
+     [
+      -88.2814,
+      18.5084
+     ],
+     [
+      -88.2813,
+      18.5076
+     ],
+     [
+      -88.2823,
+      18.507
+     ],
+     [
+      -88.2824,
+      18.5062
+     ],
+     [
+      -88.2824,
+      18.5057
+     ],
+     [
+      -88.2827,
+      18.5055
+     ],
+     [
+      -88.2829,
+      18.5053
+     ],
+     [
+      -88.2831,
+      18.5047
+     ],
+     [
+      -88.2831,
+      18.5039
+     ],
+     [
+      -88.2833,
+      18.5033
+     ],
+     [
+      -88.2837,
+      18.5029
+     ],
+     [
+      -88.284,
+      18.5026
+     ],
+     [
+      -88.2841,
+      18.5019
+     ],
+     [
+      -88.2842,
+      18.5008
+     ],
+     [
+      -88.2844,
+      18.5005
+     ],
+     [
+      -88.2848,
+      18.5001
+     ],
+     [
+      -88.2848,
+      18.4985
+     ],
+     [
+      -88.2847,
+      18.4965
+     ],
+     [
+      -88.2849,
+      18.4957
+     ],
+     [
+      -88.2852,
+      18.4954
+     ],
+     [
+      -88.2856,
+      18.4951
+     ],
+     [
+      -88.2858,
+      18.4945
+     ],
+     [
+      -88.2856,
+      18.4933
+     ],
+     [
+      -88.2861,
+      18.4928
+     ],
+     [
+      -88.2866,
+      18.4922
+     ],
+     [
+      -88.2868,
+      18.4921
+     ],
+     [
+      -88.2874,
+      18.4917
+     ],
+     [
+      -88.2877,
+      18.4916
+     ],
+     [
+      -88.2883,
+      18.4916
+     ],
+     [
+      -88.289,
+      18.4909
+     ],
+     [
+      -88.29,
+      18.4908
+     ],
+     [
+      -88.2917,
+      18.4907
+     ],
+     [
+      -88.2923,
+      18.4907
+     ],
+     [
+      -88.2928,
+      18.4903
+     ],
+     [
+      -88.2933,
+      18.4899
+     ],
+     [
+      -88.2944,
+      18.4899
+     ],
+     [
+      -88.2955,
+      18.4898
+     ],
+     [
+      -88.2963,
+      18.4899
+     ],
+     [
+      -88.2966,
+      18.4899
+     ],
+     [
+      -88.2968,
+      18.4901
+     ],
+     [
+      -88.297,
+      18.4903
+     ],
+     [
+      -88.2974,
+      18.4907
+     ],
+     [
+      -88.2979,
+      18.4908
+     ],
+     [
+      -88.2987,
+      18.4909
+     ],
+     [
+      -88.2993,
+      18.4908
+     ],
+     [
+      -88.3002,
+      18.4908
+     ],
+     [
+      -88.3007,
+      18.4908
+     ],
+     [
+      -88.3009,
+      18.4913
+     ],
+     [
+      -88.3013,
+      18.4916
+     ],
+     [
+      -88.3018,
+      18.4916
+     ],
+     [
+      -88.3026,
+      18.4916
+     ],
+     [
+      -88.3034,
+      18.4916
+     ],
+     [
+      -88.3037,
+      18.4916
+     ],
+     [
+      -88.3041,
+      18.4916
+     ],
+     [
+      -88.3043,
+      18.4912
+     ],
+     [
+      -88.3045,
+      18.4909
+     ],
+     [
+      -88.305,
+      18.4909
+     ],
+     [
+      -88.3091,
+      18.4908
+     ],
+     [
+      -88.3096,
+      18.4914
+     ],
+     [
+      -88.3102,
+      18.492
+     ],
+     [
+      -88.3114,
+      18.4932
+     ],
+     [
+      -88.3115,
+      18.4932
+     ],
+     [
+      -88.3123,
+      18.4932
+     ],
+     [
+      -88.3132,
+      18.4932
+     ],
+     [
+      -88.3134,
+      18.4932
+     ],
+     [
+      -88.3139,
+      18.4933
+     ],
+     [
+      -88.3145,
+      18.4939
+     ],
+     [
+      -88.3149,
+      18.4941
+     ],
+     [
+      -88.315,
+      18.4941
+     ],
+     [
+      -88.3152,
+      18.4942
+     ],
+     [
+      -88.3159,
+      18.4941
+     ],
+     [
+      -88.3161,
+      18.4938
+     ],
+     [
+      -88.3167,
+      18.4934
+     ],
+     [
+      -88.317,
+      18.4932
+     ],
+     [
+      -88.3174,
+      18.4932
+     ],
+     [
+      -88.3175,
+      18.493
+     ],
+     [
+      -88.3173,
+      18.4921
+     ],
+     [
+      -88.3175,
+      18.4912
+     ],
+     [
+      -88.3173,
+      18.4907
+     ],
+     [
+      -88.317,
+      18.4904
+     ],
+     [
+      -88.3166,
+      18.49
+     ],
+     [
+      -88.3164,
+      18.4894
+     ],
+     [
+      -88.3167,
+      18.488
+     ],
+     [
+      -88.3171,
+      18.4877
+     ],
+     [
+      -88.3177,
+      18.4871
+     ],
+     [
+      -88.318,
+      18.4867
+     ],
+     [
+      -88.3185,
+      18.4865
+     ],
+     [
+      -88.3189,
+      18.4867
+     ],
+     [
+      -88.319,
+      18.4862
+     ],
+     [
+      -88.319,
+      18.4856
+     ],
+     [
+      -88.3191,
+      18.4851
+     ],
+     [
+      -88.3194,
+      18.4846
+     ],
+     [
+      -88.3199,
+      18.484
+     ],
+     [
+      -88.32,
+      18.4837
+     ],
+     [
+      -88.32,
+      18.4835
+     ],
+     [
+      -88.3198,
+      18.4833
+     ],
+     [
+      -88.3195,
+      18.4834
+     ],
+     [
+      -88.3189,
+      18.4832
+     ],
+     [
+      -88.3186,
+      18.4829
+     ],
+     [
+      -88.3179,
+      18.4822
+     ],
+     [
+      -88.3174,
+      18.4817
+     ],
+     [
+      -88.3169,
+      18.4816
+     ],
+     [
+      -88.3164,
+      18.4814
+     ],
+     [
+      -88.3158,
+      18.4811
+     ],
+     [
+      -88.3156,
+      18.4806
+     ],
+     [
+      -88.3156,
+      18.48
+     ],
+     [
+      -88.3154,
+      18.4797
+     ],
+     [
+      -88.3151,
+      18.4793
+     ],
+     [
+      -88.3147,
+      18.4793
+     ],
+     [
+      -88.314,
+      18.479
+     ],
+     [
+      -88.3134,
+      18.4787
+     ],
+     [
+      -88.3129,
+      18.478
+     ],
+     [
+      -88.3122,
+      18.4775
+     ],
+     [
+      -88.3119,
+      18.4776
+     ],
+     [
+      -88.3107,
+      18.4774
+     ],
+     [
+      -88.3099,
+      18.4768
+     ],
+     [
+      -88.3093,
+      18.4763
+     ],
+     [
+      -88.3088,
+      18.4758
+     ],
+     [
+      -88.3084,
+      18.4757
+     ],
+     [
+      -88.3076,
+      18.4755
+     ],
+     [
+      -88.3074,
+      18.475
+     ],
+     [
+      -88.3068,
+      18.475
+     ],
+     [
+      -88.3061,
+      18.4746
+     ],
+     [
+      -88.3047,
+      18.4732
+     ],
+     [
+      -88.3045,
+      18.4727
+     ],
+     [
+      -88.3045,
+      18.4723
+     ],
+     [
+      -88.3041,
+      18.4717
+     ],
+     [
+      -88.304,
+      18.4713
+     ],
+     [
+      -88.3036,
+      18.4704
+     ],
+     [
+      -88.3031,
+      18.4701
+     ],
+     [
+      -88.303,
+      18.4695
+     ],
+     [
+      -88.303,
+      18.4687
+     ],
+     [
+      -88.3029,
+      18.4682
+     ],
+     [
+      -88.3023,
+      18.4672
+     ],
+     [
+      -88.3016,
+      18.4668
+     ],
+     [
+      -88.3014,
+      18.4663
+     ],
+     [
+      -88.3014,
+      18.4651
+     ],
+     [
+      -88.3004,
+      18.4649
+     ],
+     [
+      -88.2998,
+      18.4642
+     ],
+     [
+      -88.2997,
+      18.4636
+     ],
+     [
+      -88.2997,
+      18.4618
+     ],
+     [
+      -88.2998,
+      18.461
+     ],
+     [
+      -88.2998,
+      18.4608
+     ],
+     [
+      -88.2993,
+      18.4601
+     ],
+     [
+      -88.2982,
+      18.4592
+     ],
+     [
+      -88.2971,
+      18.4583
+     ],
+     [
+      -88.2964,
+      18.4574
+     ],
+     [
+      -88.2966,
+      18.4566
+     ],
+     [
+      -88.2974,
+      18.4556
+     ],
+     [
+      -88.298,
+      18.4552
+     ],
+     [
+      -88.2983,
+      18.455
+     ],
+     [
+      -88.2985,
+      18.455
+     ],
+     [
+      -88.2991,
+      18.4551
+     ],
+     [
+      -88.2991,
+      18.4545
+     ],
+     [
+      -88.2992,
+      18.4539
+     ],
+     [
+      -88.3003,
+      18.4529
+     ],
+     [
+      -88.3008,
+      18.4522
+     ],
+     [
+      -88.3009,
+      18.4514
+     ],
+     [
+      -88.3021,
+      18.4503
+     ],
+     [
+      -88.3039,
+      18.4486
+     ],
+     [
+      -88.3049,
+      18.4476
+     ],
+     [
+      -88.3064,
+      18.4475
+     ],
+     [
+      -88.3069,
+      18.4473
+     ],
+     [
+      -88.3073,
+      18.4468
+     ],
+     [
+      -88.308,
+      18.4468
+     ],
+     [
+      -88.3089,
+      18.4467
+     ],
+     [
+      -88.309,
+      18.4461
+     ],
+     [
+      -88.3091,
+      18.4456
+     ],
+     [
+      -88.3097,
+      18.4453
+     ],
+     [
+      -88.3099,
+      18.4447
+     ],
+     [
+      -88.31,
+      18.444
+     ],
+     [
+      -88.3107,
+      18.4433
+     ],
+     [
+      -88.3126,
+      18.4432
+     ],
+     [
+      -88.3142,
+      18.4432
+     ],
+     [
+      -88.3146,
+      18.4426
+     ],
+     [
+      -88.3151,
+      18.4425
+     ],
+     [
+      -88.3157,
+      18.4424
+     ],
+     [
+      -88.3162,
+      18.4421
+     ],
+     [
+      -88.3174,
+      18.441
+     ],
+     [
+      -88.3175,
+      18.4401
+     ],
+     [
+      -88.3174,
+      18.4391
+     ],
+     [
+      -88.3178,
+      18.4386
+     ],
+     [
+      -88.3182,
+      18.4383
+     ],
+     [
+      -88.3183,
+      18.4381
+     ],
+     [
+      -88.3183,
+      18.4357
+     ],
+     [
+      -88.3183,
+      18.4328
+     ],
+     [
+      -88.3182,
+      18.431
+     ],
+     [
+      -88.3185,
+      18.4305
+     ],
+     [
+      -88.3213,
+      18.4277
+     ],
+     [
+      -88.3247,
+      18.4243
+     ],
+     [
+      -88.3274,
+      18.4217
+     ],
+     [
+      -88.3286,
+      18.4204
+     ],
+     [
+      -88.3294,
+      18.4198
+     ],
+     [
+      -88.3301,
+      18.4198
+     ],
+     [
+      -88.3311,
+      18.419
+     ],
+     [
+      -88.3322,
+      18.4177
+     ],
+     [
+      -88.3327,
+      18.4174
+     ],
+     [
+      -88.333,
+      18.4174
+     ],
+     [
+      -88.3336,
+      18.4172
+     ],
+     [
+      -88.3339,
+      18.4172
+     ],
+     [
+      -88.334,
+      18.4168
+     ],
+     [
+      -88.3344,
+      18.4166
+     ],
+     [
+      -88.3348,
+      18.4166
+     ],
+     [
+      -88.3354,
+      18.4162
+     ],
+     [
+      -88.3355,
+      18.4159
+     ],
+     [
+      -88.3361,
+      18.4159
+     ],
+     [
+      -88.337,
+      18.4159
+     ],
+     [
+      -88.3377,
+      18.4157
+     ],
+     [
+      -88.3381,
+      18.4151
+     ],
+     [
+      -88.3386,
+      18.4151
+     ],
+     [
+      -88.3391,
+      18.4148
+     ],
+     [
+      -88.3396,
+      18.4145
+     ],
+     [
+      -88.3402,
+      18.4137
+     ],
+     [
+      -88.3411,
+      18.4131
+     ],
+     [
+      -88.3413,
+      18.4127
+     ],
+     [
+      -88.3416,
+      18.4126
+     ],
+     [
+      -88.342,
+      18.4124
+     ],
+     [
+      -88.3426,
+      18.4124
+     ],
+     [
+      -88.3434,
+      18.4114
+     ],
+     [
+      -88.3442,
+      18.4105
+     ],
+     [
+      -88.3452,
+      18.4101
+     ],
+     [
+      -88.3457,
+      18.41
+     ],
+     [
+      -88.3464,
+      18.41
+     ],
+     [
+      -88.347,
+      18.4097
+     ],
+     [
+      -88.347,
+      18.4095
+     ],
+     [
+      -88.3474,
+      18.4092
+     ],
+     [
+      -88.3482,
+      18.4091
+     ],
+     [
+      -88.3497,
+      18.4091
+     ],
+     [
+      -88.3509,
+      18.4093
+     ],
+     [
+      -88.3516,
+      18.4092
+     ],
+     [
+      -88.3524,
+      18.4085
+     ],
+     [
+      -88.3526,
+      18.4082
+     ],
+     [
+      -88.3532,
+      18.4076
+     ],
+     [
+      -88.3534,
+      18.4076
+     ],
+     [
+      -88.3537,
+      18.4075
+     ],
+     [
+      -88.3541,
+      18.4074
+     ],
+     [
+      -88.3545,
+      18.4071
+     ],
+     [
+      -88.3552,
+      18.4062
+     ],
+     [
+      -88.3558,
+      18.4058
+     ],
+     [
+      -88.3564,
+      18.4058
+     ],
+     [
+      -88.3568,
+      18.4057
+     ],
+     [
+      -88.3572,
+      18.4051
+     ],
+     [
+      -88.3576,
+      18.4051
+     ],
+     [
+      -88.3582,
+      18.4049
+     ],
+     [
+      -88.3589,
+      18.4043
+     ],
+     [
+      -88.3598,
+      18.4034
+     ],
+     [
+      -88.3603,
+      18.4034
+     ],
+     [
+      -88.3607,
+      18.4034
+     ],
+     [
+      -88.3612,
+      18.4029
+     ],
+     [
+      -88.3614,
+      18.4026
+     ],
+     [
+      -88.3618,
+      18.4024
+     ],
+     [
+      -88.3623,
+      18.4024
+     ],
+     [
+      -88.3628,
+      18.4022
+     ],
+     [
+      -88.363,
+      18.4019
+     ],
+     [
+      -88.3634,
+      18.4017
+     ],
+     [
+      -88.3637,
+      18.4017
+     ],
+     [
+      -88.3644,
+      18.4014
+     ],
+     [
+      -88.365,
+      18.4007
+     ],
+     [
+      -88.3659,
+      18.3999
+     ],
+     [
+      -88.3664,
+      18.3999
+     ],
+     [
+      -88.367,
+      18.3998
+     ],
+     [
+      -88.3675,
+      18.3992
+     ],
+     [
+      -88.3682,
+      18.3986
+     ],
+     [
+      -88.3689,
+      18.3983
+     ],
+     [
+      -88.3694,
+      18.398
+     ],
+     [
+      -88.37,
+      18.3974
+     ],
+     [
+      -88.3706,
+      18.3967
+     ],
+     [
+      -88.3709,
+      18.3967
+     ],
+     [
+      -88.3714,
+      18.3966
+     ],
+     [
+      -88.3718,
+      18.3966
+     ],
+     [
+      -88.3721,
+      18.3962
+     ],
+     [
+      -88.3732,
+      18.3949
+     ],
+     [
+      -88.3738,
+      18.3944
+     ],
+     [
+      -88.3744,
+      18.3941
+     ],
+     [
+      -88.3748,
+      18.3942
+     ],
+     [
+      -88.3753,
+      18.3938
+     ],
+     [
+      -88.3756,
+      18.3935
+     ],
+     [
+      -88.3761,
+      18.3935
+     ],
+     [
+      -88.3768,
+      18.3932
+     ],
+     [
+      -88.3773,
+      18.3925
+     ],
+     [
+      -88.3777,
+      18.3926
+     ],
+     [
+      -88.3783,
+      18.3924
+     ],
+     [
+      -88.3788,
+      18.3918
+     ],
+     [
+      -88.3795,
+      18.3915
+     ],
+     [
+      -88.38,
+      18.3916
+     ],
+     [
+      -88.3807,
+      18.3915
+     ],
+     [
+      -88.3811,
+      18.3913
+     ],
+     [
+      -88.3817,
+      18.3908
+     ],
+     [
+      -88.382,
+      18.3907
+     ],
+     [
+      -88.3823,
+      18.3907
+     ],
+     [
+      -88.3828,
+      18.3908
+     ],
+     [
+      -88.3831,
+      18.3908
+     ],
+     [
+      -88.3842,
+      18.3908
+     ],
+     [
+      -88.3846,
+      18.3906
+     ],
+     [
+      -88.3849,
+      18.3901
+     ],
+     [
+      -88.3852,
+      18.3899
+     ],
+     [
+      -88.3857,
+      18.39
+     ],
+     [
+      -88.3857,
+      18.3898
+     ],
+     [
+      -88.3865,
+      18.3893
+     ],
+     [
+      -88.3867,
+      18.3891
+     ],
+     [
+      -88.3872,
+      18.3885
+     ],
+     [
+      -88.3877,
+      18.3882
+     ],
+     [
+      -88.3881,
+      18.3882
+     ],
+     [
+      -88.3885,
+      18.3882
+     ],
+     [
+      -88.3889,
+      18.3878
+     ],
+     [
+      -88.389,
+      18.3872
+     ],
+     [
+      -88.3894,
+      18.3864
+     ],
+     [
+      -88.39,
+      18.3856
+     ],
+     [
+      -88.3909,
+      18.3847
+     ],
+     [
+      -88.3916,
+      18.384
+     ],
+     [
+      -88.392,
+      18.384
+     ],
+     [
+      -88.3928,
+      18.3839
+     ],
+     [
+      -88.3932,
+      18.3834
+     ],
+     [
+      -88.3939,
+      18.3827
+     ],
+     [
+      -88.3965,
+      18.3802
+     ],
+     [
+      -88.3979,
+      18.3787
+     ],
+     [
+      -88.3982,
+      18.3783
+     ],
+     [
+      -88.3983,
+      18.3772
+     ],
+     [
+      -88.3983,
+      18.3748
+     ],
+     [
+      -88.3983,
+      18.3735
+     ],
+     [
+      -88.3981,
+      18.373
+     ],
+     [
+      -88.3979,
+      18.3728
+     ],
+     [
+      -88.3976,
+      18.3728
+     ],
+     [
+      -88.3974,
+      18.3723
+     ],
+     [
+      -88.3973,
+      18.3716
+     ],
+     [
+      -88.3974,
+      18.3699
+     ],
+     [
+      -88.3979,
+      18.3694
+     ],
+     [
+      -88.3983,
+      18.369
+     ],
+     [
+      -88.3982,
+      18.3678
+     ],
+     [
+      -88.3982,
+      18.3664
+     ],
+     [
+      -88.398,
+      18.3663
+     ],
+     [
+      -88.3978,
+      18.3663
+     ],
+     [
+      -88.3975,
+      18.366
+     ],
+     [
+      -88.3973,
+      18.3656
+     ],
+     [
+      -88.3974,
+      18.3651
+     ],
+     [
+      -88.3973,
+      18.3641
+     ],
+     [
+      -88.397,
+      18.3637
+     ],
+     [
+      -88.3966,
+      18.363
+     ],
+     [
+      -88.3965,
+      18.3584
+     ],
+     [
+      -88.3963,
+      18.358
+     ],
+     [
+      -88.3957,
+      18.3573
+     ],
+     [
+      -88.3956,
+      18.3568
+     ],
+     [
+      -88.3954,
+      18.3563
+     ],
+     [
+      -88.3949,
+      18.3557
+     ],
+     [
+      -88.3948,
+      18.355
+     ],
+     [
+      -88.3942,
+      18.3542
+     ],
+     [
+      -88.3934,
+      18.3541
+     ],
+     [
+      -88.3928,
+      18.3539
+     ],
+     [
+      -88.3924,
+      18.3534
+     ],
+     [
+      -88.3919,
+      18.3534
+     ],
+     [
+      -88.3911,
+      18.3529
+     ],
+     [
+      -88.3907,
+      18.3526
+     ],
+     [
+      -88.3904,
+      18.3526
+     ],
+     [
+      -88.3897,
+      18.3523
+     ],
+     [
+      -88.3888,
+      18.3516
+     ],
+     [
+      -88.3889,
+      18.3511
+     ],
+     [
+      -88.3884,
+      18.3502
+     ],
+     [
+      -88.3882,
+      18.3497
+     ],
+     [
+      -88.3882,
+      18.3492
+     ],
+     [
+      -88.3876,
+      18.3485
+     ],
+     [
+      -88.3866,
+      18.3474
+     ],
+     [
+      -88.386,
+      18.3468
+     ],
+     [
+      -88.3853,
+      18.3466
+     ],
+     [
+      -88.3846,
+      18.3466
+     ],
+     [
+      -88.384,
+      18.3461
+     ],
+     [
+      -88.3836,
+      18.3461
+     ],
+     [
+      -88.3833,
+      18.3468
+     ],
+     [
+      -88.3829,
+      18.3471
+     ],
+     [
+      -88.3827,
+      18.3473
+     ],
+     [
+      -88.3822,
+      18.3475
+     ],
+     [
+      -88.3814,
+      18.3476
+     ],
+     [
+      -88.3804,
+      18.3476
+     ],
+     [
+      -88.3791,
+      18.3475
+     ],
+     [
+      -88.3785,
+      18.3479
+     ],
+     [
+      -88.3782,
+      18.3483
+     ],
+     [
+      -88.3768,
+      18.3485
+     ],
+     [
+      -88.3763,
+      18.3484
+     ],
+     [
+      -88.3732,
+      18.3483
+     ],
+     [
+      -88.3731,
+      18.3486
+     ],
+     [
+      -88.3723,
+      18.3491
+     ],
+     [
+      -88.3711,
+      18.3493
+     ],
+     [
+      -88.3692,
+      18.3491
+     ],
+     [
+      -88.3685,
+      18.3495
+     ],
+     [
+      -88.3684,
+      18.3497
+     ],
+     [
+      -88.368,
+      18.3499
+     ],
+     [
+      -88.3672,
+      18.3502
+     ],
+     [
+      -88.367,
+      18.3504
+     ],
+     [
+      -88.3653,
+      18.352
+     ],
+     [
+      -88.364,
+      18.3533
+     ],
+     [
+      -88.3632,
+      18.3533
+     ],
+     [
+      -88.3622,
+      18.3544
+     ],
+     [
+      -88.3618,
+      18.3549
+     ],
+     [
+      -88.3613,
+      18.3551
+     ],
+     [
+      -88.3607,
+      18.3551
+     ],
+     [
+      -88.3599,
+      18.3551
+     ],
+     [
+      -88.3598,
+      18.3551
+     ],
+     [
+      -88.3595,
+      18.3555
+     ],
+     [
+      -88.359,
+      18.3558
+     ],
+     [
+      -88.3584,
+      18.3558
+     ],
+     [
+      -88.3578,
+      18.3562
+     ],
+     [
+      -88.3572,
+      18.3568
+     ],
+     [
+      -88.3566,
+      18.3568
+     ],
+     [
+      -88.3552,
+      18.3581
+     ],
+     [
+      -88.3539,
+      18.3592
+     ],
+     [
+      -88.3521,
+      18.3594
+     ],
+     [
+      -88.3512,
+      18.3594
+     ],
+     [
+      -88.3504,
+      18.3596
+     ],
+     [
+      -88.35,
+      18.3598
+     ],
+     [
+      -88.3497,
+      18.36
+     ],
+     [
+      -88.3493,
+      18.3601
+     ],
+     [
+      -88.3486,
+      18.3601
+     ],
+     [
+      -88.3481,
+      18.3601
+     ],
+     [
+      -88.3479,
+      18.3605
+     ],
+     [
+      -88.3474,
+      18.3609
+     ],
+     [
+      -88.3466,
+      18.3609
+     ],
+     [
+      -88.3461,
+      18.3614
+     ],
+     [
+      -88.3457,
+      18.3618
+     ],
+     [
+      -88.3452,
+      18.3618
+     ],
+     [
+      -88.3448,
+      18.3619
+     ],
+     [
+      -88.3441,
+      18.3624
+     ],
+     [
+      -88.3436,
+      18.3629
+     ],
+     [
+      -88.3432,
+      18.3634
+     ],
+     [
+      -88.3429,
+      18.3634
+     ],
+     [
+      -88.3418,
+      18.3635
+     ],
+     [
+      -88.3413,
+      18.3636
+     ],
+     [
+      -88.341,
+      18.364
+     ],
+     [
+      -88.3405,
+      18.3641
+     ],
+     [
+      -88.34,
+      18.3643
+     ],
+     [
+      -88.3395,
+      18.3647
+     ],
+     [
+      -88.3392,
+      18.365
+     ],
+     [
+      -88.3389,
+      18.3651
+     ],
+     [
+      -88.3378,
+      18.3651
+     ],
+     [
+      -88.3364,
+      18.3651
+     ],
+     [
+      -88.3357,
+      18.3652
+     ],
+     [
+      -88.3346,
+      18.3662
+     ],
+     [
+      -88.3341,
+      18.3667
+     ],
+     [
+      -88.3338,
+      18.3667
+     ],
+     [
+      -88.3333,
+      18.3667
+     ],
+     [
+      -88.3326,
+      18.3668
+     ],
+     [
+      -88.3322,
+      18.367
+     ],
+     [
+      -88.3319,
+      18.3673
+     ],
+     [
+      -88.3315,
+      18.3676
+     ],
+     [
+      -88.3301,
+      18.3676
+     ],
+     [
+      -88.3282,
+      18.3676
+     ],
+     [
+      -88.3235,
+      18.3676
+     ],
+     [
+      -88.3224,
+      18.3676
+     ],
+     [
+      -88.322,
+      18.367
+     ],
+     [
+      -88.3216,
+      18.3668
+     ],
+     [
+      -88.3211,
+      18.3667
+     ],
+     [
+      -88.3208,
+      18.3665
+     ],
+     [
+      -88.32,
+      18.3658
+     ],
+     [
+      -88.3187,
+      18.3648
+     ],
+     [
+      -88.3182,
+      18.3639
+     ],
+     [
+      -88.3181,
+      18.3631
+     ],
+     [
+      -88.3183,
+      18.3625
+     ],
+     [
+      -88.3187,
+      18.3619
+     ],
+     [
+      -88.3194,
+      18.3617
+     ],
+     [
+      -88.3199,
+      18.3616
+     ],
+     [
+      -88.3202,
+      18.3614
+     ],
+     [
+      -88.3222,
+      18.3595
+     ],
+     [
+      -88.3226,
+      18.3592
+     ],
+     [
+      -88.3232,
+      18.3591
+     ],
+     [
+      -88.3236,
+      18.3591
+     ],
+     [
+      -88.3238,
+      18.3587
+     ],
+     [
+      -88.3239,
+      18.3585
+     ],
+     [
+      -88.3241,
+      18.3584
+     ],
+     [
+      -88.3249,
+      18.3584
+     ],
+     [
+      -88.3253,
+      18.3581
+     ],
+     [
+      -88.3256,
+      18.3578
+     ],
+     [
+      -88.326,
+      18.3575
+     ],
+     [
+      -88.3264,
+      18.3569
+     ],
+     [
+      -88.3268,
+      18.3568
+     ],
+     [
+      -88.3276,
+      18.3567
+     ],
+     [
+      -88.3284,
+      18.3558
+     ],
+     [
+      -88.3293,
+      18.3551
+     ],
+     [
+      -88.3296,
+      18.3551
+     ],
+     [
+      -88.3301,
+      18.3549
+     ],
+     [
+      -88.3304,
+      18.3547
+     ],
+     [
+      -88.3317,
+      18.3534
+     ],
+     [
+      -88.3329,
+      18.3522
+     ],
+     [
+      -88.3339,
+      18.3511
+     ],
+     [
+      -88.3343,
+      18.3509
+     ],
+     [
+      -88.3351,
+      18.3509
+     ],
+     [
+      -88.3358,
+      18.35
+     ],
+     [
+      -88.3382,
+      18.3476
+     ],
+     [
+      -88.339,
+      18.3468
+     ],
+     [
+      -88.3392,
+      18.3468
+     ],
+     [
+      -88.3396,
+      18.3467
+     ],
+     [
+      -88.3402,
+      18.3465
+     ],
+     [
+      -88.3408,
+      18.346
+     ],
+     [
+      -88.3409,
+      18.3457
+     ],
+     [
+      -88.3409,
+      18.3449
+     ],
+     [
+      -88.3419,
+      18.3439
+     ],
+     [
+      -88.3429,
+      18.343
+     ],
+     [
+      -88.3434,
+      18.3424
+     ],
+     [
+      -88.3434,
+      18.342
+     ],
+     [
+      -88.3436,
+      18.3416
+     ],
+     [
+      -88.3437,
+      18.3412
+     ],
+     [
+      -88.344,
+      18.341
+     ],
+     [
+      -88.3439,
+      18.3408
+     ],
+     [
+      -88.3434,
+      18.3402
+     ],
+     [
+      -88.3434,
+      18.3398
+     ],
+     [
+      -88.3441,
+      18.3391
+     ],
+     [
+      -88.3441,
+      18.3386
+     ],
+     [
+      -88.3443,
+      18.3381
+     ],
+     [
+      -88.3446,
+      18.3378
+     ],
+     [
+      -88.3449,
+      18.3376
+     ],
+     [
+      -88.345,
+      18.3373
+     ],
+     [
+      -88.345,
+      18.336
+     ],
+     [
+      -88.3451,
+      18.3357
+     ],
+     [
+      -88.3457,
+      18.335
+     ],
+     [
+      -88.3459,
+      18.3345
+     ],
+     [
+      -88.3459,
+      18.3326
+     ],
+     [
+      -88.3459,
+      18.3315
+     ],
+     [
+      -88.3458,
+      18.3308
+     ],
+     [
+      -88.3462,
+      18.3303
+     ],
+     [
+      -88.3467,
+      18.3299
+     ],
+     [
+      -88.3465,
+      18.3294
+     ],
+     [
+      -88.3464,
+      18.329
+     ],
+     [
+      -88.3456,
+      18.33
+     ],
+     [
+      -88.3451,
+      18.3308
+     ],
+     [
+      -88.3448,
+      18.3312
+     ],
+     [
+      -88.3442,
+      18.3317
+     ],
+     [
+      -88.3436,
+      18.3318
+     ],
+     [
+      -88.3423,
+      18.3318
+     ],
+     [
+      -88.3419,
+      18.3314
+     ],
+     [
+      -88.3413,
+      18.3306
+     ],
+     [
+      -88.3408,
+      18.33
+     ],
+     [
+      -88.3406,
+      18.33
+     ],
+     [
+      -88.3399,
+      18.3299
+     ],
+     [
+      -88.3394,
+      18.3295
+     ],
+     [
+      -88.3388,
+      18.3292
+     ],
+     [
+      -88.3368,
+      18.3293
+     ],
+     [
+      -88.3363,
+      18.329
+     ],
+     [
+      -88.3359,
+      18.3285
+     ],
+     [
+      -88.3355,
+      18.3283
+     ],
+     [
+      -88.3348,
+      18.3283
+     ],
+     [
+      -88.334,
+      18.329
+     ],
+     [
+      -88.3339,
+      18.3298
+     ],
+     [
+      -88.3332,
+      18.3308
+     ],
+     [
+      -88.3324,
+      18.3317
+     ],
+     [
+      -88.3291,
+      18.3317
+     ],
+     [
+      -88.3289,
+      18.332
+     ],
+     [
+      -88.3288,
+      18.3326
+     ],
+     [
+      -88.3282,
+      18.3334
+     ],
+     [
+      -88.3279,
+      18.3334
+     ],
+     [
+      -88.3273,
+      18.3335
+     ],
+     [
+      -88.3267,
+      18.3339
+     ],
+     [
+      -88.3264,
+      18.3342
+     ],
+     [
+      -88.3242,
+      18.3342
+     ],
+     [
+      -88.3223,
+      18.3342
+     ],
+     [
+      -88.3222,
+      18.3344
+     ],
+     [
+      -88.3222,
+      18.335
+     ],
+     [
+      -88.321,
+      18.3364
+     ],
+     [
+      -88.3206,
+      18.3366
+     ],
+     [
+      -88.3199,
+      18.3367
+     ],
+     [
+      -88.3194,
+      18.3371
+     ],
+     [
+      -88.3189,
+      18.3377
+     ],
+     [
+      -88.3182,
+      18.3383
+     ],
+     [
+      -88.3169,
+      18.3383
+     ],
+     [
+      -88.3139,
+      18.3383
+     ],
+     [
+      -88.3124,
+      18.3384
+     ],
+     [
+      -88.3119,
+      18.3387
+     ],
+     [
+      -88.3113,
+      18.3392
+     ],
+     [
+      -88.3109,
+      18.3392
+     ],
+     [
+      -88.3097,
+      18.3392
+     ],
+     [
+      -88.309,
+      18.3398
+     ],
+     [
+      -88.3081,
+      18.3409
+     ],
+     [
+      -88.3074,
+      18.3409
+     ],
+     [
+      -88.3072,
+      18.3411
+     ],
+     [
+      -88.3064,
+      18.3418
+     ],
+     [
+      -88.3059,
+      18.3417
+     ],
+     [
+      -88.3055,
+      18.3419
+     ],
+     [
+      -88.3047,
+      18.3425
+     ],
+     [
+      -88.3041,
+      18.3426
+     ],
+     [
+      -88.3032,
+      18.3426
+     ],
+     [
+      -88.3028,
+      18.3428
+     ],
+     [
+      -88.302,
+      18.3436
+     ],
+     [
+      -88.3013,
+      18.3444
+     ],
+     [
+      -88.3011,
+      18.3446
+     ],
+     [
+      -88.3006,
+      18.3451
+     ],
+     [
+      -88.2999,
+      18.3451
+     ],
+     [
+      -88.2995,
+      18.3454
+     ],
+     [
+      -88.2993,
+      18.3457
+     ],
+     [
+      -88.299,
+      18.346
+     ],
+     [
+      -88.2987,
+      18.3463
+     ],
+     [
+      -88.2984,
+      18.3467
+     ],
+     [
+      -88.2977,
+      18.3466
+     ],
+     [
+      -88.2974,
+      18.3468
+     ],
+     [
+      -88.2973,
+      18.347
+     ],
+     [
+      -88.2968,
+      18.3475
+     ],
+     [
+      -88.2965,
+      18.3474
+     ],
+     [
+      -88.2957,
+      18.3476
+     ],
+     [
+      -88.2953,
+      18.3482
+     ],
+     [
+      -88.2951,
+      18.3483
+     ],
+     [
+      -88.2948,
+      18.3484
+     ],
+     [
+      -88.2939,
+      18.348
+     ],
+     [
+      -88.2932,
+      18.3474
+     ],
+     [
+      -88.2916,
+      18.3474
+     ],
+     [
+      -88.29,
+      18.3474
+     ],
+     [
+      -88.2885,
+      18.3474
+     ],
+     [
+      -88.2881,
+      18.3476
+     ],
+     [
+      -88.2876,
+      18.3482
+     ],
+     [
+      -88.2872,
+      18.3483
+     ],
+     [
+      -88.2851,
+      18.3483
+     ],
+     [
+      -88.284,
+      18.3483
+     ],
+     [
+      -88.2827,
+      18.3482
+     ],
+     [
+      -88.2824,
+      18.3485
+     ],
+     [
+      -88.2821,
+      18.3488
+     ],
+     [
+      -88.2817,
+      18.3492
+     ],
+     [
+      -88.2798,
+      18.3492
+     ],
+     [
+      -88.2778,
+      18.3491
+     ],
+     [
+      -88.275,
+      18.3491
+     ],
+     [
+      -88.2747,
+      18.3496
+     ],
+     [
+      -88.2742,
+      18.35
+     ],
+     [
+      -88.2724,
+      18.35
+     ],
+     [
+      -88.2716,
+      18.3508
+     ],
+     [
+      -88.2703,
+      18.3522
+     ],
+     [
+      -88.2698,
+      18.3528
+     ],
+     [
+      -88.2691,
+      18.3532
+     ],
+     [
+      -88.2686,
+      18.3532
+     ],
+     [
+      -88.268,
+      18.3535
+     ],
+     [
+      -88.2675,
+      18.3541
+     ],
+     [
+      -88.2667,
+      18.3542
+     ],
+     [
+      -88.2664,
+      18.3545
+     ],
+     [
+      -88.2658,
+      18.355
+     ],
+     [
+      -88.2645,
+      18.355
+     ],
+     [
+      -88.263,
+      18.355
+     ],
+     [
+      -88.2601,
+      18.355
+     ],
+     [
+      -88.2592,
+      18.3559
+     ],
+     [
+      -88.2583,
+      18.3559
+     ],
+     [
+      -88.2575,
+      18.3567
+     ],
+     [
+      -88.2569,
+      18.3568
+     ],
+     [
+      -88.2552,
+      18.3567
+     ],
+     [
+      -88.2545,
+      18.3561
+     ],
+     [
+      -88.2531,
+      18.3549
+     ],
+     [
+      -88.2525,
+      18.3542
+     ],
+     [
+      -88.2517,
+      18.3541
+     ],
+     [
+      -88.2509,
+      18.3543
+     ],
+     [
+      -88.2499,
+      18.355
+     ],
+     [
+      -88.2486,
+      18.3563
+     ],
+     [
+      -88.2484,
+      18.3569
+     ],
+     [
+      -88.2484,
+      18.3575
+     ],
+     [
+      -88.2474,
+      18.3585
+     ],
+     [
+      -88.2467,
+      18.3591
+     ],
+     [
+      -88.2461,
+      18.3592
+     ],
+     [
+      -88.2456,
+      18.3595
+     ],
+     [
+      -88.245,
+      18.36
+     ],
+     [
+      -88.2438,
+      18.36
+     ],
+     [
+      -88.2434,
+      18.3601
+     ],
+     [
+      -88.243,
+      18.3602
+     ],
+     [
+      -88.2426,
+      18.3605
+     ],
+     [
+      -88.2425,
+      18.3609
+     ],
+     [
+      -88.2419,
+      18.361
+     ],
+     [
+      -88.2414,
+      18.361
+     ],
+     [
+      -88.2406,
+      18.3608
+     ],
+     [
+      -88.2399,
+      18.3599
+     ],
+     [
+      -88.239,
+      18.3592
+     ],
+     [
+      -88.2388,
+      18.3586
+     ],
+     [
+      -88.239,
+      18.3574
+     ],
+     [
+      -88.2386,
+      18.3567
+     ],
+     [
+      -88.2375,
+      18.3559
+     ],
+     [
+      -88.2373,
+      18.3554
+     ],
+     [
+      -88.2372,
+      18.3547
+     ],
+     [
+      -88.2366,
+      18.3542
+     ],
+     [
+      -88.2361,
+      18.354
+     ],
+     [
+      -88.2353,
+      18.3542
+     ],
+     [
+      -88.2346,
+      18.354
+     ],
+     [
+      -88.2344,
+      18.3537
+     ],
+     [
+      -88.2339,
+      18.3533
+     ],
+     [
+      -88.233,
+      18.3532
+     ],
+     [
+      -88.2313,
+      18.3533
+     ],
+     [
+      -88.2305,
+      18.3523
+     ],
+     [
+      -88.2298,
+      18.3515
+     ],
+     [
+      -88.2304,
+      18.3511
+     ],
+     [
+      -88.2305,
+      18.3511
+     ],
+     [
+      -88.2311,
+      18.3504
+     ],
+     [
+      -88.2318,
+      18.3497
+     ],
+     [
+      -88.2323,
+      18.3492
+     ],
+     [
+      -88.2327,
+      18.3491
+     ],
+     [
+      -88.2332,
+      18.3491
+     ],
+     [
+      -88.2338,
+      18.3487
+     ],
+     [
+      -88.2341,
+      18.3483
+     ],
+     [
+      -88.2344,
+      18.3483
+     ],
+     [
+      -88.235,
+      18.3483
+     ],
+     [
+      -88.2355,
+      18.3483
+     ],
+     [
+      -88.236,
+      18.3482
+     ],
+     [
+      -88.2363,
+      18.3478
+     ],
+     [
+      -88.2369,
+      18.3474
+     ],
+     [
+      -88.2374,
+      18.3473
+     ],
+     [
+      -88.2379,
+      18.3472
+     ],
+     [
+      -88.2381,
+      18.3469
+     ],
+     [
+      -88.2384,
+      18.3464
+     ],
+     [
+      -88.2382,
+      18.3442
+     ],
+     [
+      -88.2382,
+      18.3434
+     ],
+     [
+      -88.2381,
+      18.3428
+     ],
+     [
+      -88.2376,
+      18.3425
+     ],
+     [
+      -88.2373,
+      18.3423
+     ],
+     [
+      -88.2373,
+      18.3419
+     ],
+     [
+      -88.2371,
+      18.3414
+     ],
+     [
+      -88.2368,
+      18.3408
+     ],
+     [
+      -88.236,
+      18.34
+     ],
+     [
+      -88.2356,
+      18.3399
+     ],
+     [
+      -88.2351,
+      18.3398
+     ],
+     [
+      -88.2344,
+      18.3399
+     ],
+     [
+      -88.2336,
+      18.3398
+     ],
+     [
+      -88.2331,
+      18.3399
+     ],
+     [
+      -88.233,
+      18.3401
+     ],
+     [
+      -88.2327,
+      18.3404
+     ],
+     [
+      -88.2326,
+      18.3406
+     ],
+     [
+      -88.2322,
+      18.3408
+     ],
+     [
+      -88.2317,
+      18.3409
+     ],
+     [
+      -88.2312,
+      18.3411
+     ],
+     [
+      -88.2309,
+      18.3414
+     ],
+     [
+      -88.2306,
+      18.3416
+     ],
+     [
+      -88.23,
+      18.3417
+     ],
+     [
+      -88.2293,
+      18.3417
+     ],
+     [
+      -88.229,
+      18.3418
+     ],
+     [
+      -88.2288,
+      18.3419
+     ],
+     [
+      -88.2284,
+      18.3423
+     ],
+     [
+      -88.2281,
+      18.3425
+     ],
+     [
+      -88.2275,
+      18.3425
+     ],
+     [
+      -88.2271,
+      18.3426
+     ],
+     [
+      -88.2266,
+      18.3431
+     ],
+     [
+      -88.2264,
+      18.3433
+     ],
+     [
+      -88.2258,
+      18.3435
+     ],
+     [
+      -88.2254,
+      18.3435
+     ],
+     [
+      -88.225,
+      18.3434
+     ],
+     [
+      -88.2248,
+      18.3436
+     ],
+     [
+      -88.2244,
+      18.3438
+     ],
+     [
+      -88.2241,
+      18.344
+     ],
+     [
+      -88.2238,
+      18.3441
+     ],
+     [
+      -88.2234,
+      18.3442
+     ],
+     [
+      -88.223,
+      18.3443
+     ],
+     [
+      -88.2228,
+      18.3445
+     ],
+     [
+      -88.2224,
+      18.3449
+     ],
+     [
+      -88.2221,
+      18.3451
+     ],
+     [
+      -88.2215,
+      18.3451
+     ],
+     [
+      -88.2211,
+      18.3453
+     ],
+     [
+      -88.2207,
+      18.3457
+     ],
+     [
+      -88.2204,
+      18.3458
+     ],
+     [
+      -88.22,
+      18.3459
+     ],
+     [
+      -88.2195,
+      18.3462
+     ],
+     [
+      -88.2192,
+      18.3466
+     ],
+     [
+      -88.2189,
+      18.3467
+     ],
+     [
+      -88.2182,
+      18.3467
+     ],
+     [
+      -88.2179,
+      18.3468
+     ],
+     [
+      -88.2176,
+      18.3473
+     ],
+     [
+      -88.2173,
+      18.3474
+     ],
+     [
+      -88.2169,
+      18.3476
+     ],
+     [
+      -88.2168,
+      18.3476
+     ],
+     [
+      -88.2163,
+      18.3478
+     ],
+     [
+      -88.2157,
+      18.3482
+     ],
+     [
+      -88.2155,
+      18.3486
+     ],
+     [
+      -88.215,
+      18.349
+     ],
+     [
+      -88.2144,
+      18.3492
+     ],
+     [
+      -88.2134,
+      18.3492
+     ],
+     [
+      -88.2132,
+      18.3493
+     ],
+     [
+      -88.2127,
+      18.3496
+     ],
+     [
+      -88.2123,
+      18.3499
+     ],
+     [
+      -88.2119,
+      18.35
+     ],
+     [
+      -88.2108,
+      18.35
+     ],
+     [
+      -88.2106,
+      18.3501
+     ],
+     [
+      -88.2103,
+      18.3504
+     ],
+     [
+      -88.2099,
+      18.3509
+     ],
+     [
+      -88.2094,
+      18.3509
+     ],
+     [
+      -88.209,
+      18.351
+     ],
+     [
+      -88.2084,
+      18.3514
+     ],
+     [
+      -88.2081,
+      18.3517
+     ],
+     [
+      -88.2075,
+      18.3517
+     ],
+     [
+      -88.2074,
+      18.3517
+     ],
+     [
+      -88.2066,
+      18.3518
+     ],
+     [
+      -88.2061,
+      18.3521
+     ],
+     [
+      -88.2057,
+      18.3524
+     ],
+     [
+      -88.2049,
+      18.3516
+     ],
+     [
+      -88.2041,
+      18.3508
+     ],
+     [
+      -88.2045,
+      18.3504
+     ],
+     [
+      -88.2049,
+      18.35
+     ],
+     [
+      -88.205,
+      18.3495
+     ],
+     [
+      -88.2051,
+      18.3491
+     ],
+     [
+      -88.2055,
+      18.3485
+     ],
+     [
+      -88.2062,
+      18.3478
+     ],
+     [
+      -88.2064,
+      18.3477
+     ],
+     [
+      -88.207,
+      18.3476
+     ],
+     [
+      -88.2076,
+      18.3474
+     ],
+     [
+      -88.2092,
+      18.3458
+     ],
+     [
+      -88.2108,
+      18.3441
+     ],
+     [
+      -88.2108,
+      18.3436
+     ],
+     [
+      -88.2109,
+      18.3432
+     ],
+     [
+      -88.2114,
+      18.3426
+     ],
+     [
+      -88.2116,
+      18.3422
+     ],
+     [
+      -88.2116,
+      18.3417
+     ],
+     [
+      -88.2119,
+      18.3412
+     ],
+     [
+      -88.2125,
+      18.3409
+     ],
+     [
+      -88.212,
+      18.3408
+     ],
+     [
+      -88.2109,
+      18.3409
+     ],
+     [
+      -88.2102,
+      18.3412
+     ],
+     [
+      -88.2097,
+      18.3418
+     ],
+     [
+      -88.2093,
+      18.3424
+     ],
+     [
+      -88.2084,
+      18.3426
+     ],
+     [
+      -88.2079,
+      18.3428
+     ],
+     [
+      -88.2074,
+      18.3434
+     ],
+     [
+      -88.2068,
+      18.3435
+     ],
+     [
+      -88.2064,
+      18.3435
+     ],
+     [
+      -88.206,
+      18.3438
+     ],
+     [
+      -88.2058,
+      18.3442
+     ],
+     [
+      -88.2053,
+      18.3442
+     ],
+     [
+      -88.2047,
+      18.3442
+     ],
+     [
+      -88.2037,
+      18.3442
+     ],
+     [
+      -88.2032,
+      18.3441
+     ],
+     [
+      -88.2026,
+      18.3437
+     ],
+     [
+      -88.2024,
+      18.3432
+     ],
+     [
+      -88.2024,
+      18.3416
+     ],
+     [
+      -88.2027,
+      18.3413
+     ],
+     [
+      -88.2031,
+      18.3409
+     ],
+     [
+      -88.2037,
+      18.3408
+     ],
+     [
+      -88.204,
+      18.3409
+     ],
+     [
+      -88.2043,
+      18.3407
+     ],
+     [
+      -88.2044,
+      18.3404
+     ],
+     [
+      -88.2048,
+      18.34
+     ],
+     [
+      -88.2053,
+      18.3399
+     ],
+     [
+      -88.2059,
+      18.3399
+     ],
+     [
+      -88.2066,
+      18.3393
+     ],
+     [
+      -88.2071,
+      18.3385
+     ],
+     [
+      -88.2078,
+      18.3383
+     ],
+     [
+      -88.2082,
+      18.3384
+     ],
+     [
+      -88.2087,
+      18.3378
+     ],
+     [
+      -88.21,
+      18.3367
+     ],
+     [
+      -88.2109,
+      18.3358
+     ],
+     [
+      -88.2118,
+      18.3358
+     ],
+     [
+      -88.2124,
+      18.3358
+     ],
+     [
+      -88.2127,
+      18.3356
+     ],
+     [
+      -88.213,
+      18.3352
+     ],
+     [
+      -88.2134,
+      18.335
+     ],
+     [
+      -88.214,
+      18.3349
+     ],
+     [
+      -88.2144,
+      18.3347
+     ],
+     [
+      -88.2147,
+      18.3343
+     ],
+     [
+      -88.2151,
+      18.3341
+     ],
+     [
+      -88.2153,
+      18.3341
+     ],
+     [
+      -88.2157,
+      18.3342
+     ],
+     [
+      -88.2161,
+      18.3343
+     ],
+     [
+      -88.2165,
+      18.3348
+     ],
+     [
+      -88.2172,
+      18.3356
+     ],
+     [
+      -88.2173,
+      18.3358
+     ],
+     [
+      -88.2168,
+      18.3364
+     ],
+     [
+      -88.2166,
+      18.3367
+     ],
+     [
+      -88.2165,
+      18.3374
+     ],
+     [
+      -88.2162,
+      18.338
+     ],
+     [
+      -88.216,
+      18.3383
+     ],
+     [
+      -88.2164,
+      18.3384
+     ],
+     [
+      -88.2168,
+      18.3381
+     ],
+     [
+      -88.2175,
+      18.3376
+     ],
+     [
+      -88.2184,
+      18.3367
+     ],
+     [
+      -88.2184,
+      18.3356
+     ],
+     [
+      -88.2187,
+      18.3353
+     ],
+     [
+      -88.219,
+      18.3351
+     ],
+     [
+      -88.2192,
+      18.3347
+     ],
+     [
+      -88.2191,
+      18.3343
+     ],
+     [
+      -88.2194,
+      18.3339
+     ],
+     [
+      -88.2197,
+      18.3336
+     ],
+     [
+      -88.2199,
+      18.333
+     ],
+     [
+      -88.22,
+      18.3325
+     ],
+     [
+      -88.2192,
+      18.3326
+     ],
+     [
+      -88.219,
+      18.3326
+     ],
+     [
+      -88.2186,
+      18.3328
+     ],
+     [
+      -88.2182,
+      18.3332
+     ],
+     [
+      -88.2173,
+      18.3334
+     ],
+     [
+      -88.2165,
+      18.3332
+     ],
+     [
+      -88.2159,
+      18.3324
+     ],
+     [
+      -88.2162,
+      18.3319
+     ],
+     [
+      -88.2169,
+      18.3314
+     ],
+     [
+      -88.2177,
+      18.331
+     ],
+     [
+      -88.2183,
+      18.3308
+     ],
+     [
+      -88.2184,
+      18.3307
+     ],
+     [
+      -88.2189,
+      18.3301
+     ],
+     [
+      -88.2196,
+      18.3299
+     ],
+     [
+      -88.2202,
+      18.3299
+     ],
+     [
+      -88.2209,
+      18.3298
+     ],
+     [
+      -88.2211,
+      18.3297
+     ],
+     [
+      -88.2214,
+      18.3294
+     ],
+     [
+      -88.2219,
+      18.3293
+     ],
+     [
+      -88.2222,
+      18.3293
+     ],
+     [
+      -88.2227,
+      18.3292
+     ],
+     [
+      -88.2231,
+      18.3293
+     ],
+     [
+      -88.2235,
+      18.3292
+     ],
+     [
+      -88.2242,
+      18.3291
+     ],
+     [
+      -88.2246,
+      18.3287
+     ],
+     [
+      -88.2251,
+      18.3283
+     ],
+     [
+      -88.225,
+      18.3273
+     ],
+     [
+      -88.225,
+      18.3261
+     ],
+     [
+      -88.2249,
+      18.325
+     ],
+     [
+      -88.2242,
+      18.3249
+     ],
+     [
+      -88.2231,
+      18.325
+     ],
+     [
+      -88.2226,
+      18.3249
+     ],
+     [
+      -88.2214,
+      18.3249
+     ],
+     [
+      -88.2212,
+      18.3249
+     ],
+     [
+      -88.2207,
+      18.3248
+     ],
+     [
+      -88.2202,
+      18.3244
+     ],
+     [
+      -88.2198,
+      18.3243
+     ],
+     [
+      -88.2193,
+      18.3242
+     ],
+     [
+      -88.2189,
+      18.3243
+     ],
+     [
+      -88.2185,
+      18.3246
+     ],
+     [
+      -88.2179,
+      18.3253
+     ],
+     [
+      -88.2171,
+      18.3262
+     ],
+     [
+      -88.2167,
+      18.3264
+     ],
+     [
+      -88.2164,
+      18.3265
+     ],
+     [
+      -88.2158,
+      18.3266
+     ],
+     [
+      -88.2155,
+      18.3268
+     ],
+     [
+      -88.215,
+      18.3269
+     ],
+     [
+      -88.2148,
+      18.3272
+     ],
+     [
+      -88.2146,
+      18.3276
+     ],
+     [
+      -88.2141,
+      18.3282
+     ],
+     [
+      -88.2132,
+      18.3292
+     ],
+     [
+      -88.2126,
+      18.3301
+     ],
+     [
+      -88.2122,
+      18.3301
+     ],
+     [
+      -88.2115,
+      18.3302
+     ],
+     [
+      -88.2106,
+      18.3309
+     ],
+     [
+      -88.2095,
+      18.3321
+     ],
+     [
+      -88.209,
+      18.3325
+     ],
+     [
+      -88.2087,
+      18.3326
+     ],
+     [
+      -88.2083,
+      18.3327
+     ],
+     [
+      -88.2081,
+      18.333
+     ],
+     [
+      -88.2082,
+      18.3335
+     ],
+     [
+      -88.2081,
+      18.3341
+     ],
+     [
+      -88.208,
+      18.3346
+     ],
+     [
+      -88.2074,
+      18.335
+     ],
+     [
+      -88.2067,
+      18.3352
+     ],
+     [
+      -88.2061,
+      18.3356
+     ],
+     [
+      -88.2057,
+      18.3359
+     ],
+     [
+      -88.2054,
+      18.3359
+     ],
+     [
+      -88.2049,
+      18.3359
+     ],
+     [
+      -88.2046,
+      18.3361
+     ],
+     [
+      -88.204,
+      18.3367
+     ],
+     [
+      -88.2035,
+      18.3373
+     ],
+     [
+      -88.2032,
+      18.3375
+     ],
+     [
+      -88.2028,
+      18.3376
+     ],
+     [
+      -88.2024,
+      18.3376
+     ],
+     [
+      -88.2021,
+      18.3378
+     ],
+     [
+      -88.2018,
+      18.3381
+     ],
+     [
+      -88.2015,
+      18.3384
+     ],
+     [
+      -88.1999,
+      18.3384
+     ],
+     [
+      -88.1997,
+      18.3387
+     ],
+     [
+      -88.1993,
+      18.3391
+     ],
+     [
+      -88.1985,
+      18.3391
+     ],
+     [
+      -88.1941,
+      18.3391
+     ],
+     [
+      -88.1887,
+      18.3392
+     ],
+     [
+      -88.186,
+      18.3392
+     ],
+     [
+      -88.1855,
+      18.3396
+     ],
+     [
+      -88.185,
+      18.3401
+     ],
+     [
+      -88.182,
+      18.34
+     ],
+     [
+      -88.1795,
+      18.34
+     ],
+     [
+      -88.1778,
+      18.3399
+     ],
+     [
+      -88.1772,
+      18.3404
+     ],
+     [
+      -88.1766,
+      18.3408
+     ],
+     [
+      -88.1761,
+      18.3409
+     ],
+     [
+      -88.175,
+      18.3408
+     ],
+     [
+      -88.1741,
+      18.341
+     ],
+     [
+      -88.1731,
+      18.3421
+     ],
+     [
+      -88.1725,
+      18.3425
+     ],
+     [
+      -88.1719,
+      18.3426
+     ],
+     [
+      -88.1719,
+      18.3429
+     ],
+     [
+      -88.1717,
+      18.3433
+     ],
+     [
+      -88.1716,
+      18.3437
+     ],
+     [
+      -88.1707,
+      18.3442
+     ],
+     [
+      -88.1701,
+      18.3443
+     ],
+     [
+      -88.1696,
+      18.3446
+     ],
+     [
+      -88.1692,
+      18.345
+     ],
+     [
+      -88.1685,
+      18.3458
+     ],
+     [
+      -88.1677,
+      18.3467
+     ],
+     [
+      -88.1667,
+      18.3468
+     ],
+     [
+      -88.1663,
+      18.347
+     ],
+     [
+      -88.1653,
+      18.3483
+     ],
+     [
+      -88.1636,
+      18.3484
+     ],
+     [
+      -88.1631,
+      18.3486
+     ],
+     [
+      -88.1626,
+      18.3491
+     ],
+     [
+      -88.1619,
+      18.3493
+     ],
+     [
+      -88.1616,
+      18.3495
+     ],
+     [
+      -88.1611,
+      18.3498
+     ],
+     [
+      -88.1605,
+      18.3499
+     ],
+     [
+      -88.1593,
+      18.3499
+     ],
+     [
+      -88.1589,
+      18.3503
+     ],
+     [
+      -88.1568,
+      18.3524
+     ],
+     [
+      -88.1556,
+      18.3524
+     ],
+     [
+      -88.155,
+      18.3525
+     ],
+     [
+      -88.1547,
+      18.3528
+     ],
+     [
+      -88.1542,
+      18.3531
+     ],
+     [
+      -88.1538,
+      18.3534
+     ],
+     [
+      -88.1531,
+      18.3537
+     ],
+     [
+      -88.1525,
+      18.3541
+     ],
+     [
+      -88.1521,
+      18.3541
+     ],
+     [
+      -88.1509,
+      18.3542
+     ],
+     [
+      -88.1505,
+      18.3544
+     ],
+     [
+      -88.1503,
+      18.3546
+     ],
+     [
+      -88.15,
+      18.3549
+     ],
+     [
+      -88.1493,
+      18.355
+     ],
+     [
+      -88.1489,
+      18.3552
+     ],
+     [
+      -88.1484,
+      18.3557
+     ],
+     [
+      -88.1475,
+      18.3568
+     ],
+     [
+      -88.1466,
+      18.3574
+     ],
+     [
+      -88.1461,
+      18.3575
+     ],
+     [
+      -88.1456,
+      18.3577
+     ],
+     [
+      -88.1454,
+      18.358
+     ],
+     [
+      -88.1451,
+      18.3583
+     ],
+     [
+      -88.1447,
+      18.3587
+     ],
+     [
+      -88.1445,
+      18.3589
+     ],
+     [
+      -88.144,
+      18.359
+     ],
+     [
+      -88.1434,
+      18.3591
+     ],
+     [
+      -88.1431,
+      18.3594
+     ],
+     [
+      -88.1424,
+      18.36
+     ],
+     [
+      -88.1421,
+      18.3605
+     ],
+     [
+      -88.1418,
+      18.3607
+     ],
+     [
+      -88.1411,
+      18.3609
+     ],
+     [
+      -88.1407,
+      18.361
+     ],
+     [
+      -88.1406,
+      18.3612
+     ],
+     [
+      -88.1402,
+      18.3615
+     ],
+     [
+      -88.1399,
+      18.3616
+     ],
+     [
+      -88.1391,
+      18.3616
+     ],
+     [
+      -88.1389,
+      18.3615
+     ],
+     [
+      -88.1382,
+      18.3617
+     ],
+     [
+      -88.1379,
+      18.362
+     ],
+     [
+      -88.1376,
+      18.3623
+     ],
+     [
+      -88.1372,
+      18.3624
+     ],
+     [
+      -88.1368,
+      18.3625
+     ],
+     [
+      -88.1366,
+      18.3626
+     ],
+     [
+      -88.1363,
+      18.3629
+     ],
+     [
+      -88.135,
+      18.3635
+     ],
+     [
+      -88.1347,
+      18.3639
+     ],
+     [
+      -88.1341,
+      18.3641
+     ],
+     [
+      -88.1336,
+      18.3642
+     ],
+     [
+      -88.1334,
+      18.3643
+     ],
+     [
+      -88.1332,
+      18.3645
+     ],
+     [
+      -88.1329,
+      18.3648
+     ],
+     [
+      -88.1321,
+      18.3649
+     ],
+     [
+      -88.1308,
+      18.3651
+     ],
+     [
+      -88.1305,
+      18.3653
+     ],
+     [
+      -88.1301,
+      18.3657
+     ],
+     [
+      -88.1294,
+      18.3658
+     ],
+     [
+      -88.1287,
+      18.3665
+     ],
+     [
+      -88.1284,
+      18.3667
+     ],
+     [
+      -88.1274,
+      18.3666
+     ],
+     [
+      -88.1267,
+      18.3667
+     ],
+     [
+      -88.1264,
+      18.3669
+     ],
+     [
+      -88.1264,
+      18.3671
+     ],
+     [
+      -88.126,
+      18.3675
+     ],
+     [
+      -88.1253,
+      18.3675
+     ],
+     [
+      -88.1229,
+      18.3676
+     ],
+     [
+      -88.1208,
+      18.3676
+     ],
+     [
+      -88.1202,
+      18.3675
+     ],
+     [
+      -88.1201,
+      18.3674
+     ],
+     [
+      -88.1198,
+      18.367
+     ],
+     [
+      -88.1193,
+      18.3667
+     ],
+     [
+      -88.1167,
+      18.3667
+     ],
+     [
+      -88.1136,
+      18.3666
+     ],
+     [
+      -88.1118,
+      18.3667
+     ],
+     [
+      -88.1114,
+      18.3671
+     ],
+     [
+      -88.1112,
+      18.3675
+     ],
+     [
+      -88.1099,
+      18.3675
+     ],
+     [
+      -88.1085,
+      18.3675
+     ],
+     [
+      -88.1078,
+      18.3679
+     ],
+     [
+      -88.1073,
+      18.3687
+     ],
+     [
+      -88.107,
+      18.369
+     ],
+     [
+      -88.1063,
+      18.3692
+     ],
+     [
+      -88.1059,
+      18.3693
+     ],
+     [
+      -88.1059,
+      18.37
+     ],
+     [
+      -88.1055,
+      18.3706
+     ],
+     [
+      -88.1038,
+      18.3722
+     ],
+     [
+      -88.1019,
+      18.374
+     ],
+     [
+      -88.1,
+      18.3759
+     ],
+     [
+      -88.0989,
+      18.376
+     ],
+     [
+      -88.0979,
+      18.3756
+     ],
+     [
+      -88.0974,
+      18.3751
+     ],
+     [
+      -88.0975,
+      18.3717
+     ],
+     [
+      -88.0978,
+      18.3712
+     ],
+     [
+      -88.0983,
+      18.3709
+     ],
+     [
+      -88.0979,
+      18.3705
+     ],
+     [
+      -88.0975,
+      18.3702
+     ],
+     [
+      -88.0974,
+      18.3696
+     ],
+     [
+      -88.0976,
+      18.3677
+     ],
+     [
+      -88.0978,
+      18.3672
+     ],
+     [
+      -88.0982,
+      18.3667
+     ],
+     [
+      -88.0984,
+      18.3662
+     ],
+     [
+      -88.0984,
+      18.364
+     ],
+     [
+      -88.0988,
+      18.3634
+     ],
+     [
+      -88.0991,
+      18.3627
+     ],
+     [
+      -88.0991,
+      18.3617
+     ],
+     [
+      -88.0992,
+      18.3612
+     ],
+     [
+      -88.0999,
+      18.3607
+     ],
+     [
+      -88.0998,
+      18.3602
+     ],
+     [
+      -88.0998,
+      18.3591
+     ],
+     [
+      -88.0984,
+      18.3591
+     ],
+     [
+      -88.098,
+      18.359
+     ],
+     [
+      -88.0975,
+      18.3586
+     ],
+     [
+      -88.0969,
+      18.3578
+     ],
+     [
+      -88.0965,
+      18.3574
+     ],
+     [
+      -88.0948,
+      18.3575
+     ],
+     [
+      -88.0944,
+      18.357
+     ],
+     [
+      -88.0934,
+      18.3559
+     ],
+     [
+      -88.0931,
+      18.3552
+     ],
+     [
+      -88.0932,
+      18.3548
+     ],
+     [
+      -88.0939,
+      18.3542
+     ],
+     [
+      -88.0943,
+      18.354
+     ],
+     [
+      -88.0948,
+      18.354
+     ],
+     [
+      -88.0949,
+      18.3538
+     ],
+     [
+      -88.0949,
+      18.3533
+     ],
+     [
+      -88.0947,
+      18.353
+     ],
+     [
+      -88.0941,
+      18.3524
+     ],
+     [
+      -88.094,
+      18.3504
+     ],
+     [
+      -88.0942,
+      18.3484
+     ],
+     [
+      -88.0943,
+      18.348
+     ],
+     [
+      -88.0947,
+      18.3473
+     ],
+     [
+      -88.0947,
+      18.3466
+     ],
+     [
+      -88.0953,
+      18.3461
+     ],
+     [
+      -88.0958,
+      18.3456
+     ],
+     [
+      -88.0957,
+      18.3451
+     ],
+     [
+      -88.0961,
+      18.3446
+     ],
+     [
+      -88.0964,
+      18.3441
+     ],
+     [
+      -88.0967,
+      18.3437
+     ],
+     [
+      -88.0967,
+      18.3432
+     ],
+     [
+      -88.0968,
+      18.3422
+     ],
+     [
+      -88.097,
+      18.3419
+     ],
+     [
+      -88.0972,
+      18.3416
+     ],
+     [
+      -88.0973,
+      18.3411
+     ],
+     [
+      -88.0973,
+      18.3405
+     ],
+     [
+      -88.0974,
+      18.34
+     ],
+     [
+      -88.0976,
+      18.3398
+     ],
+     [
+      -88.0978,
+      18.3395
+     ],
+     [
+      -88.0981,
+      18.3391
+     ],
+     [
+      -88.0982,
+      18.3387
+     ],
+     [
+      -88.0983,
+      18.3385
+     ],
+     [
+      -88.0982,
+      18.3383
+     ],
+     [
+      -88.0984,
+      18.3375
+     ],
+     [
+      -88.0982,
+      18.3365
+     ],
+     [
+      -88.0978,
+      18.3361
+     ],
+     [
+      -88.0975,
+      18.3358
+     ],
+     [
+      -88.0973,
+      18.3355
+     ],
+     [
+      -88.0973,
+      18.335
+     ],
+     [
+      -88.0972,
+      18.3347
+     ],
+     [
+      -88.0968,
+      18.3341
+     ],
+     [
+      -88.0966,
+      18.3331
+     ],
+     [
+      -88.0966,
+      18.332
+     ],
+     [
+      -88.0966,
+      18.3308
+     ],
+     [
+      -88.0961,
+      18.3303
+     ],
+     [
+      -88.0957,
+      18.33
+     ],
+     [
+      -88.0957,
+      18.3294
+     ],
+     [
+      -88.0957,
+      18.3267
+     ],
+     [
+      -88.0958,
+      18.3264
+     ],
+     [
+      -88.0964,
+      18.3259
+     ],
+     [
+      -88.0966,
+      18.325
+     ],
+     [
+      -88.0967,
+      18.3225
+     ],
+     [
+      -88.0971,
+      18.3219
+     ],
+     [
+      -88.0974,
+      18.3213
+     ],
+     [
+      -88.0974,
+      18.3192
+     ],
+     [
+      -88.0973,
+      18.3162
+     ],
+     [
+      -88.0974,
+      18.3157
+     ],
+     [
+      -88.0976,
+      18.3154
+     ],
+     [
+      -88.0978,
+      18.3152
+     ],
+     [
+      -88.0981,
+      18.315
+     ],
+     [
+      -88.0982,
+      18.3149
+     ],
+     [
+      -88.0982,
+      18.3132
+     ],
+     [
+      -88.0983,
+      18.312
+     ],
+     [
+      -88.0983,
+      18.3118
+     ],
+     [
+      -88.0984,
+      18.3114
+     ],
+     [
+      -88.0987,
+      18.311
+     ],
+     [
+      -88.0991,
+      18.3108
+     ],
+     [
+      -88.0991,
+      18.3096
+     ],
+     [
+      -88.0992,
+      18.3089
+     ],
+     [
+      -88.0991,
+      18.3076
+     ],
+     [
+      -88.0993,
+      18.3073
+     ],
+     [
+      -88.0995,
+      18.307
+     ],
+     [
+      -88.0999,
+      18.3065
+     ],
+     [
+      -88.0999,
+      18.3047
+     ],
+     [
+      -88.1,
+      18.3045
+     ],
+     [
+      -88.0999,
+      18.3041
+     ],
+     [
+      -88.0992,
+      18.3032
+     ],
+     [
+      -88.0991,
+      18.3028
+     ],
+     [
+      -88.099,
+      18.3023
+     ],
+     [
+      -88.0986,
+      18.3019
+     ],
+     [
+      -88.0983,
+      18.3016
+     ],
+     [
+      -88.0982,
+      18.3014
+     ],
+     [
+      -88.0982,
+      18.3001
+     ],
+     [
+      -88.098,
+      18.2996
+     ],
+     [
+      -88.0975,
+      18.2991
+     ],
+     [
+      -88.0974,
+      18.2989
+     ],
+     [
+      -88.0974,
+      18.2981
+     ],
+     [
+      -88.0981,
+      18.2976
+     ],
+     [
+      -88.0985,
+      18.2975
+     ],
+     [
+      -88.0991,
+      18.2975
+     ],
+     [
+      -88.0999,
+      18.2977
+     ],
+     [
+      -88.1005,
+      18.2978
+     ],
+     [
+      -88.1009,
+      18.2984
+     ],
+     [
+      -88.1012,
+      18.2989
+     ],
+     [
+      -88.1016,
+      18.2995
+     ],
+     [
+      -88.1017,
+      18.2999
+     ],
+     [
+      -88.1023,
+      18.2994
+     ],
+     [
+      -88.1025,
+      18.2991
+     ],
+     [
+      -88.1025,
+      18.2986
+     ],
+     [
+      -88.1026,
+      18.298
+     ],
+     [
+      -88.1025,
+      18.2975
+     ],
+     [
+      -88.1023,
+      18.2966
+     ],
+     [
+      -88.1025,
+      18.2957
+     ],
+     [
+      -88.1033,
+      18.295
+     ],
+     [
+      -88.1033,
+      18.2949
+     ],
+     [
+      -88.1033,
+      18.2925
+     ],
+     [
+      -88.1028,
+      18.2923
+     ],
+     [
+      -88.1024,
+      18.2922
+     ],
+     [
+      -88.1019,
+      18.2912
+     ],
+     [
+      -88.1017,
+      18.2907
+     ],
+     [
+      -88.1025,
+      18.2898
+     ],
+     [
+      -88.103,
+      18.2892
+     ],
+     [
+      -88.1033,
+      18.2889
+     ],
+     [
+      -88.1034,
+      18.2882
+     ],
+     [
+      -88.1035,
+      18.288
+     ],
+     [
+      -88.1039,
+      18.2874
+     ],
+     [
+      -88.1042,
+      18.2869
+     ],
+     [
+      -88.1041,
+      18.2865
+     ],
+     [
+      -88.1038,
+      18.2861
+     ],
+     [
+      -88.1034,
+      18.2856
+     ],
+     [
+      -88.1033,
+      18.2851
+     ],
+     [
+      -88.1029,
+      18.2846
+     ],
+     [
+      -88.1023,
+      18.2839
+     ],
+     [
+      -88.1021,
+      18.2839
+     ],
+     [
+      -88.1019,
+      18.284
+     ],
+     [
+      -88.1016,
+      18.2844
+     ],
+     [
+      -88.1009,
+      18.2848
+     ],
+     [
+      -88.1006,
+      18.2849
+     ],
+     [
+      -88.1004,
+      18.285
+     ],
+     [
+      -88.0999,
+      18.285
+     ],
+     [
+      -88.0995,
+      18.2853
+     ],
+     [
+      -88.0991,
+      18.2854
+     ],
+     [
+      -88.0987,
+      18.2854
+     ],
+     [
+      -88.0982,
+      18.2855
+     ],
+     [
+      -88.0975,
+      18.2855
+     ],
+     [
+      -88.097,
+      18.2856
+     ],
+     [
+      -88.0964,
+      18.2858
+     ],
+     [
+      -88.0956,
+      18.2858
+     ],
+     [
+      -88.0951,
+      18.2853
+     ],
+     [
+      -88.095,
+      18.2842
+     ],
+     [
+      -88.095,
+      18.2829
+     ],
+     [
+      -88.0951,
+      18.2823
+     ],
+     [
+      -88.0959,
+      18.2815
+     ],
+     [
+      -88.0965,
+      18.281
+     ],
+     [
+      -88.0966,
+      18.2806
+     ],
+     [
+      -88.0968,
+      18.2798
+     ],
+     [
+      -88.097,
+      18.2795
+     ],
+     [
+      -88.0974,
+      18.279
+     ],
+     [
+      -88.0975,
+      18.2772
+     ],
+     [
+      -88.0976,
+      18.2716
+     ],
+     [
+      -88.0975,
+      18.2689
+     ],
+     [
+      -88.0981,
+      18.2684
+     ],
+     [
+      -88.0982,
+      18.2682
+     ],
+     [
+      -88.0983,
+      18.2672
+     ],
+     [
+      -88.0979,
+      18.2655
+     ],
+     [
+      -88.0982,
+      18.2614
+     ],
+     [
+      -88.0976,
+      18.2607
+     ],
+     [
+      -88.0975,
+      18.2603
+     ],
+     [
+      -88.0974,
+      18.2579
+     ],
+     [
+      -88.0974,
+      18.2557
+     ],
+     [
+      -88.097,
+      18.2552
+     ],
+     [
+      -88.0967,
+      18.2548
+     ],
+     [
+      -88.0965,
+      18.2528
+     ],
+     [
+      -88.0967,
+      18.2494
+     ],
+     [
+      -88.0966,
+      18.2465
+     ],
+     [
+      -88.0962,
+      18.246
+     ],
+     [
+      -88.0959,
+      18.2456
+     ],
+     [
+      -88.0957,
+      18.2446
+     ],
+     [
+      -88.0958,
+      18.2427
+     ],
+     [
+      -88.0957,
+      18.2416
+     ],
+     [
+      -88.095,
+      18.2407
+     ],
+     [
+      -88.0949,
+      18.2396
+     ],
+     [
+      -88.095,
+      18.2332
+     ],
+     [
+      -88.0949,
+      18.2209
+     ],
+     [
+      -88.0952,
+      18.2209
+     ],
+     [
+      -88.0948,
+      18.2205
+     ],
+     [
+      -88.0945,
+      18.2202
+     ],
+     [
+      -88.0943,
+      18.2198
+     ],
+     [
+      -88.0942,
+      18.2194
+     ],
+     [
+      -88.0942,
+      18.2192
+     ],
+     [
+      -88.0939,
+      18.2187
+     ],
+     [
+      -88.0936,
+      18.2183
+     ],
+     [
+      -88.0935,
+      18.2179
+     ],
+     [
+      -88.0935,
+      18.2171
+     ],
+     [
+      -88.0934,
+      18.2165
+     ],
+     [
+      -88.0926,
+      18.2158
+     ],
+     [
+      -88.0926,
+      18.2152
+     ],
+     [
+      -88.0924,
+      18.2147
+     ],
+     [
+      -88.0923,
+      18.2144
+     ],
+     [
+      -88.0918,
+      18.2142
+     ],
+     [
+      -88.0912,
+      18.2141
+     ],
+     [
+      -88.0906,
+      18.2139
+     ],
+     [
+      -88.0902,
+      18.2135
+     ],
+     [
+      -88.0902,
+      18.2132
+     ],
+     [
+      -88.0901,
+      18.2123
+     ],
+     [
+      -88.0901,
+      18.2117
+     ],
+     [
+      -88.0898,
+      18.2113
+     ],
+     [
+      -88.0894,
+      18.2109
+     ],
+     [
+      -88.0897,
+      18.2105
+     ],
+     [
+      -88.0901,
+      18.2101
+     ],
+     [
+      -88.0902,
+      18.2099
+     ],
+     [
+      -88.0904,
+      18.2094
+     ],
+     [
+      -88.0908,
+      18.2087
+     ],
+     [
+      -88.0909,
+      18.2084
+     ],
+     [
+      -88.0905,
+      18.208
+     ],
+     [
+      -88.0902,
+      18.2075
+     ],
+     [
+      -88.0902,
+      18.207
+     ],
+     [
+      -88.0902,
+      18.2057
+     ],
+     [
+      -88.0905,
+      18.2055
+     ],
+     [
+      -88.0909,
+      18.2049
+     ],
+     [
+      -88.0911,
+      18.2046
+     ],
+     [
+      -88.0911,
+      18.2035
+     ],
+     [
+      -88.0913,
+      18.2031
+     ],
+     [
+      -88.0915,
+      18.2029
+     ],
+     [
+      -88.0919,
+      18.2026
+     ],
+     [
+      -88.0919,
+      18.2024
+     ],
+     [
+      -88.092,
+      18.1958
+     ],
+     [
+      -88.0919,
+      18.1919
+     ],
+     [
+      -88.0921,
+      18.1916
+     ],
+     [
+      -88.0925,
+      18.1911
+     ],
+     [
+      -88.0926,
+      18.1906
+     ],
+     [
+      -88.0927,
+      18.1902
+     ],
+     [
+      -88.0926,
+      18.1896
+     ],
+     [
+      -88.0926,
+      18.1894
+     ],
+     [
+      -88.0928,
+      18.1891
+     ],
+     [
+      -88.0931,
+      18.1889
+     ],
+     [
+      -88.0934,
+      18.1886
+     ],
+     [
+      -88.0937,
+      18.1883
+     ],
+     [
+      -88.0936,
+      18.1878
+     ],
+     [
+      -88.0936,
+      18.1875
+     ],
+     [
+      -88.0939,
+      18.187
+     ],
+     [
+      -88.0944,
+      18.1867
+     ],
+     [
+      -88.0944,
+      18.1861
+     ],
+     [
+      -88.0945,
+      18.1851
+     ],
+     [
+      -88.0944,
+      18.1836
+     ],
+     [
+      -88.0946,
+      18.1833
+     ],
+     [
+      -88.0951,
+      18.1827
+     ],
+     [
+      -88.0952,
+      18.1818
+     ],
+     [
+      -88.0953,
+      18.1795
+     ],
+     [
+      -88.0952,
+      18.1773
+     ],
+     [
+      -88.0951,
+      18.1761
+     ],
+     [
+      -88.0954,
+      18.1756
+     ],
+     [
+      -88.0958,
+      18.1752
+     ],
+     [
+      -88.0961,
+      18.175
+     ],
+     [
+      -88.096,
+      18.1637
+     ],
+     [
+      -88.0964,
+      18.1629
+     ],
+     [
+      -88.0968,
+      18.1627
+     ],
+     [
+      -88.0969,
+      18.1623
+     ],
+     [
+      -88.0968,
+      18.1598
+     ],
+     [
+      -88.0969,
+      18.1582
+     ],
+     [
+      -88.0969,
+      18.1559
+     ],
+     [
+      -88.0975,
+      18.1553
+     ],
+     [
+      -88.0978,
+      18.1549
+     ],
+     [
+      -88.0978,
+      18.1526
+     ],
+     [
+      -88.0978,
+      18.1518
+     ],
+     [
+      -88.0981,
+      18.1512
+     ],
+     [
+      -88.0985,
+      18.1509
+     ],
+     [
+      -88.0986,
+      18.1505
+     ],
+     [
+      -88.0986,
+      18.1467
+     ],
+     [
+      -88.0987,
+      18.145
+     ],
+     [
+      -88.0986,
+      18.1442
+     ],
+     [
+      -88.099,
+      18.1437
+     ],
+     [
+      -88.0993,
+      18.1435
+     ],
+     [
+      -88.0994,
+      18.1421
+     ],
+     [
+      -88.0994,
+      18.141
+     ],
+     [
+      -88.099,
+      18.1405
+     ],
+     [
+      -88.0986,
+      18.1398
+     ],
+     [
+      -88.0985,
+      18.1389
+     ],
+     [
+      -88.0984,
+      18.1378
+     ],
+     [
+      -88.0989,
+      18.1371
+     ],
+     [
+      -88.0993,
+      18.1367
+     ],
+     [
+      -88.0993,
+      18.136
+     ],
+     [
+      -88.0994,
+      18.135
+     ],
+     [
+      -88.1009,
+      18.1336
+     ],
+     [
+      -88.102,
+      18.1325
+     ],
+     [
+      -88.1019,
+      18.1302
+     ],
+     [
+      -88.1019,
+      18.1204
+     ],
+     [
+      -88.1019,
+      18.12
+     ],
+     [
+      -88.42,
+      18.12
+     ],
+     [
+      -88.42,
+      18.52
+     ],
+     [
+      -88.2708,
+      18.52
+     ]
+    ]
+   }
+  ]
+ }
+}

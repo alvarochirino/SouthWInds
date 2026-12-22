@@ -1,0 +1,11 @@
+{
+  "recommendations": [
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "ckolkman.vscode-postgres",
+    "ritwickdey.liveserver",
+    "ms-azuretools.vscode-docker",
+    "humao.rest-client",
+    "bierner.markdown-mermaid"
+  ]
+}

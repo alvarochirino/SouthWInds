@@ -1,0 +1,122 @@
+[
+ {
+  "id": "H01",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Acta de aprobación y responsables",
+   "hito": "Inicio formal del POA",
+   "id": "H01",
+   "mes": 1
+  }
+ },
+ {
+  "id": "H02",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "WBS y presupuesto codificados",
+   "hito": "Consolidación de WBS y presupuesto",
+   "id": "H02",
+   "mes": 2
+  }
+ },
+ {
+  "id": "H03",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Informe T1",
+   "hito": "Primera evaluación trimestral",
+   "id": "H03",
+   "mes": 3
+  }
+ },
+ {
+  "id": "H04",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Matriz de paquetes aprobados para desarrollo",
+   "hito": "Validación de paquetes prioritarios",
+   "id": "H04",
+   "mes": 4
+  }
+ },
+ {
+  "id": "H05",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Informes técnicos y registro de permisos",
+   "hito": "Avance de estudios y permisos",
+   "id": "H05",
+   "mes": 5
+  }
+ },
+ {
+  "id": "H06",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Informe T2",
+   "hito": "Segunda evaluación trimestral",
+   "id": "H06",
+   "mes": 6
+  }
+ },
+ {
+  "id": "H07",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Actas y aprobaciones correspondientes",
+   "hito": "Revisión de decisiones de inversión",
+   "id": "H07",
+   "mes": 7
+  }
+ },
+ {
+  "id": "H08",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Registro contractual y financiero",
+   "hito": "Seguimiento de contrataciones y financiación",
+   "id": "H08",
+   "mes": 8
+  }
+ },
+ {
+  "id": "H09",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Informe T3",
+   "hito": "Tercera evaluación trimestral",
+   "id": "H09",
+   "mes": 9
+  }
+ },
+ {
+  "id": "H10",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Informe de ejecución",
+   "hito": "Evaluación de avance físico y económico",
+   "id": "H10",
+   "mes": 10
+  }
+ },
+ {
+  "id": "H11",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Proyección de cierre",
+   "hito": "Preparación del cierre anual",
+   "id": "H11",
+   "mes": 11
+  }
+ },
+ {
+  "id": "H12",
+  "datos": {
+   "estado": "No iniciada",
+   "evidencia": "Informe anual y plan siguiente",
+   "hito": "Evaluación anual y POA 2028",
+   "id": "H12",
+   "mes": 12
+  }
+ }
+]

@@ -1,0 +1,108 @@
+/* =====================================================================
+ * 15 · Distribución responsiva, formularios y administración de usuarios
+ * Se carga al final: ajusta la barra superior, los formularios y los modales
+ * en escritorio, tableta y teléfono sin tocar la línea gráfica Southwinds.
+ * ===================================================================== */
+
+/* ---------- Formularios: campos alineados y acciones consistentes ---------- */
+form .g2,form .g3{align-items:end}                       /* etiquetas de 1 o 2 líneas: las cajas quedan alineadas */
+.field{min-width:0}
+.field input,.field select,.field textarea{margin-top:2px}
+textarea{min-height:84px;resize:vertical}
+input[type="color"]{padding:3px;height:38px;cursor:pointer}
+input[type="checkbox"],input[type="radio"]{width:auto}
+.check{display:flex;gap:8px;align-items:flex-start;font-size:13px;color:var(--ink);cursor:pointer}
+.check input{margin-top:3px;flex:none;accent-color:var(--navy)}
+.acciones{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.acciones.fin{justify-content:flex-end}
+.modal .panel h2{margin-bottom:4px}
+.modal .panel:has(#fUsr){width:min(640px,100%)}
+.err:empty{min-height:0}
+
+/* ---------- Barra superior: contexto · búsqueda · usuario ---------- */
+.topbar{display:grid;align-items:center;column-gap:16px;row-gap:10px;
+  grid-template-columns:auto minmax(200px,1fr) auto;grid-template-areas:"ctx search user"}
+.topbar .ctx{grid-area:ctx;flex-wrap:nowrap}
+.topbar .gsearch{grid-area:search;width:100%;max-width:400px;justify-self:end;min-width:0}
+.topbar .user{grid-area:user;flex-wrap:nowrap;justify-content:flex-end}
+#projBox,#distBox{display:flex;gap:8px;align-items:center;min-width:0}
+.topbar select{max-width:240px;text-overflow:ellipsis}
+@media (max-width:1560px){.user .uname{display:none}}
+@media (max-width:1399px){
+  .topbar{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"ctx ctx" "search user"}
+  .topbar .gsearch{max-width:none;justify-self:stretch}
+}
+
+/* Avatar = botón «Mi cuenta» */
+.user button.av{border:0;padding:0;cursor:pointer;font:700 11px var(--f-body);color:#fff}
+.user button.av:hover{box-shadow:0 0 0 2px var(--gold)}
+.user button.av:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ---------- Tablas que pasan a tarjetas en el teléfono ---------- */
+.ucell{display:flex;gap:10px;align-items:center;min-width:0}
+.ucell .av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 11px var(--f-body);flex:none}
+.ucell b{display:block;font-weight:600}
+.ucell small{display:block;color:var(--muted);font-size:12px}
+.mico{width:16px;height:16px;stroke:var(--navy);fill:none;stroke-width:1.7;flex:none}
+tr.off td{opacity:.55}
+.matriz th:not(:first-child),.matriz td:not(:first-child){text-align:center}
+.acc{display:inline-block;font:600 10px var(--f-body);letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px}
+.acc-E{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}
+.acc-L{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--gold-ink)}
+.rolcards{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.rolcards .panel{padding:16px}
+
+/* ---------- Tableta y teléfono (riel arriba) ---------- */
+@media (max-width:880px){
+  .topbar{position:static;padding-block:12px}            /* solo el riel compacto queda fijo: más espacio para el contenido */
+  .demoband{font-size:11.5px;line-height:1.4;align-items:flex-start;padding-block:8px}
+  main{padding-block:18px 48px}
+  header.top{margin-bottom:10px;align-items:flex-start}
+  /* Objetivos táctiles de 40 px y texto de 16 px en campos (evita el zoom automático de iOS) */
+  .btn{min-height:40px;padding:8px 14px}
+  .user .btn{min-height:36px}
+  input,select,textarea{font-size:16px;min-height:42px}
+  input[type="checkbox"],input[type="radio"]{min-height:0}
+  .tabs button{padding:11px 12px}
+  nav button{padding:11px 10px}
+  /* Modal como hoja inferior */
+  .modal{align-items:end;padding:0}
+  .modal .panel,.modal .panel:has(#fUsr){width:100%;max-height:92dvh;border-radius:18px 18px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+  .modal .acciones .btn{flex:1 1 auto;justify-content:center}
+}
+
+/* ---------- Teléfono ---------- */
+@media (max-width:600px){
+  .topbar{grid-template-columns:minmax(0,1fr);grid-template-areas:"ctx" "user" "search"}
+  .topbar .ctx{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;width:100%}
+  #projBox,#distBox{width:100%}
+  #projBox>label,#projBox>span:first-child,#distBox>label{flex:0 0 64px}
+  #projBox select,#distBox select{flex:1 1 auto;max-width:none;width:100%}
+  .topbar .user{justify-content:flex-start;flex-wrap:wrap}
+  .topbar .user .btn{flex:1 1 auto;justify-content:center}
+  #login .art{min-height:320px}
+  .lfacts>div{font-size:15px}
+  section.view{gap:12px}
+  .panel{padding:16px}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .kpi{padding:12px}
+  .kpi .v{font-size:20px}
+  .kpi .s{font-size:11.5px}
+  .phero{padding:20px 16px}
+  /* Tablas marcadas .rtable: cada fila es una tarjeta con etiqueta : valor */
+  .tblwrap:has(.rtable){border:0;overflow:visible}
+  .rtable,.rtable tbody,.rtable tr,.rtable td{display:block;width:100%}
+  .rtable thead{display:none}
+  .rtable tr{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px;background:var(--surface)}
+  .rtable td{border:0;padding:4px 0;white-space:normal;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:right}
+  .rtable td::before{content:attr(data-label);flex:none;text-align:left;color:var(--muted);font:600 10px var(--f-body);letter-spacing:.1em;text-transform:uppercase}
+  .rtable td[data-label="Usuario"]{display:block;text-align:left;padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:4px}
+  .rtable td[data-label="Usuario"]::before,.rtable td[data-label="Acciones"]::before{display:none}
+  .rtable td[data-label="Acciones"] .acciones{width:100%}
+  .rtable td[data-label="Acciones"] .btn{flex:1 1 auto;justify-content:center}
+  .rtable tbody tr:hover{background:var(--surface)}
+}
+@media (max-width:359px){.kpis{grid-template-columns:1fr}}
+@media (min-width:601px){.rtable .acciones{flex-wrap:nowrap}}
+.matriz td:first-child,.matriz th:first-child{min-width:190px}
+@media (min-width:601px){.demoband b{white-space:nowrap}}

@@ -1,0 +1,39 @@
+# Desarrollo y demostración con un solo comando:
+#   docker compose up --build
+# Luego abra http://localhost:3000  (la base se migra y se siembra con los datos de demostración)
+# Para probar el modo producción en local: SEMILLA=produccion DEMO_MODE=false NODE_ENV=production
+#   JWT_SECRET=<32+ caracteres> ADMIN_EMAIL=… ADMIN_PASSWORD=… docker compose up --build
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: atlas
+      POSTGRES_PASSWORD: atlas
+      POSTGRES_DB: atlas_ocoro
+    volumes: [ "pgdata:/var/lib/postgresql/data" ]
+    ports: [ "5432:5432" ]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atlas -d atlas_ocoro"]
+      interval: 5s
+      retries: 10
+
+  app:
+    build: .
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      DATABASE_URL: postgres://atlas:atlas@db:5432/atlas_ocoro
+      DB_SSL: "false"
+      NODE_ENV: ${NODE_ENV:-development}
+      JWT_SECRET: ${JWT_SECRET:-desarrollo-local-cambiar-este-secreto-largo}
+      DEMO_MODE: ${DEMO_MODE:-true}
+      SEMILLA: ${SEMILLA:-demo}            # produccion en un servidor real
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      ADMIN_NOMBRE: ${ADMIN_NOMBRE:-}
+      STORAGE_DIR: backend/almacenamiento
+    volumes: [ "archivos:/app/backend/almacenamiento" ]
+    ports: [ "3000:3000" ]
+
+volumes:
+  pgdata:
+  archivos:

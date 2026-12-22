@@ -1,0 +1,899 @@
+[
+ {
+  "id": "AM-01",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-01",
+   "meta": null,
+   "nombre": "Obligaciones ambientales cumplidas",
+   "responsable": "Ambiental",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-02",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-02",
+   "meta": null,
+   "nombre": "Permisos ambientales vigentes",
+   "responsable": "Ambiental / Legal",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-03",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-03",
+   "meta": null,
+   "nombre": "Superficie bajo conservación",
+   "responsable": "Ambiental",
+   "semaforo": "Gris",
+   "unidad": "ha",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-04",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-04",
+   "meta": null,
+   "nombre": "Superficie restaurada",
+   "responsable": "Ambiental",
+   "semaforo": "Gris",
+   "unidad": "ha",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-05",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-05",
+   "meta": null,
+   "nombre": "Supervivencia de restauración",
+   "responsable": "Ambiental",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-06",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-06",
+   "meta": null,
+   "nombre": "Consumo de agua",
+   "responsable": "Operaciones",
+   "semaforo": "Gris",
+   "unidad": "m³",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-07",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-07",
+   "meta": null,
+   "nombre": "Residuos generados",
+   "responsable": "Operaciones",
+   "semaforo": "Gris",
+   "unidad": "Toneladas",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-08",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-08",
+   "meta": null,
+   "nombre": "Residuos valorizados o reciclados",
+   "responsable": "Operaciones",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-09",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-09",
+   "meta": null,
+   "nombre": "Incidentes ambientales",
+   "responsable": "Ambiental",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-10",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-10",
+   "meta": null,
+   "nombre": "Acciones correctivas ambientales cerradas",
+   "responsable": "Ambiental",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "AM-11",
+  "datos": {
+   "grupo": "Ambientales",
+   "id": "AM-11",
+   "meta": null,
+   "nombre": "Activos evaluados frente a riesgos climáticos",
+   "responsable": "ESG / Ingeniería",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "CO-01",
+  "datos": {
+   "grupo": "Comerciales",
+   "id": "CO-01",
+   "meta": null,
+   "nombre": "Prospectos comerciales identificados",
+   "responsable": "Comercial",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "CO-02",
+  "datos": {
+   "grupo": "Comerciales",
+   "id": "CO-02",
+   "meta": null,
+   "nombre": "Prospectos calificados",
+   "responsable": "Comercial",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "CO-03",
+  "datos": {
+   "grupo": "Comerciales",
+   "id": "CO-03",
+   "meta": null,
+   "nombre": "Presentaciones comerciales realizadas",
+   "responsable": "Comercial",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "CO-04",
+  "datos": {
+   "grupo": "Comerciales",
+   "id": "CO-04",
+   "meta": null,
+   "nombre": "Propuestas emitidas",
+   "responsable": "Comercial",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "CO-05",
+  "datos": {
+   "grupo": "Comerciales",
+   "id": "CO-05",
+   "meta": null,
+   "nombre": "Reservas o compromisos comerciales",
+   "responsable": "Comercial",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "CO-06",
+  "datos": {
+   "grupo": "Comerciales",
+   "id": "CO-06",
+   "meta": null,
+   "nombre": "Contratos de venta firmados",
+   "responsable": "Comercial / Legal",
+   "semaforo": "Gris",
+   "unidad": "Número / USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "CO-07",
+  "datos": {
+   "grupo": "Comerciales",
+   "id": "CO-07",
+   "meta": null,
+   "nombre": "Ingresos comerciales cobrados",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "CO-08",
+  "datos": {
+   "grupo": "Comerciales",
+   "id": "CO-08",
+   "meta": null,
+   "nombre": "Conversión comercial",
+   "responsable": "Comercial",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "EN-01",
+  "datos": {
+   "grupo": "Energía",
+   "id": "EN-01",
+   "meta": null,
+   "nombre": "Demanda energética estimada",
+   "responsable": "Energía",
+   "semaforo": "Gris",
+   "unidad": "MWh/año",
+   "valor": null
+  }
+ },
+ {
+  "id": "EN-02",
+  "datos": {
+   "grupo": "Energía",
+   "id": "EN-02",
+   "meta": null,
+   "nombre": "Capacidad solar diseñada",
+   "responsable": "Ingeniería",
+   "semaforo": "Gris",
+   "unidad": "MWp o MWac",
+   "valor": null
+  }
+ },
+ {
+  "id": "EN-03",
+  "datos": {
+   "grupo": "Energía",
+   "id": "EN-03",
+   "meta": null,
+   "nombre": "Capacidad solar instalada",
+   "responsable": "Ingeniería",
+   "semaforo": "Gris",
+   "unidad": "MWp o MWac",
+   "valor": null
+  }
+ },
+ {
+  "id": "EN-04",
+  "datos": {
+   "grupo": "Energía",
+   "id": "EN-04",
+   "meta": null,
+   "nombre": "Energía renovable producida",
+   "responsable": "Operación energética",
+   "semaforo": "Gris",
+   "unidad": "MWh",
+   "valor": null
+  }
+ },
+ {
+  "id": "EN-05",
+  "datos": {
+   "grupo": "Energía",
+   "id": "EN-05",
+   "meta": null,
+   "nombre": "Porcentaje de autoconsumo renovable",
+   "responsable": "Energía",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "EN-06",
+  "datos": {
+   "grupo": "Energía",
+   "id": "EN-06",
+   "meta": null,
+   "nombre": "Disponibilidad de la instalación",
+   "responsable": "Operador",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "EN-07",
+  "datos": {
+   "grupo": "Energía",
+   "id": "EN-07",
+   "meta": null,
+   "nombre": "Ahorro energético estimado",
+   "responsable": "Finanzas / Energía",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "EN-08",
+  "datos": {
+   "grupo": "Energía",
+   "id": "EN-08",
+   "meta": null,
+   "nombre": "Emisiones evitadas estimadas",
+   "responsable": "ESG",
+   "semaforo": "Gris",
+   "unidad": "tCO₂e",
+   "valor": null
+  }
+ },
+ {
+  "id": "ES-01",
+  "datos": {
+   "grupo": "Estratégicos",
+   "id": "ES-01",
+   "meta": null,
+   "nombre": "Cumplimiento global del POA",
+   "responsable": "Dirección ejecutiva / PMO",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "ES-02",
+  "datos": {
+   "grupo": "Estratégicos",
+   "id": "ES-02",
+   "meta": null,
+   "nombre": "Capítulos con plan operativo actualizado",
+   "responsable": "PMO",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "ES-03",
+  "datos": {
+   "grupo": "Estratégicos",
+   "id": "ES-03",
+   "meta": null,
+   "nombre": "Hitos estratégicos cumplidos",
+   "responsable": "PMO",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "ES-04",
+  "datos": {
+   "grupo": "Estratégicos",
+   "id": "ES-04",
+   "meta": null,
+   "nombre": "Decisiones críticas resueltas",
+   "responsable": "Dirección ejecutiva",
+   "semaforo": "Gris",
+   "unidad": "Número / %",
+   "valor": null
+  }
+ },
+ {
+  "id": "ES-05",
+  "datos": {
+   "grupo": "Estratégicos",
+   "id": "ES-05",
+   "meta": null,
+   "nombre": "Paquetes prioritarios con madurez suficiente",
+   "responsable": "Dirección de desarrollo",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "ES-06",
+  "datos": {
+   "grupo": "Estratégicos",
+   "id": "ES-06",
+   "meta": null,
+   "nombre": "Desviaciones críticas abiertas",
+   "responsable": "PMO",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "ES-07",
+  "datos": {
+   "grupo": "Estratégicos",
+   "id": "ES-07",
+   "meta": null,
+   "nombre": "Acciones correctivas cerradas",
+   "responsable": "Responsables funcionales",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "FC-01",
+  "datos": {
+   "grupo": "Finanzas climáticas",
+   "id": "FC-01",
+   "meta": null,
+   "nombre": "Oportunidades de financiación identificadas",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "FC-02",
+  "datos": {
+   "grupo": "Finanzas climáticas",
+   "id": "FC-02",
+   "meta": null,
+   "nombre": "Oportunidades con elegibilidad evaluada",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "FC-03",
+  "datos": {
+   "grupo": "Finanzas climáticas",
+   "id": "FC-03",
+   "meta": null,
+   "nombre": "Solicitudes preparadas",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "FC-04",
+  "datos": {
+   "grupo": "Finanzas climáticas",
+   "id": "FC-04",
+   "meta": null,
+   "nombre": "Solicitudes presentadas",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "FC-05",
+  "datos": {
+   "grupo": "Finanzas climáticas",
+   "id": "FC-05",
+   "meta": null,
+   "nombre": "Financiación aprobada",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FC-06",
+  "datos": {
+   "grupo": "Finanzas climáticas",
+   "id": "FC-06",
+   "meta": null,
+   "nombre": "Financiación contratada",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FC-07",
+  "datos": {
+   "grupo": "Finanzas climáticas",
+   "id": "FC-07",
+   "meta": null,
+   "nombre": "Financiación desembolsada",
+   "responsable": "Tesorería",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FC-08",
+  "datos": {
+   "grupo": "Finanzas climáticas",
+   "id": "FC-08",
+   "meta": null,
+   "nombre": "Tiempo medio de evaluación",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "Días",
+   "valor": null
+  }
+ },
+ {
+  "id": "FC-09",
+  "datos": {
+   "grupo": "Finanzas climáticas",
+   "id": "FC-09",
+   "meta": null,
+   "nombre": "Solicitudes pendientes de respuesta",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "FI-01",
+  "datos": {
+   "grupo": "Físicos y técnicos",
+   "id": "FI-01",
+   "meta": null,
+   "nombre": "Estudios técnicos completados",
+   "responsable": "Ingeniería",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "FI-02",
+  "datos": {
+   "grupo": "Físicos y técnicos",
+   "id": "FI-02",
+   "meta": null,
+   "nombre": "Diseños aprobados",
+   "responsable": "Ingeniería",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "FI-03",
+  "datos": {
+   "grupo": "Físicos y técnicos",
+   "id": "FI-03",
+   "meta": null,
+   "nombre": "Paquetes de infraestructura definidos",
+   "responsable": "Desarrollo",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "FI-04",
+  "datos": {
+   "grupo": "Físicos y técnicos",
+   "id": "FI-04",
+   "meta": null,
+   "nombre": "Obras autorizadas iniciadas",
+   "responsable": "Ingeniería / PMO",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "FI-05",
+  "datos": {
+   "grupo": "Físicos y técnicos",
+   "id": "FI-05",
+   "meta": null,
+   "nombre": "Avance físico de obras",
+   "responsable": "Supervisión",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "FI-06",
+  "datos": {
+   "grupo": "Físicos y técnicos",
+   "id": "FI-06",
+   "meta": null,
+   "nombre": "Obras recibidas",
+   "responsable": "Dirección técnica",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "FI-07",
+  "datos": {
+   "grupo": "Físicos y técnicos",
+   "id": "FI-07",
+   "meta": null,
+   "nombre": "Desviación física respecto al programa",
+   "responsable": "PMO",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "FN-01",
+  "datos": {
+   "grupo": "Financieros",
+   "id": "FN-01",
+   "meta": null,
+   "nombre": "Presupuesto anual aprobado",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FN-02",
+  "datos": {
+   "grupo": "Financieros",
+   "id": "FN-02",
+   "meta": null,
+   "nombre": "Presupuesto comprometido",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FN-03",
+  "datos": {
+   "grupo": "Financieros",
+   "id": "FN-03",
+   "meta": null,
+   "nombre": "Gasto ejecutado",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FN-04",
+  "datos": {
+   "grupo": "Financieros",
+   "id": "FN-04",
+   "meta": null,
+   "nombre": "Pagos efectuados",
+   "responsable": "Tesorería",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FN-05",
+  "datos": {
+   "grupo": "Financieros",
+   "id": "FN-05",
+   "meta": null,
+   "nombre": "Variación presupuestaria",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ },
+ {
+  "id": "FN-06",
+  "datos": {
+   "grupo": "Financieros",
+   "id": "FN-06",
+   "meta": null,
+   "nombre": "Flujo de caja disponible",
+   "responsable": "Tesorería",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FN-07",
+  "datos": {
+   "grupo": "Financieros",
+   "id": "FN-07",
+   "meta": null,
+   "nombre": "Proyección de caja a 90 días",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FN-08",
+  "datos": {
+   "grupo": "Financieros",
+   "id": "FN-08",
+   "meta": null,
+   "nombre": "Obligaciones vencidas",
+   "responsable": "Finanzas",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "FN-09",
+  "datos": {
+   "grupo": "Financieros",
+   "id": "FN-09",
+   "meta": null,
+   "nombre": "Coste estimado para completar",
+   "responsable": "Finanzas / PMO",
+   "semaforo": "Gris",
+   "unidad": "USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-01",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-01",
+   "meta": null,
+   "nombre": "Personal directo contratado",
+   "responsable": "Talento",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-02",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-02",
+   "meta": null,
+   "nombre": "Empleo local directo",
+   "responsable": "Talento",
+   "semaforo": "Gris",
+   "unidad": "Número / %",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-03",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-03",
+   "meta": null,
+   "nombre": "Personal de contratistas",
+   "responsable": "Contratos",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-04",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-04",
+   "meta": null,
+   "nombre": "Horas de capacitación",
+   "responsable": "Talento",
+   "semaforo": "Gris",
+   "unidad": "Horas",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-05",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-05",
+   "meta": null,
+   "nombre": "Participantes en capacitación",
+   "responsable": "Talento",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-06",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-06",
+   "meta": null,
+   "nombre": "Proveedores locales precalificados",
+   "responsable": "Adquisiciones",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-07",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-07",
+   "meta": null,
+   "nombre": "Contratos adjudicados a proveedores locales",
+   "responsable": "Adquisiciones",
+   "semaforo": "Gris",
+   "unidad": "Número / USD",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-08",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-08",
+   "meta": null,
+   "nombre": "Accidentes laborales registrables",
+   "responsable": "SST",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-09",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-09",
+   "meta": null,
+   "nombre": "Incidentes de seguridad",
+   "responsable": "SST",
+   "semaforo": "Gris",
+   "unidad": "Número",
+   "valor": null
+  }
+ },
+ {
+  "id": "RH-10",
+  "datos": {
+   "grupo": "Talento, seguridad y comunidad",
+   "id": "RH-10",
+   "meta": null,
+   "nombre": "Reclamaciones sociales atendidas",
+   "responsable": "Comunidad",
+   "semaforo": "Gris",
+   "unidad": "%",
+   "valor": null
+  }
+ }
+]

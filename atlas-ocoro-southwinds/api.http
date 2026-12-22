@@ -1,0 +1,35 @@
+### Atlas Ocoro · pruebas rápidas de la API (extensión REST Client de VS Code)
+@base = http://localhost:3000/api
+
+### Salud
+GET {{base}}/salud
+
+### Ingresar como administrador
+# @name login
+POST {{base}}/auth/ingresar
+Content-Type: application/json
+
+{ "email": "admin@atlasocoro.com", "password": "Atlas2026" }
+
+### Mi perfil y permisos
+GET {{base}}/auth/yo
+Authorization: Bearer {{login.response.body.token}}
+
+### Partidas del POA
+GET {{base}}/db/poa_partidas
+Authorization: Bearer {{login.response.body.token}}
+
+### Registrar un compromiso
+PUT {{base}}/db/poa_mov/MV-ejemplo
+Authorization: Bearer {{login.response.body.token}}
+Content-Type: application/json
+
+{ "partida": "SW-01-001", "tipo": "comp", "monto": 5000, "fecha": "2027-01-15", "doc": "OC-001" }
+
+### Unidades de Paraíso Escondido
+GET {{base}}/comercial/sart/unidades
+Authorization: Bearer {{login.response.body.token}}
+
+### Usuarios (solo Administrador general)
+GET {{base}}/usuarios
+Authorization: Bearer {{login.response.body.token}}

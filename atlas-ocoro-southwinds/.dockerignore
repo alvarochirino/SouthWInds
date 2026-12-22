@@ -1,0 +1,13 @@
+**/node_modules
+backend/almacenamiento/*
+frontend/dist
+.env
+.env.*
+!.env.example
+.git
+.vscode
+docs
+herramientas
+movil
+api.http
+*.log

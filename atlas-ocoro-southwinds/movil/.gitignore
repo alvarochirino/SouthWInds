@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.env
+*.log
+# Builds nativos generados por `expo prebuild` (se regeneran)
+android/
+ios/

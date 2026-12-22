@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#001F4D">
+<meta name="description" content="Plataforma Atlas Ocoro · Southwinds Integrated Development: comercialización, obra, análisis urbano, servicios, POA y respaldos climáticos.">
+<title>Atlas Ocoro Plataforma</title>
+<link rel="icon" type="image/png" href="assets/img/icono-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/img/icono-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Montserrat:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<!-- Estilos: mismo orden y contenido que el prototipo (ver styles/README.md) -->
+<link rel="stylesheet" href="styles/_runtime-base.css">
+<link rel="stylesheet" href="styles/00-tokens-tema.css">
+<link rel="stylesheet" href="styles/01-base-componentes.css">
+<link rel="stylesheet" href="styles/02-login.css">
+<link rel="stylesheet" href="styles/03-shell.css">
+<link rel="stylesheet" href="styles/04-imagenes.css">
+<link rel="stylesheet" href="styles/05-plano-lotes.css">
+<link rel="stylesheet" href="styles/06-calendario.css">
+<link rel="stylesheet" href="styles/07-stepper-obras.css">
+<link rel="stylesheet" href="styles/08-medidores.css">
+<link rel="stylesheet" href="styles/09-modal-toast.css">
+<link rel="stylesheet" href="styles/10-linea-grafica-southwinds.css">
+<link rel="stylesheet" href="styles/11-login-southwinds.css">
+<link rel="stylesheet" href="styles/12-portal.css">
+<link rel="stylesheet" href="styles/13-modulos-integrados.css">
+<link rel="stylesheet" href="styles/14-plano-georreferenciado.css">
+<link rel="stylesheet" href="styles/15-responsivo-y-formularios.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="login" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+  <div class="art" id="loginArt">
+    <div class="tex" aria-hidden="true"></div>
+    <div class="cap">
+      <div class="eyebrow">Sarteneja · Distrito de Corozal · Belize</div>
+      <h1 id="loginTitle" style="margin:0"><img class="swl" src="assets/img/logo-southwinds.png" alt="Southwinds"></h1>
+      <p class="tag">Where luxury begins</p>
+      <p>Comercialización, seguimiento de obra, análisis urbano, servicios y respaldos climáticos del desarrollo integrado Southwinds, Verobel y BENEHOR en una sola plataforma.</p>
+      <div class="lfacts" aria-label="Cifras del programa">
+        <div>US$1,2 mil M<small>programa de inversión</small></div>
+        <div>8 + reserva<small>distritos del plan maestro</small></div>
+        <div>1.500<small>llaves hoteleras (tope)</small></div>
+        <div>2.500<small>empleos permanentes</small></div>
+      </div>
+      <span class="lnote">Cifras de planificación del informe integrado de septiembre de 2026 · no son compromisos</span>
+    </div>
+  </div>
+  <div class="form">
+    <div class="lhead">
+      <div class="eyebrow">Plataforma Atlas Ocoro</div>
+      <h2>Acceso a la plataforma</h2>
+      <p>Elija su perfil para ver a qué módulos accede y luego ingrese.</p>
+    </div>
+    <div class="ptiles" id="demoUsers" role="group" aria-label="Perfiles de acceso"></div>
+    <form id="loginForm" novalidate>
+      <label class="field">Correo electrónico<input id="lEmail" type="email" autocomplete="username" required></label>
+      <label class="field">Contraseña<input id="lPass" type="password" autocomplete="current-password" required></label>
+      <div class="err" id="lErr" role="alert"></div>
+      <button class="btn primary" type="submit" id="lGo">Ingresar</button>
+    </form>
+    <div class="lfoot">
+      <span><b>Plataforma Atlas Ocoro</b> · OCORO Software S.R.L. · Estructuración técnica ARQPLAN Internacional</span>
+      <span id="loginNota">Autenticación de demostración: al elegir un perfil se completan sus credenciales de prueba.</span>
+    </div>
+  </div>
+</div>
+
+<!-- APP -->
+<div class="app" id="app" hidden>
+  <aside id="rail">
+    <div class="brand">
+      <div style="display:flex;flex-direction:column;gap:6px"><img src="assets/img/logo-southwinds.png" alt="Southwinds"><small>Plataforma Atlas Ocoro</small></div>
+      <button id="navToggle" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+    </div>
+    <nav id="nav" aria-label="Módulos"></nav>
+    <div class="railfoot"><b>OCORO Software S.R.L.</b>Estructuración técnica<br>ARQPLAN Internacional</div>
+  </aside>
+  <div style="min-width:0;display:flex;flex-direction:column">
+    <div class="topbar">
+      <div class="ctx"><div class="proj" id="projBox"></div><div id="distBox" style="display:flex;gap:6px;align-items:center"></div></div>
+      <div class="gsearch" id="gsearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gq" type="search" placeholder="Buscar módulo, obra, lote, distrito o indicador" aria-label="Búsqueda global" autocomplete="off"><div class="gres" id="gres" hidden></div></div>
+      <div class="user" id="userBox"></div>
+    </div>
+    <div class="demoband" id="demoband"><b>Datos de demostración.</b><span>Al 29-09-2026 Southwinds está en preinversión: el avance de obra, ventas y operación son ilustrativos.</span><button type="button" id="demoX">Ocultar</button></div>
+    <main id="main"></main>
+  </div>
+</div>
+
+<div class="modal" id="modal" hidden><div class="panel" id="modalBody"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+
+<!-- Plataforma: configuración, cliente API, autenticación y adaptador de ejecución -->
+<script src="js/platform/config.js"></script>
+<script src="js/platform/api.js"></script>
+<script src="js/platform/perfiles-demo.js"></script>
+<script src="js/platform/auth.js"></script>
+<script src="js/platform/runtime.js"></script>
+<!-- Arranque: datos + módulos de la aplicación (js/app/orden-de-carga.json) -->
+<script src="js/boot.js"></script>
+</body>
+</html>

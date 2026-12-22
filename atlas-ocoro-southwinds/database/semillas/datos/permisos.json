@@ -1,0 +1,21 @@
+{
+  "_nota": "Permisos por colección (lectura/escritura) y capacidades globales por rol. Editar aquí y ejecutar `npm run db:sembrar`.",
+  "colecciones": {
+    "imagenes":        { "lectura": ["admin","operativo","tecnico","inversor","prop"], "escritura": ["admin"] },
+    "modulos":         { "lectura": ["admin","operativo","tecnico","inversor"],        "escritura": ["admin","operativo"] },
+    "evidencias":      { "lectura": ["admin","operativo","inversor"],                  "escritura": ["admin","operativo"] },
+    "poa_partidas":    { "lectura": ["admin","operativo","inversor"],                  "escritura": ["admin","operativo"] },
+    "poa_mov":         { "lectura": ["admin","operativo","inversor"],                  "escritura": ["admin","operativo"] },
+    "poa_indicadores": { "lectura": ["admin","operativo","inversor"],                  "escritura": ["admin","operativo"] },
+    "poa_hitos":       { "lectura": ["admin","operativo","inversor"],                  "escritura": ["admin","operativo"] },
+    "poa_riesgos":     { "lectura": ["admin","operativo","inversor"],                  "escritura": ["admin","operativo"] },
+    "poa_permisos":    { "lectura": ["admin","operativo","inversor"],                  "escritura": ["admin","operativo"] }
+  },
+  "capacidades": {
+    "admin":     ["archivos","usuarios","conjuntos_datos","auditoria"],
+    "operativo": ["archivos"],
+    "tecnico":   [],
+    "inversor":  [],
+    "prop":      []
+  }
+}

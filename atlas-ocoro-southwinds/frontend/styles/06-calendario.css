@@ -1,0 +1,15 @@
+/* ===== Stepper (módulo de obras) ===== */
+.stepper{display:flex;gap:2px;flex-wrap:wrap}
+.stepper span{font:500 11px var(--f-mono);padding:3px 7px;background:var(--sunken);color:var(--muted);border-radius:3px}
+.stepper span.c{background:var(--ok);color:#fff} .stepper span.e{background:var(--info);color:#fff}
+.obra{border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
+.obra-h{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:12px 14px;cursor:pointer;align-items:center}
+.obra-h:hover{background:var(--sunken)}
+.obra-h:focus-visible{outline:2px solid var(--sea)}
+.obra-b{padding:12px 14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.docs{display:grid;gap:6px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.doc{display:flex;gap:8px;align-items:center;font-size:13px;padding:6px 9px;border:1px solid var(--line);border-radius:6px}
+.doc.ok{background:color-mix(in srgb,var(--ok) 12%,transparent);border-color:transparent}
+.doc input{width:auto;accent-color:var(--ok)}
+.coord td.cell select{width:auto;font-size:12px;padding:3px 6px}
+

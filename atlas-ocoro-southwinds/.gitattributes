@@ -1,0 +1,5 @@
+# Los scripts de shell deben conservar finales de línea LF (el contenedor Alpine no ejecuta CRLF)
+*.sh text eol=lf
+Dockerfile text eol=lf
+* text=auto
+*.png binary

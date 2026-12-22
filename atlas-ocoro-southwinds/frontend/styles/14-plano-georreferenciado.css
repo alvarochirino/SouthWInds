@@ -1,0 +1,19 @@
+/* ===== Plano georreferenciado ===== */
+.geotools{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;margin-bottom:8px;flex-wrap:wrap}
+.geoly{gap:4px}.geoly button{padding:4px 8px;font-size:11px;font-weight:600}
+.geoly button[aria-pressed="false"]{opacity:.5;background:var(--surface);border-color:var(--line)}
+.geozoom{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);flex:none}
+.geozoom button{all:unset;cursor:pointer;width:32px;height:30px;display:grid;place-items:center;font:600 16px var(--f-body);color:var(--ink);border-left:1px solid var(--line)}
+.geozoom button:first-child{border-left:0}.geozoom button:hover{background:var(--sunken)}.geozoom button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.geowrap{position:relative;background:var(--water);border:1px solid var(--line);border-radius:14px;overflow:hidden;aspect-ratio:13000/8600;touch-action:none}
+.geosvg{display:block;width:100%;height:100%;cursor:grab;user-select:none}.geosvg.grab{cursor:grabbing}
+.geosvg .geodz{fill-opacity:.42;stroke:var(--surface);stroke-width:2;cursor:pointer;transition:fill-opacity .15s}
+.geosvg .geodz:hover{fill-opacity:.6;stroke:var(--ink)}.geosvg .geodz.sel{fill-opacity:.55;stroke:var(--ink);stroke-width:3}
+.geosvg .geodz:focus-visible{outline:none;stroke:var(--gold);stroke-width:3}
+.geosvg .geolab{font:700 calc(var(--u)*13px) var(--f-body);fill:var(--ink);paint-order:stroke;stroke:var(--surface);stroke-width:calc(var(--u)*3px);pointer-events:none}
+.geosvg .gcp{fill:var(--bad);stroke:var(--surface);stroke-width:1;vector-effect:non-scaling-stroke}
+.mapbox:has(.geowrap){background:none;border:0;border-radius:0}
+.geonorth{position:absolute;right:12px;top:10px;width:18px;color:var(--ink)}.geonorth text{font:700 9px var(--f-body);fill:currentColor}
+.geoscale{position:absolute;left:12px;bottom:10px;font:600 10.5px var(--f-body);color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.geoscale i{display:block;height:5px;border:1.5px solid var(--ink);border-top:0}
+.geocrs{position:absolute;right:10px;bottom:8px;font:600 9.5px var(--f-body);letter-spacing:.06em;color:var(--muted);background:color-mix(in srgb,var(--surface) 75%,transparent);padding:2px 6px;border-radius:4px}

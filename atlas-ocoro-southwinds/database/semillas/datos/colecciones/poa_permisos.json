@@ -1,0 +1,134 @@
+[
+ {
+  "id": "PER-01",
+  "datos": {
+   "area": "Corporativa",
+   "autoridad": "Autoridad competente de Belice",
+   "estado": "Pendiente de verificación",
+   "id": "PER-01",
+   "permiso": "Documentación societaria aplicable",
+   "responsable": "Legal"
+  }
+ },
+ {
+  "id": "PER-02",
+  "datos": {
+   "area": "Territorial",
+   "autoridad": "Registro y autoridades competentes",
+   "estado": "Pendiente de verificación",
+   "id": "PER-02",
+   "permiso": "Títulos, cargas y derechos sobre terrenos",
+   "responsable": "Legal"
+  }
+ },
+ {
+  "id": "PER-03",
+  "datos": {
+   "area": "Urbanística",
+   "autoridad": "Autoridad competente",
+   "estado": "Pendiente de verificación",
+   "id": "PER-03",
+   "permiso": "Uso, subdivisión y compatibilidad territorial",
+   "responsable": "Legal / Desarrollo"
+  }
+ },
+ {
+  "id": "PER-04",
+  "datos": {
+   "area": "Ambiental",
+   "autoridad": "Autoridad ambiental competente",
+   "estado": "Verificar resolución y alcance",
+   "id": "PER-04",
+   "permiso": "EIA y condiciones",
+   "responsable": "Ambiental / Legal"
+  }
+ },
+ {
+  "id": "PER-05",
+  "datos": {
+   "area": "Construcción",
+   "autoridad": "Autoridad competente",
+   "estado": "Por componente",
+   "id": "PER-05",
+   "permiso": "Autorizaciones de construcción",
+   "responsable": "Ingeniería"
+  }
+ },
+ {
+  "id": "PER-06",
+  "datos": {
+   "area": "Agua",
+   "autoridad": "Autoridad competente",
+   "estado": "Pendiente",
+   "id": "PER-06",
+   "permiso": "Captación y aprovechamiento",
+   "responsable": "Ingeniería"
+  }
+ },
+ {
+  "id": "PER-07",
+  "datos": {
+   "area": "Saneamiento",
+   "autoridad": "Autoridad competente",
+   "estado": "Pendiente",
+   "id": "PER-07",
+   "permiso": "Tratamiento y descarga",
+   "responsable": "Ingeniería / Ambiental"
+  }
+ },
+ {
+  "id": "PER-08",
+  "datos": {
+   "area": "Energía",
+   "autoridad": "Autoridad competente",
+   "estado": "Pendiente",
+   "id": "PER-08",
+   "permiso": "Generación y conexión solar",
+   "responsable": "Energía"
+  }
+ },
+ {
+  "id": "PER-09",
+  "datos": {
+   "area": "Hotelera",
+   "autoridad": "Autoridad competente",
+   "estado": "Pendiente",
+   "id": "PER-09",
+   "permiso": "Licencias de operación",
+   "responsable": "Operaciones"
+  }
+ },
+ {
+  "id": "PER-10",
+  "datos": {
+   "area": "Laboral",
+   "autoridad": "Autoridad competente",
+   "estado": "Pendiente",
+   "id": "PER-10",
+   "permiso": "Registros y autorizaciones aplicables",
+   "responsable": "Talento / Legal"
+  }
+ },
+ {
+  "id": "PER-11",
+  "datos": {
+   "area": "Fiscal",
+   "autoridad": "Autoridad competente",
+   "estado": "Pendiente",
+   "id": "PER-11",
+   "permiso": "Registros e incentivos aplicables",
+   "responsable": "Finanzas / Legal"
+  }
+ },
+ {
+  "id": "PER-12",
+  "datos": {
+   "area": "Marina y costa",
+   "autoridad": "Autoridad competente",
+   "estado": "Según alcance",
+   "id": "PER-12",
+   "permiso": "Autorizaciones aplicables a obras costeras o marinas",
+   "responsable": "Ingeniería / Legal"
+  }
+ }
+]

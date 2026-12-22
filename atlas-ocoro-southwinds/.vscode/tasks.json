@@ -1,0 +1,11 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Base de datos: levantar (Docker)", "type": "shell", "command": "docker compose up -d db", "problemMatcher": [] },
+    { "label": "Base de datos: migrar", "type": "shell", "command": "npm run db:migrar", "problemMatcher": [] },
+    { "label": "Base de datos: sembrar datos de demostración", "type": "shell", "command": "npm run db:sembrar", "problemMatcher": [] },
+    { "label": "Base de datos: reiniciar (borra todo)", "type": "shell", "command": "npm run db:reiniciar", "problemMatcher": [] },
+    { "label": "Frontend: empaquetar dist/app.js", "type": "shell", "command": "npm run build", "problemMatcher": [] },
+    { "label": "Pruebas", "type": "shell", "command": "npm test", "group": "test", "problemMatcher": [] }
+  ]
+}

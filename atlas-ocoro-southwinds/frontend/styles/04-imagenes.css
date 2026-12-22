@@ -1,0 +1,20 @@
+/* ===== Plano ===== */
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{all:unset;cursor:pointer;font:500 12px var(--f-body);padding:6px 10px;border-radius:99px;border:1px solid var(--line);display:inline-flex;gap:6px;align-items:center;background:var(--surface)}
+.chip[aria-pressed="false"]{opacity:.45}
+.chip i{width:9px;height:9px;border-radius:2px}
+.chip:focus-visible{outline:2px solid var(--sea)}
+.svgbox{overflow-x:auto;background:var(--sunken);border-radius:10px;border:1px solid var(--line)}
+#plano{display:block;width:100%;min-width:620px;height:auto}
+#plano .lot{cursor:pointer;stroke:var(--surface);stroke-width:1.5}
+#plano .lot:hover{stroke:var(--ink)}
+#plano .lot.sel{stroke:var(--sun);stroke-width:3}
+#plano .lot.dim{opacity:.18}
+#plano text{fill:var(--muted);font:500 10px var(--f-mono)}
+#plano .lotnum{fill:#fff;font:500 9px var(--f-mono);pointer-events:none}
+#plano .mzlbl{fill:var(--ink);font:700 12px var(--f-display);letter-spacing:.06em}
+.mapwrap{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
+dl.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:10px 0;font-size:13px}
+dl.kv dt{color:var(--muted)} dl.kv dd{margin:0;text-align:right}
+.cuota{font:800 26px var(--f-display);color:var(--sea)}
+
