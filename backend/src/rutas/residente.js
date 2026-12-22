@@ -19,6 +19,7 @@ import { requiereSesion } from '../middleware/autenticacion.js';
 import { accesoModulo, resumenPermisos } from '../servicios/permisos.js';
 import { auditar } from '../servicios/auditoria.js';
 import { registrarArchivo, abrir, borrar } from '../servicios/almacenamiento.js';
+import { avisarGestion } from '../servicios/push.js';
 import { ErrorApi, prohibido, invalido, noEncontrado, conflicto, reglaNegocio } from '../servicios/errores.js';
 import { MODELOS, PERIODO_CONSUMOS, FACTOR_CO2_KG_KWH, r2, resumenPlan, reciboCuota, tienePlan, planDe, liquidacionAlquiler } from '../servicios/cuenta-propietario.js';
 
@@ -228,6 +229,7 @@ residente.post('/pagos', modulo('cuenta', true),
           despues: { tipo, cuotas: desde ? [desde, hasta] : null, cargos: ids, monto, medio, referencia, fecha_pago: fecha, comprobante_sha256: archivo.sha256 }, ip: req.ip });
         return p;
       });
+      void avisarGestion(proyecto, { tipo: 'pago_declarado', titulo: 'Pago declarado', cuerpo: `${unidad} · ${req.usuario.nombre} · US$ ${Number(pago.monto).toFixed(2)}`, autor: req.usuario.email, datos: { pagoId: Number(pago.id) } });
       res.status(201).json(pagoPublico(pago));
     } catch (e) {
       if (archivo) await borrar(archivo.id).catch(() => {});   // la transacción se deshizo: no dejar el archivo suelto
@@ -303,6 +305,7 @@ residente.post('/solicitudes', modulo('servicios', true), async (req, res) => {
       despues: { servicio: cat.concepto, cantidad, periodo: cat.periodo, total, fecha_inicio: fecha, cargo: cargoId }, ip: req.ip });
     return y;
   });
+  void avisarGestion(proyecto, { tipo: 'solicitud_nueva', titulo: 'Nueva solicitud de servicio', cuerpo: `${unidad} · ${sol.servicio}`, autor: req.usuario.email });
   res.status(201).json(solicitudPublica(sol));
 });
 
@@ -329,6 +332,7 @@ residente.post('/solicitudes/:id/cancelar', modulo('servicios', true), async (re
     if (s.estado !== 'Solicitada') throw reglaNegocio(`La solicitud está «${s.estado}»: ya no se puede cancelar desde la app. Contacte a la administración.`);
     return cancelarSolicitud(db, s, { usuario: req.usuario.email, ip: req.ip });
   });
+  void avisarGestion(proyecto, { tipo: 'solicitud_cancelada', titulo: 'Solicitud cancelada por el propietario', cuerpo: `${unidad} · ${y.servicio}`, autor: req.usuario.email });
   res.json(solicitudPublica(y));
 });
 

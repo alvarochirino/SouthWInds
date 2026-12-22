@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import type { ExpoConfig } from 'expo/config';
 
 /**
@@ -5,10 +6,14 @@ import type { ExpoConfig } from 'expo/config';
  *  EXPO_PUBLIC_API_URL  URL de la API con /api al final (ej. https://atlas.up.railway.app/api).
  *                       En los builds la fija el perfil de eas.json; en desarrollo, el archivo .env.
  *  EAS_PROJECT_ID       Identificador del proyecto en expo.dev (lo da `eas init`). Sin él no hay notificaciones push.
+ *  GOOGLE_SERVICES_JSON Ruta de google-services.json de Firebase (Android). En EAS se carga como variable de tipo
+ *                       archivo; en local basta dejar el archivo en movil/google-services.json (no se sube a git).
  * Guía: movil/README.md.
  */
 const EAS_PROJECT_ID = process.env.EAS_PROJECT_ID ?? '';
 const NAVY = '#002E6D';
+// Firebase Cloud Messaging (Android): sin este archivo el build funciona pero Android no recibe notificaciones.
+const GOOGLE_SERVICES = process.env.GOOGLE_SERVICES_JSON ?? (fs.existsSync('./google-services.json') ? './google-services.json' : undefined);
 
 const config: ExpoConfig = {
   name: 'Southwinds Residentes',
@@ -33,8 +38,7 @@ const config: ExpoConfig = {
     adaptiveIcon: { foregroundImage: './assets/adaptive-icon.png', backgroundColor: NAVY },
     permissions: ['CAMERA', 'POST_NOTIFICATIONS'],
     versionCode: 1,
-    // Para notificaciones en Android: agregar google-services.json de Firebase (ver README) y descomentar.
-    // googleServicesFile: './google-services.json',
+    ...(GOOGLE_SERVICES ? { googleServicesFile: GOOGLE_SERVICES } : {}),
   },
   web: { bundler: 'metro', favicon: './assets/icon.png' },
   plugins: [

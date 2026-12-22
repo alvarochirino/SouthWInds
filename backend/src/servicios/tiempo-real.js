@@ -37,12 +37,32 @@ export function detenerTiempoReal() {
   if (oyente) { try { oyente.release(); } catch (_) {} oyente = null; }
 }
 
-function difundirLocal(coleccion) {
-  for (const res of suscriptores.get(coleccion) || []) res.write(`event: cambio\ndata: ${JSON.stringify({ coleccion })}\n\n`);
+function difundirLocal(carga) {
+  // Eventos de negocio: {"canal":"…","evento":{…}} → «event: aviso» a quienes escuchan ese canal
+  if (carga && carga[0] === '{') {
+    let m; try { m = JSON.parse(carga); } catch (_) { return; }
+    for (const res of suscriptores.get('evt:' + m.canal) || []) res.write(`event: aviso\ndata: ${JSON.stringify(m.evento)}\n\n`);
+    return;
+  }
+  // Cambios de colecciones (nombre de la colección)
+  for (const res of suscriptores.get(carga) || []) res.write(`event: cambio\ndata: ${JSON.stringify({ coleccion: carga })}\n\n`);
 }
 
 export async function notificarCambio(cliente, coleccion) {
   await (cliente || pool).query('SELECT pg_notify($1, $2)', [CANAL, coleccion]);
+}
+
+/* Eventos de negocio entre la app y la web (ver rutas/eventos.js). Canales:
+ *   usuario:<id>          lo que le pasa a un usuario (pago validado, solicitud programada, nuevo cargo…)
+ *   propietarios:<proy>   avisos de la administración a los propietarios de un desarrollo
+ *   gestion               lo que hacen los propietarios y otros miembros del equipo (pago declarado, solicitud…)
+ * Nunca hace fallar la operación que lo dispara. */
+export async function emitirEvento(canal, evento) {
+  try {
+    const carga = JSON.stringify({ canal, evento: { ...evento, en: new Date().toISOString() } });
+    if (carga.length > 7500) return;   // límite de pg_notify
+    await pool.query('SELECT pg_notify($1, $2)', [CANAL, carga]);
+  } catch (e) { console.warn('[eventos]', e.message); }
 }
 
 export function suscribir(colecciones, req, res) {

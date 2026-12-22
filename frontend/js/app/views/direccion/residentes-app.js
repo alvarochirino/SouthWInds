@@ -2,7 +2,7 @@
 // Lo que los propietarios envían desde la app móvil (carpeta movil/): pagos declarados con comprobante,
 // solicitudes de servicios y avisos. Usa /api/gestion-residentes (módulo «residentes»).
 // Validar o rechazar pagos exige además el módulo Contabilidad con edición (Administrador general).
-const RES={resumen:null,pagos:null,solicitudes:null,avisos:null};
+const RES={resumen:null,pagos:null,solicitudes:null,avisos:null,push:null};
 const resApi=()=>window.ATLAS_RUNTIME_MODO==='api'&&window.ATLAS_API;
 const resProy=()=>(typeof D!=='undefined'&&D.p&&D.p.id)||'sart';
 const RES_EST={'En revisión':'var(--warn)','Validado':'var(--ok)','Rechazado':'var(--bad)','Solicitada':'var(--warn)','Programada':'var(--info)','Completada':'var(--ok)','Cancelada':'var(--muted)'};
@@ -14,7 +14,7 @@ MOD_INFO.residentes={d:'Pagos declarados por los propietarios desde la app móvi
 
 VIEWS.residentes=()=>{const t=S.sub.res||'pagos';
   return `${head('Dirección · propietarios','App de residentes',resApi()&&t==='avisos'&&canW()?'<button class="btn primary" id="rNuevoAviso" type="button">Nuevo aviso</button>':'')}
-  ${subtabs('res',[['pagos','Pagos declarados'],['solicitudes','Solicitudes de servicio'],['avisos','Avisos']])}
+  ${subtabs('res',[['pagos','Pagos declarados'],['solicitudes','Solicitudes de servicio'],['avisos','Avisos'],['push','Notificaciones']])}
   <div id="resBody">${resApi()?'<p class="muted small">Cargando…</p>':`<div class="alert info"><div><b>Requiere el servidor.</b> La atención de la app de residentes funciona con la API y la base PostgreSQL. En modo estático no hay pagos, solicitudes ni avisos que mostrar.</div></div>`}</div>`};
 
 AFTER.residentes=async()=>{if(!resApi())return;const t=S.sub.res||'pagos';const B=$('#resBody');const p=encodeURIComponent(resProy());
@@ -22,12 +22,13 @@ AFTER.residentes=async()=>{if(!resApi())return;const t=S.sub.res||'pagos';const 
     RES.resumen=await ATLAS_API.get('/gestion-residentes/resumen?proyecto='+p);
     if(t==='pagos'){RES.pagos=(await ATLAS_API.get('/gestion-residentes/pagos?proyecto='+p)).pagos;B.innerHTML=resKpis()+resPagos()}
     else if(t==='solicitudes'){RES.solicitudes=(await ATLAS_API.get('/gestion-residentes/solicitudes?proyecto='+p)).solicitudes;B.innerHTML=resKpis()+resSolicitudes()}
+    else if(t==='push'){RES.push=await ATLAS_API.get('/gestion-residentes/push?proyecto='+p);B.innerHTML=resKpis()+resPush()}
     else{RES.avisos=(await ATLAS_API.get('/gestion-residentes/avisos?proyecto='+p)).avisos;B.innerHTML=resKpis()+resAvisos()}
   }catch(e){B.innerHTML=`<div class="alert bad"><div><b>No se pudo cargar.</b> ${esc(e.message)}</div></div>`;return}
   const n=$('#rNuevoAviso');if(n)n.onclick=resNuevoAviso;
   B.onclick=e=>{const b=e.target.closest('[data-ract]');if(!b)return;const id=+b.dataset.id;const a=b.dataset.ract;
     if(a==='comp')resVerComprobante(id);else if(a==='validar')resValidar(id);else if(a==='rechazar')resRechazar(id);
-    else if(a==='estado')resEstadoSolicitud(id,b.dataset.estado);else if(a==='retirar')resRetirar(id)}};
+    else if(a==='estado')resEstadoSolicitud(id,b.dataset.estado);else if(a==='retirar')resRetirar(id);else if(a==='prueba')resPrueba(b.dataset.usuario||null)}};
 
 function resKpis(){const r=RES.resumen||{};
   return kpis([['Pagos por revisar',String(r.pagosEnRevision??'—'),usd(r.montoEnRevision||0,2)+' declarados',r.pagosEnRevision?'var(--warn)':''],
@@ -104,3 +105,24 @@ function resNuevoAviso(){
 
 async function resRetirar(id){if(!confirm('¿Retirar el aviso? Dejará de verse en la app.'))return;
   try{await ATLAS_API.post('/gestion-residentes/avisos/'+id+'/retirar',{});toast('Aviso retirado');go('residentes')}catch(e){toast(e.message)}}
+
+// ---------- Notificaciones push ----------
+// Estado del envío (Expo Push → Firebase FCM en Android, APNs en iPhone) y teléfonos registrados.
+// «Enviar prueba» manda una notificación real; el recibo de entrega llega al minuto.
+const PUSH_CRED={ok:['Credenciales verificadas','var(--ok)'],error:['Credenciales con error','var(--bad)']};
+function resPush(){const x=RES.push||{};const D_=x.dispositivos||[];const cred=PUSH_CRED[x.credenciales]||['Sin envíos verificados todavía','var(--muted)'];
+  const err=x.ultimoError;const w=canW();
+  return `<div class="g2"><div class="panel"><h2>Estado del envío</h2>
+    ${x.habilitado?'':'<div class="alert warn"><div><b>Envío desactivado.</b> El servidor tiene PUSH_HABILITADO=false: los avisos se guardan y se ven en la app, pero no llegan al teléfono.</div></div>'}
+    <dl class="kv"><dt>Servicio</dt><dd>Expo Push → Firebase (Android) · APNs (iPhone)</dd>
+    <dt>Credenciales</dt><dd>${pill(cred[0],cred[1])}</dd>
+    <dt>Token de acceso Expo</dt><dd>${x.tokenExpo?'Configurado':'No (opcional)'}</dd>
+    <dt>Enviados · entregados · fallidos</dt><dd class="num">${x.enviados||0} · ${x.entregados||0} · ${x.fallidos||0}</dd>
+    <dt>Último envío</dt><dd>${x.ultimoEnvio?resFecha(x.ultimoEnvio)+' '+new Date(x.ultimoEnvio).toLocaleTimeString('es',{hour:'2-digit',minute:'2-digit'}):'—'}</dd></dl>
+    ${err?`<div class="alert bad" style="margin-top:10px"><div><b>${esc(err.codigo||'Error')}</b> · ${esc(err.mensaje||'')}</div></div>`:''}
+    <p class="small muted" style="margin-top:10px">Los contadores se reinician cuando se reinicia el servidor.</p>
+    ${w&&x.habilitado&&D_.length?'<button class="btn primary" type="button" data-ract="prueba">Enviar prueba a todos</button>':''}</div>
+    <div class="panel"><h2>Teléfonos registrados</h2>${D_.length?`<div class="tblwrap"><table><thead><tr><th>Propietario</th><th>Unidad</th><th>Equipo</th><th>Registrado</th>${w&&x.habilitado?'<th></th>':''}</tr></thead><tbody>${D_.map(d=>`<tr><td class="wrap">${esc(d.nombre)}<div class="small muted">${esc(d.email)}</div></td><td>${esc(d.unidad||'—')}</td><td>${esc(d.plataforma==='ios'?'iPhone':d.plataforma==='android'?'Android':d.plataforma||'—')}</td><td>${resFecha(d.registrado)}</td>${w&&x.habilitado?`<td><button class="btn ghost" type="button" data-ract="prueba" data-usuario="${esc(d.usuarioId)}">Probar</button></td>`:''}</tr>`).join('')}</tbody></table></div>`:'<p class="muted">Ningún propietario abrió todavía la app con las notificaciones permitidas.</p>'}</div></div>`}
+async function resPrueba(usuario){try{const r=await ATLAS_API.post('/gestion-residentes/push/prueba',{proyecto_id:resProy(),...(usuario?{usuario_id:usuario}:{})});
+  toast(r.dispositivos?`Prueba enviada a ${r.dispositivos} teléfono(s) · aceptada por el servicio: ${r.aceptados}`:'Ese propietario no tiene teléfonos registrados');go('residentes')}
+  catch(e){toast(e.message||'No se pudo enviar la prueba')}}

@@ -5,7 +5,7 @@ import { useRouter } from 'expo-router';
 import { useQueryClient } from '@tanstack/react-query';
 
 /** Pantalla que abre cada notificación (campo data.pantalla que envía backend/src/servicios/push.js). */
-const RUTAS: Record<string, string> = { avisos: '/avisos', pagos: '/pagos', solicitudes: '/servicios' };
+const RUTAS: Record<string, string> = { avisos: '/avisos', pagos: '/pagos', cuenta: '/cuenta', solicitudes: '/servicios' };
 
 /**
  * Con sesión iniciada:

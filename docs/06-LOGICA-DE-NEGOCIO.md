@@ -11,6 +11,11 @@ Las reglas están **en el frontend**, tal como en el prototipo aprobado. Las que
 | Plan de vivienda | Tasa 10 % anual, 120 cuotas, 10 % de inicial, impuestos 3 % prorrateados | `PLAN.vivienda` |
 | Cobrado y saldo por unidad | Contado: precio completo. Crédito: inicial + cuotas pagadas; saldo con `saldoTras` | `core/07-calculos-compartidos.js` (`cobradoDe`, `saldoDe`) |
 | Estados de lote | disponible · reservado · vendido · en mora | `ST` en `data/05-datos-demo-comercial.js`; restricción `CHECK` en `comercial.unidades` |
+| Cobro de cargos | Contabilidad marca los cargos como Pagado con el medio de pago. Si se cobra una cuota de una unidad en mora, la unidad vuelve a «vendido» y suma una cuota pagada. Un cargo declarado por el propietario desde la app no se cobra: se valida en «App de residentes» | `payModal` en `views/finanzas/contabilidad.js` (modo estático); `POST /comercial/:proyecto/cargos/pagos` en `backend/src/rutas/comercial.js` (modo API) |
+| Cambios de estado de una unidad | disponible → reservado o vendido (con comprador y modalidad); reservado → vendido (confirmar) o disponible (liberar); mora → vendido (regularizar). No se libera una unidad con un usuario propietario activo. Si la unidad en mora tiene una cuota pendiente, el cobro se hace en Contabilidad | `drawDet` en `views/comercial/comercializacion.js`; `POST /comercial/:proyecto/unidades/:id/accion` (modo API) |
+| Cargos nuevos | Contabilidad crea cargos (expensas, reparaciones, otros) solo a unidades reservadas o vendidas, de US$0,01 a US$100.000. Quedan Pendiente y el propietario los paga declarándolos o en caja | `nuevoCargoModal` en `views/finanzas/contabilidad.js`; `POST /comercial/:proyecto/cargos` |
+| Acceso del propietario | Un usuario «Propietario» solo se asigna a una unidad reservada o vendida | `validar` en `backend/src/rutas/usuarios.js` |
+| Pago de cuotas por el propietario | Siempre en orden, desde la siguiente impaga. En modo API se declara con comprobante y queda «En revisión» hasta que la administración lo valida | `views/propietario/mi-propiedad.js`; `backend/src/rutas/residente.js` y `gestion-residentes.js` |
 | Precio de lote | superficie × precio por m² del desarrollo (US$30 Paraíso Escondido, US$45 Punta Rucia), +12 % si es esquina, redondeado a US$50 | `seed()` en `data/05-datos-demo-comercial.js` |
 
 ## Alquileres vacacionales

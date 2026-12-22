@@ -4,6 +4,7 @@
  "core/03-ilustraciones-caribe.js",
  "core/04-graficos.js",
  "data/05-datos-demo-comercial.js",
+ "data/06-sincronizacion-api.js",
  "core/06-acceso-y-roles.js",
  "core/07-calculos-compartidos.js",
  "views/direccion/resumen.js",

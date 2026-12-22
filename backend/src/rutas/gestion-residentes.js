@@ -13,7 +13,7 @@ import { q, transaccion } from '../db/pool.js';
 import { requiereSesion } from '../middleware/autenticacion.js';
 import { accesoModulo } from '../servicios/permisos.js';
 import { auditar } from '../servicios/auditoria.js';
-import { avisarUsuario, avisarProyecto, CANALES } from '../servicios/push.js';
+import { avisarUsuario, avisarProyecto, avisarGestion, estadoPush, pruebaPush, CANALES } from '../servicios/push.js';
 import { prohibido, invalido, noEncontrado, conflicto, reglaNegocio } from '../servicios/errores.js';
 import { planDe, tienePlan, r2 } from '../servicios/cuenta-propietario.js';
 import { pagoPublico, enviarComprobante, cancelarSolicitud } from './residente.js';
@@ -107,8 +107,9 @@ gestionResidentes.post('/pagos/:id/validar', exigir('residentes', true), exigir(
       despues: { estado: 'Validado', recibo, monto: Number(x.monto), cuotas: x.tipo === 'cuotas' ? [x.cuota_desde, x.cuota_hasta] : null, cargos: x.cargos }, ip: req.ip });
     return y;
   });
-  void avisarUsuario(pago.usuario_id, { titulo: 'Pago validado', cuerpo: `Su pago de US$ ${r2(pago.monto).toFixed(2)} fue validado. Recibo ${pago.recibo}.`,
+  void avisarUsuario(pago.usuario_id, { tipo: 'pago_validado', titulo: 'Pago validado', cuerpo: `Su pago de US$ ${r2(pago.monto).toFixed(2)} fue validado. Recibo ${pago.recibo}.`,
     canal: CANALES.pagos, pantalla: 'pagos', datos: { pagoId: Number(pago.id) } });
+  void avisarGestion(pago.proyecto_id, { tipo: 'pago_validado', titulo: 'Pago validado', cuerpo: `${pago.unidad_id} · recibo ${pago.recibo}`, autor: req.usuario.email });
   res.json(pagoPublico(pago));
 });
 
@@ -123,8 +124,9 @@ gestionResidentes.post('/pagos/:id/rechazar', exigir('residentes', true), exigir
       despues: { estado: 'Rechazado', motivo }, ip: req.ip });
     return y;
   });
-  void avisarUsuario(pago.usuario_id, { titulo: 'Pago rechazado', cuerpo: `Su pago de US$ ${r2(pago.monto).toFixed(2)} no se pudo validar: ${motivo}`,
+  void avisarUsuario(pago.usuario_id, { tipo: 'pago_rechazado', titulo: 'Pago rechazado', cuerpo: `Su pago de US$ ${r2(pago.monto).toFixed(2)} no se pudo validar: ${motivo}`,
     canal: CANALES.pagos, pantalla: 'pagos', datos: { pagoId: Number(pago.id) } });
+  void avisarGestion(pago.proyecto_id, { tipo: 'pago_rechazado', titulo: 'Pago rechazado', cuerpo: pago.unidad_id, autor: req.usuario.email });
   res.json(pagoPublico(pago));
 });
 
@@ -160,7 +162,8 @@ gestionResidentes.patch('/solicitudes/:id', exigir('residentes', true), async (r
     return z;
   });
   const txt = { Programada: 'quedó programada', Completada: 'se completó', Cancelada: 'fue cancelada por la administración' }[y.estado];
-  if (txt) void avisarUsuario(y.usuario_id, { titulo: 'Servicio ' + y.estado.toLowerCase(), cuerpo: `Su solicitud de ${y.servicio} ${txt}.`,
+  void avisarGestion(y.proyecto_id, { tipo: 'solicitud_actualizada', titulo: 'Solicitud ' + y.estado.toLowerCase(), cuerpo: `${y.unidad_id} · ${y.servicio}`, autor: req.usuario.email });
+  if (txt) void avisarUsuario(y.usuario_id, { tipo: 'solicitud_actualizada', titulo: 'Servicio ' + y.estado.toLowerCase(), cuerpo: `Su solicitud de ${y.servicio} ${txt}.`,
     canal: CANALES.servicios, pantalla: 'solicitudes', datos: { solicitudId: Number(y.id) } });
   res.json({ id: Number(y.id), estado: y.estado });
 });
@@ -185,7 +188,8 @@ gestionResidentes.post('/avisos', exigir('residentes', true), async (req, res) =
   const a = (await q('INSERT INTO residente.avisos(proyecto_id,tipo,titulo,cuerpo,publicado_por) VALUES ($1,$2,$3,$4,$5) RETURNING *',
     [p, tipo, titulo, cuerpo, req.usuario.email])).rows[0];
   await auditar(null, { usuario: req.usuario.email, accion: 'publicar_aviso', entidad: 'residente.avisos', entidadId: String(a.id), despues: { proyecto: p, tipo, titulo }, ip: req.ip });
-  void avisarProyecto(p, { titulo, cuerpo: cuerpo.length > 160 ? cuerpo.slice(0, 157) + '…' : cuerpo, canal: CANALES.avisos, pantalla: 'avisos', datos: { avisoId: Number(a.id) } });
+  void avisarGestion(p, { tipo: 'aviso_publicado', titulo: 'Aviso publicado', cuerpo: titulo, autor: req.usuario.email });
+  void avisarProyecto(p, { tipo: 'aviso_nuevo', titulo, cuerpo: cuerpo.length > 160 ? cuerpo.slice(0, 157) + '…' : cuerpo, canal: CANALES.avisos, pantalla: 'avisos', datos: { avisoId: Number(a.id) } });
   res.status(201).json({ id: Number(a.id) });
 });
 
@@ -194,4 +198,24 @@ gestionResidentes.post('/avisos/:id/retirar', exigir('residentes', true), async 
   if (!a) throw noEncontrado('El aviso no existe o ya fue retirado.');
   await auditar(null, { usuario: req.usuario.email, accion: 'retirar_aviso', entidad: 'residente.avisos', entidadId: String(a.id), antes: { titulo: a.titulo }, ip: req.ip });
   res.status(204).end();
+});
+
+// ---------- Notificaciones push: diagnóstico y prueba ----------
+// Estado del envío (credenciales de Firebase/APNs en EAS, últimos errores) y teléfonos registrados del desarrollo.
+gestionResidentes.get('/push', async (req, res) => {
+  const p = await proyectoDe(req);
+  const r = await q(`SELECT u.id, u.nombre, u.email, u.unidad_id, d.plataforma, d.actualizado_en
+      FROM residente.dispositivos d JOIN seguridad.usuarios u ON u.id=d.usuario_id
+     WHERE u.rol='prop' AND u.activo AND u.proyecto_id=$1 ORDER BY u.unidad_id, d.actualizado_en DESC`, [p]);
+  res.json({ ...estadoPush(), dispositivos: r.rows.map(x => ({ usuarioId: x.id, nombre: x.nombre, email: x.email, unidad: x.unidad_id, plataforma: x.plataforma, registrado: x.actualizado_en })) });
+});
+// Envía una notificación de prueba a un propietario (usuario_id) o a todos los del desarrollo
+gestionResidentes.post('/push/prueba', exigir('residentes', true), async (req, res) => {
+  const p = await proyectoDe(req);
+  const u = req.body?.usuario_id ? String(req.body.usuario_id) : null;
+  const ids = (await q(`SELECT id FROM seguridad.usuarios WHERE rol='prop' AND activo AND proyecto_id=$1 ${u ? 'AND id=$2' : ''}`, u ? [p, u] : [p])).rows.map(x => x.id);
+  if (!ids.length) throw noEncontrado('No hay propietarios activos para avisar.');
+  const r = await pruebaPush(ids);
+  await auditar(null, { usuario: req.usuario.email, accion: 'prueba_push', entidad: 'residente.dispositivos', entidadId: p, despues: r, ip: req.ip });
+  res.json({ ...r, ...estadoPush() });
 });

@@ -20,7 +20,7 @@ No tiene base de datos ni reglas de negocio propias. Habla con la misma API de l
 | CU-08 Cancelar una solicitud | Mis solicitudes | `servicios` (E) | Solo mientras está «Solicitada»; se quita su cargo, salvo que ya esté pagado o en revisión |
 | CU-09 Ver su alquiler vacacional | Mi alquiler | `renta` | Neto = bruto − comisión del canal − gestión 20 % − limpieza US$ 55 por reserva |
 | CU-10 Ver sus consumos | Mis consumos | `consumos` | Energía a US$ 0,28/kWh, agua a US$ 4,50/m³, CO₂ con 0,55 kg/kWh, presión del agua según su manzano |
-| CU-11 Leer los avisos | Avisos | `mi` | Al abrirlos quedan leídos. Llegan también como notificación |
+| CU-11 Leer los avisos | Avisos | `portal` | Al abrirlos quedan leídos. Llegan también como notificación |
 | CU-12 Recibir notificaciones | — | — | Aviso nuevo, pago validado o rechazado, cambio de estado de una solicitud |
 | CU-13 Cambiar su contraseña | Más → Cambiar contraseña | — | 10 o más caracteres, con letras y números; cierra las demás sesiones |
 
@@ -28,7 +28,7 @@ Si un módulo se le quita al rol `prop` desde «Usuarios y permisos», su pesta�
 
 ## Del lado de la administración
 
-En la web, **Dirección → App de residentes** (módulo `residentes`; lo tienen el administrador y el operativo) tiene tres pestañas:
+En la web, **Dirección → App de residentes** (módulo `residentes`; lo tienen el administrador y el operativo) tiene cuatro pestañas:
 
 - **Pagos declarados.** Abrir el comprobante, validar o rechazar con motivo. Validar exige además el módulo `conta` con edición, que hoy solo tiene el administrador.
   - Al validar cuotas, el plan de la unidad avanza y sus cargos «Cuota…» pendientes pasan a Pagado.
@@ -36,6 +36,9 @@ En la web, **Dirección → App de residentes** (módulo `residentes`; lo tienen
   - En ambos casos se emite el recibo `AO-<unidad>-P<id>` y el propietario recibe una notificación.
 - **Solicitudes de servicio.** Solicitada → Programada → Completada, o Cancelada (también quita el cargo).
 - **Avisos.** Publicar (notifica a todos los propietarios del proyecto) o retirar.
+- **Notificaciones.** Estado del envío push (credenciales verificadas con los recibos de Expo, enviados, entregados, fallidos y el último error con su explicación), teléfonos registrados por propietario y el botón **Enviar prueba** (a todos o a uno).
+
+El menú muestra al lado de «App de residentes» un contador con los pagos por revisar más las solicitudes abiertas, que se actualiza solo.
 
 ```
 Propietario (app)                 Servidor                         Administración (web)
@@ -49,6 +52,34 @@ comprobante                  estado «En revisión»        ──►   ve el pa
 Recibe notificación    ◄──   emite el recibo, envía push
 Descarga el recibo
 ```
+
+## La misma cuenta en la web
+
+En modo API, las vistas web del propietario (**Mi propiedad**) y la **Contabilidad** del administrador leen las cifras de la base (`frontend/js/app/data/06-sincronizacion-api.js`). Así, lo que ocurre en la app se ve en la web y viceversa:
+
+- En **Estado de cuenta** de la web, el propietario declara cuotas o cargos con el mismo formulario de comprobante que en la app (`/residente/pagos`). Ve sus pagos «En revisión», validados (con recibo) o rechazados (con motivo).
+- En **Servicios** de la web, las solicitudes son reales (`/residente/solicitudes`) y se pueden cancelar mientras estén «Solicitada».
+- En **Contabilidad**, el libro de cargos es el de la base. «Registrar pago» lo guarda el servidor (`POST /comercial/:proyecto/cargos/pagos`). Un cargo que el propietario ya declaró desde la app aparece «En revisión» y remite a **App de residentes**: no se puede cobrar dos veces.
+- Las cifras se vuelven a consultar al abrir esas vistas, como máximo cada 10 segundos, y después de cada acción.
+
+- En **Contabilidad**, **Nuevo cargo** (expensas, reparaciones, otros servicios) crea el cargo en la base (`POST /comercial/:proyecto/cargos`, numerado C1, C2…). Solo a unidades reservadas o vendidas. El propietario lo ve en su estado de cuenta y recibe la notificación.
+- En **Comercialización**, reservar, vender, confirmar, liberar y regularizar se guardan en la base y quedan auditados (`POST /comercial/:proyecto/unidades/:id/accion`). No se libera una unidad con un usuario propietario activo. Si la unidad en mora tiene una cuota pendiente, «Registrar pago» lleva a Contabilidad para cobrarla allí (emite el recibo y avanza el plan).
+- En **Mi unidad**, el propietario ve los avisos de la administración; al abrirlos quedan leídos también en la app.
+- En **Usuarios y permisos**, un propietario solo se asigna a una unidad reservada o vendida: primero se registra la venta.
+
+Sin servidor (modo estático), la web conserva el comportamiento del prototipo con datos en memoria.
+
+### Tiempo real entre la app y la web
+
+Cada acción de negocio emite un evento (`backend/src/servicios/tiempo-real.js`, PostgreSQL `LISTEN/NOTIFY`, canal `atlas_cambios`):
+
+| Canal | Quién lo escucha | Qué lleva |
+|---|---|---|
+| `usuario:<id>` | El propietario (web) y, por push, su teléfono | Pago validado o rechazado, cobro registrado, cargo nuevo, solicitud programada o completada |
+| `propietarios:<desarrollo>` | Los propietarios del desarrollo | Avisos de la administración |
+| `gestion` | Usuarios con «App de residentes» o «Contabilidad» | Pago declarado, solicitud nueva o cancelada, validaciones, cobros, cargos y cambios de unidades |
+
+La web los recibe por `GET /api/eventos/_stream?token=…` (Server-Sent Events): muestra el mensaje, actualiza el contador del menú y vuelve a leer la vista abierta. No muestra los mensajes de las acciones propias. La app los recibe como notificación push. Funciona con varias instancias del servidor, porque el reparto lo hace PostgreSQL.
 
 ## Cómo se protegen los datos
 
@@ -104,9 +135,11 @@ Del lado del servidor:
 | `backend/src/rutas/residente.js` | API de la app, solo para propietarios |
 | `backend/src/rutas/gestion-residentes.js` | API de la administración |
 | `backend/src/servicios/cuenta-propietario.js` | Plan de pagos, recibos y liquidación de alquiler. Es la misma fórmula del frontend (`core/03`, `core/05`), ahora en el servidor |
-| `backend/src/servicios/push.js` | Envío por el servicio de Expo |
+| `database/migraciones/006_cargos_manuales.sql` | Numeración de los cargos creados desde Contabilidad |
+| `backend/src/servicios/push.js` | Envío por Expo Push (→ Firebase FCM y APNs), recibos de entrega, limpieza de tokens vencidos, diagnóstico |
+| `backend/src/rutas/eventos.js` | Canal de eventos en tiempo real para la web |
 | `frontend/js/app/views/direccion/residentes-app.js` | Pantalla web «App de residentes» |
-| `backend/test/residente.test.js` | 13 pruebas de reglas y permisos |
+| `backend/test/residente.test.js`, `contabilidad.test.js`, `comunicacion.test.js` | Reglas, permisos, eventos y diagnóstico push |
 
 ## Puesta en marcha (desarrollo)
 
@@ -131,11 +164,35 @@ Revisión de tipos: `npm run movil:revisar`. Diagnóstico de Expo: `npm --prefix
 1. Cree una cuenta en [expo.dev](https://expo.dev) e instale EAS: `npm i -g eas-cli`, luego `eas login`.
 2. En `movil/`, ejecute `eas init`. Copie el *projectId* que devuelve en la variable `EAS_PROJECT_ID`, o en `extra.eas.projectId` de `app.config.ts`. Sin él no se generan tokens de notificación.
 3. En `eas.json`, reemplace `https://REEMPLACE-CON-SU-DOMINIO.up.railway.app/api` por la URL pública de la API en Railway, en los tres perfiles.
-4. **Android: notificaciones.** Cree un proyecto en Firebase y agregue una app Android con el paquete `bz.southwinds.residentes`. Descargue `google-services.json` a `movil/` y descomente `googleServicesFile` en `app.config.ts`. Luego suba la clave de cuenta de servicio FCM v1 con `eas credentials`.
-5. **iOS.** Necesita una cuenta de Apple Developer. EAS crea los certificados y la clave de notificaciones (APNs) la primera vez que compila.
+4. **Android: notificaciones con Firebase** (ver la sección siguiente).
+5. **iOS.** Necesita una cuenta de Apple Developer. EAS crea los certificados y la clave de notificaciones (APNs) la primera vez que compila (`eas build -p ios`, responda «sí» a «Generate a new Apple Push Notifications service key»).
 6. Para compilar una versión de prueba instalable, use `npm --prefix movil run build:android` (o `build:ios`). Para las tiendas, use `eas build --profile production` y después `eas submit`.
 
 El identificador de la app es `bz.southwinds.residentes` en las dos plataformas. Si lo cambia, hágalo antes de publicar por primera vez.
+
+## Notificaciones push con Firebase
+
+```
+Servidor (Railway) ──► Expo Push Service ──► Firebase Cloud Messaging (FCM v1) ──► Android
+                                         └─► Apple Push Notification service   ──► iPhone
+```
+
+El servidor no guarda claves de Firebase: envía al servicio de Expo, que entrega con las credenciales cargadas en EAS. A los 60 s lee el **recibo** de cada envío: si Firebase rechaza las credenciales, la pestaña **Notificaciones** lo muestra (`InvalidCredentials`, `MismatchSenderId`…) con la solución. Los tokens de teléfonos desinstalados (`DeviceNotRegistered`) se borran solos. Si Firebase renueva el token del teléfono, la app lo vuelve a registrar.
+
+**Configuración (una sola vez):**
+
+1. En [console.firebase.google.com](https://console.firebase.google.com): **Agregar proyecto** (Analytics no hace falta).
+2. **Agregar app → Android**, paquete `bz.southwinds.residentes`. Descargue **google-services.json**.
+3. Cargue el archivo en EAS como variable de tipo archivo (no se sube a git, `movil/.gitignore` lo excluye):
+   ```bash
+   cd movil
+   eas env:create --name GOOGLE_SERVICES_JSON --type file --value ./google-services.json --visibility secret --environment production --environment preview --environment development
+   ```
+   `app.config.ts` lo toma de esa variable. En local basta dejar el archivo en `movil/google-services.json`.
+4. Firebase → ⚙ **Configuración del proyecto → Cuentas de servicio → Generar nueva clave privada** (JSON de la cuenta de servicio, FCM HTTP v1).
+5. Súbala a EAS: `eas credentials` → Android → production → **Google Service Account → Manage your Google Service Account Key for Push Notifications (FCM V1) → Upload a new service account key**.
+6. Compile (`npm --prefix movil run build:android`), instale la APK, ingrese como propietario y permita las notificaciones.
+7. En la web, **App de residentes → Notificaciones**: el teléfono aparece en la lista; pulse **Probar**. Al minuto «Credenciales» pasa a «verificadas».
 
 ## Variables del servidor
 
@@ -144,11 +201,11 @@ El identificador de la app es `bz.southwinds.residentes` en las dos plataformas.
 | `JWT_EXPIRES_MOVIL` | `30d` | Duración de la sesión de la app |
 | `PUSH_HABILITADO` | `true` | `false` desactiva el envío de notificaciones |
 | `EXPO_ACCESS_TOKEN` | vacío | Solo si activa *Enhanced security for push notifications* en Expo |
+| `PUSH_ESPERA_RECIBOS_MS` | `60000` | Espera antes de consultar los recibos de entrega |
 | `CORS_ORIGENES` | vacío | Orígenes web que pueden llamar a la API. Solo para probar la app en el navegador |
 
 ## Límites conocidos
 
-- **Las vistas web «Mi propiedad» y «Contabilidad» no muestran los pagos validados desde la app.** El frontend web todavía genera sus datos comerciales en el navegador, como el prototipo, y no los lee de `/api/comercial`. Mientras eso no cambie, lo que valida la administración se refleja en la base de datos, en la app y en «App de residentes», pero no en esas dos vistas.
 - **El alquiler y los consumos muestran un mes fijo** (octubre y septiembre de 2026), igual que la web. Cuando existan lecturas reales de medidores y reservas, cambie `PERIODO_ALQUILER` y `PERIODO_CONSUMOS` en `cuenta-propietario.js`, o el cálculo de la ruta.
 - **No hay pago en línea.** Se eligió el pago declarado con comprobante: el propietario paga por su banco y la administración confirma.
 - **Solo en español**, como se definió.

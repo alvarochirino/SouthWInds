@@ -103,7 +103,7 @@ L = lectura · L+E = lectura y escritura · — = sin acceso.
 - `conjuntos_datos`: publicar nuevas versiones de los conjuntos `sw`, `poa`, `geo`.
 
 ### Datos comerciales (`/api/comercial`)
-Cada recurso se entrega solo a los roles que ven algún módulo que lo usa (el Consultor técnico, por ejemplo, no recibe datos comerciales). El propietario solo recibe su unidad, sus cargos y sus reservas, y solo de su desarrollo.
+Cada recurso se entrega solo a los roles que ven algún módulo que lo usa (el Consultor técnico, por ejemplo, no recibe datos comerciales). El propietario solo recibe su unidad, sus cargos y sus reservas, y solo de su desarrollo. Registrar el cobro de un cargo (`POST /api/comercial/:proyecto/cargos/pagos`) exige el módulo Contabilidad con edición, que hoy solo tiene el Administrador general. El propietario no registra cobros: declara sus pagos con comprobante y la administración los valida. Crear cargos (`POST /api/comercial/:proyecto/cargos`) también exige Contabilidad con edición. Cambiar el estado de una unidad (`POST /api/comercial/:proyecto/unidades/:id/accion`) exige Comercialización con edición (solo el Administrador general; el Operativo la ve en lectura, sin botones).
 
 ## Seguridad de la sesión
 
@@ -118,7 +118,7 @@ Cada recurso se entrega solo a los roles que ven algún módulo que lo usa (el C
 
 ## Crear usuarios
 
-**Desde la interfaz (recomendado):** Administrador general → **Usuarios y permisos** → **Nuevo usuario**. Para un propietario, elija el perfil «Propietario» y luego el desarrollo y la unidad. Cada usuario cambia su contraseña desde **Mi cuenta** (clic en su avatar, arriba a la derecha).
+**Desde la interfaz (recomendado):** Administrador general → **Usuarios y permisos** → **Nuevo usuario**. Para un propietario, elija el perfil «Propietario» y luego el desarrollo y la unidad. La unidad debe estar reservada o vendida: registre antes la venta en **Comercialización**. Cada usuario cambia su contraseña desde **Mi cuenta** (clic en su avatar, arriba a la derecha).
 
 **Primer administrador en producción:** variables `ADMIN_EMAIL`, `ADMIN_PASSWORD` y `ADMIN_NOMBRE` antes del primer despliegue (ver [07](07-DESPLIEGUE.md)).
 

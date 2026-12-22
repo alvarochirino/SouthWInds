@@ -14,6 +14,7 @@ import { colecciones } from './rutas/colecciones.js';
 import { archivos, servirBlob } from './rutas/archivos.js';
 import { conjuntos } from './rutas/conjuntos.js';
 import { comercial } from './rutas/comercial.js';
+import { eventos } from './rutas/eventos.js';
 import { usuarios } from './rutas/usuarios.js';
 import { residente } from './rutas/residente.js';
 import { gestionResidentes } from './rutas/gestion-residentes.js';
@@ -63,6 +64,7 @@ export function crearApp() {
   api.use('/archivos', archivos);
   api.use('/datos', conjuntos);
   api.use('/comercial', comercial);
+  api.use('/eventos', eventos);                        // tiempo real de negocio para la web
   api.use('/usuarios', usuarios);
   api.use('/residente', residente);                    // app móvil de propietarios
   api.use('/gestion-residentes', gestionResidentes);   // atención de la app desde la web

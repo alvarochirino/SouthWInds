@@ -40,8 +40,11 @@ async function validar(b, actual) {
   if ('ini' in b && b.ini && !/^[A-Za-zÁÉÍÓÚÑ]{1,3}$/.test(b.ini)) throw invalido('Las iniciales deben ser 1 a 3 letras.');
   if (final.rol === 'prop') {
     if (!final.proyecto_id || !final.unidad_id) throw invalido('Un propietario necesita desarrollo y unidad.');
-    const u = await q('SELECT 1 FROM comercial.unidades WHERE proyecto_id=$1 AND id=$2', [final.proyecto_id, final.unidad_id]);
+    const u = await q('SELECT estado FROM comercial.unidades WHERE proyecto_id=$1 AND id=$2', [final.proyecto_id, final.unidad_id]);
     if (!u.rowCount) throw invalido(`La unidad ${final.unidad_id} no existe en el desarrollo ${final.proyecto_id}.`);
+    // Solo se da acceso a quien compró o reservó: primero se registra la venta en Comercialización
+    const cambiaUnidad = !actual.unidad_id || actual.unidad_id !== final.unidad_id || actual.proyecto_id !== final.proyecto_id;
+    if (cambiaUnidad && u.rows[0].estado === 'disponible') throw invalido(`La unidad ${final.unidad_id} está disponible: registre primero su reserva o venta en Comercialización.`);
   }
 }
 

@@ -24,6 +24,7 @@ const CANALES = [
 ];
 
 let enCurso: Promise<void> | null = null;
+let escucha: Notifications.EventSubscription | null = null;
 
 /** Pide permiso, obtiene el token Expo y lo registra en la API. Se llama al iniciar sesión. */
 export function registrarPush(): Promise<void> {
@@ -50,6 +51,8 @@ async function registrar() {
     await api.registrarDispositivo(token, Platform.OS === 'ios' ? 'ios' : 'android');
     await SecureStore.setItemAsync(CLAVE, token);
     if (anterior && anterior !== token) await api.bajaDispositivo(anterior).catch(() => undefined);
+    // Firebase/APNs pueden renovar el token del teléfono: se vuelve a registrar para no perder avisos
+    escucha ??= Notifications.addPushTokenListener(() => { void registrarPush(); });
   } catch (e) {
     console.warn('[push] No se pudo registrar el teléfono:', (e as Error).message);
   }
@@ -58,6 +61,8 @@ async function registrar() {
 /** Al cerrar sesión: este teléfono deja de recibir los avisos de la cuenta. Se llama ANTES de salir (todavía hay sesión). */
 export async function bajaPush() {
   if (!nativo) return;
+  escucha?.remove();
+  escucha = null;
   const token = await SecureStore.getItemAsync(CLAVE).catch(() => null);
   if (!token) return;
   await api.bajaDispositivo(token).catch(() => undefined);

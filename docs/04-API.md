@@ -61,7 +61,7 @@ Requieren la capacidad `archivos`, salvo `/_blob/:id`.
 | GET | `/datos/:clave/historial` | Versiones anteriores |
 | PUT | `/datos/:clave` | Publica una nueva versión (capacidad `conjuntos_datos`) |
 
-## Comercial (lectura)
+## Comercial
 Cada recurso se entrega solo a los roles que ven algún módulo que lo usa (por ejemplo `cargos` → Resumen, Administración financiera, Contabilidad o Estado de cuenta). El Consultor técnico no recibe datos comerciales (403).
 | Ruta | Descripción |
 |---|---|
@@ -69,6 +69,11 @@ Cada recurso se entrega solo a los roles que ven algún módulo que lo usa (por 
 | `GET /comercial/canales` · `/comercial/servicios` | Catálogos |
 | `GET /comercial/:proyecto/resumen` | Unidades, vendidas, reservadas, en mora, monto comprometido |
 | `GET /comercial/:proyecto/:recurso` | `unidades`, `reservas`, `cargos`, `visitas`, `obras`, `plantas-agua`, `zonas-presion`, `tanques`, `energia-horaria`, `mrv`, `mrv-bitacora` |
+| `POST /comercial/:proyecto/cargos/pagos` | **Contabilidad registra un cobro.** `{ ids, medio }`: de 1 a 50 cargos; medio Wire, Zelle, Stripe, PayPal o Transferencia. Exige el módulo `conta` con E (el propietario recibe 403: declara con comprobante en `/residente/pagos`). Los cargos pasan a Pagado. Si se cobra una cuota de una unidad en mora, la unidad vuelve a «vendido» y suma una cuota pagada. 409 si algún cargo ya está pagado o el propietario lo declaró desde la app y está en revisión. Queda en la auditoría (`registrar_pago`) y avisa al propietario. Responde `{ cargos, unidades }` |
+| `POST /comercial/:proyecto/cargos` | **Contabilidad crea un cargo.** `{ unidad_id, concepto (3–80), monto (0–100.000) }`. Exige `conta` con E. 404 si la unidad no existe; 422 si está disponible o sin propietario. Id `C<n>`, estado Pendiente. Auditoría `crear_cargo`; avisa al propietario (push y web). Responde 201 con el cargo |
+| `POST /comercial/:proyecto/unidades/:id/accion` | **Comercialización.** `{ accion, comprador?, modalidad? }`. Exige `comercial` con E. `reservar` y `vender` (desde disponible; `comprador` 3–120, `modalidad` credito o contado), `confirmar` y `liberar` (desde reservado), `regularizar` (desde mora: vuelve a vendido y suma una cuota). 409 si el estado no lo permite o si se libera una unidad con usuario propietario activo. Auditoría `unidad_<accion>` |
+
+La web en modo API lee `unidades`, `cargos` y `reservas` del desarrollo activo y reemplaza con ellos las cifras de demostración (`frontend/js/app/data/06-sincronizacion-api.js`). Así, Mi propiedad y Contabilidad muestran lo que hay en la base.
 
 ## Usuarios (capacidad `usuarios`; la auditoría pide `auditoria`)
 | Método | Ruta | Descripción |
@@ -102,8 +107,8 @@ Detalle funcional en [09 App móvil de residentes](09-APP-MOVIL-RESIDENTES.md). 
 | GET | `/residente/solicitudes` | `servicios` | Sus solicitudes |
 | POST | `/residente/solicitudes` | `servicios` E | `{ servicio, cantidad, fecha_inicio, nota? }`. Hasta 24 meses o 60 días; inicio entre hoy y un año. Crea el cargo `SV<id>` pendiente |
 | POST | `/residente/solicitudes/:id/cancelar` | `servicios` E | Solo en estado Solicitada; quita su cargo |
-| GET | `/residente/avisos` | `mi` | Avisos vigentes del proyecto, con `leido` |
-| POST | `/residente/avisos/leidos` | `mi` | `{ ids? }`; sin `ids` marca todos |
+| GET | `/residente/avisos` | `portal` | Avisos vigentes del proyecto, con `leido` |
+| POST | `/residente/avisos/leidos` | `portal` | `{ ids? }`; sin `ids` marca todos |
 | POST | `/residente/dispositivos` | — | `{ token, plataforma }`: registra el token Expo del teléfono para las notificaciones |
 | POST | `/residente/dispositivos/baja` | — | `{ token }`: al cerrar sesión |
 
@@ -122,3 +127,10 @@ Para el administrador y el operativo. Las acciones piden el módulo con acceso E
 | GET | `/gestion-residentes/avisos?proyecto=` | Avisos |
 | POST | `/gestion-residentes/avisos` | `{ proyecto_id, tipo, titulo, cuerpo }`; tipo: general, servicio, clima o pagos. Notifica a los propietarios del proyecto |
 | POST | `/gestion-residentes/avisos/:id/retirar` | Deja de mostrarlo |
+| GET | `/gestion-residentes/push?proyecto=` | Diagnóstico: `habilitado`, `tokenExpo`, `enviados`, `entregados`, `fallidos`, `ultimoEnvio`, `ultimoError {codigo, mensaje, en}`, `credenciales` (`ok`, `error` o null) y `dispositivos` (propietario, unidad, plataforma, registrado). Los contadores son del proceso |
+| POST | `/gestion-residentes/push/prueba` | `{ proyecto_id, usuario_id? }`: envía una notificación de prueba a todos los propietarios del desarrollo o a uno. Responde `{ dispositivos, aceptados, … }`. Auditoría `prueba_push` |
+
+## Eventos en tiempo real (`/eventos`)
+| Método | Ruta | Descripción |
+|---|---|---|
+| GET | `/eventos/_stream?token=` | Server-Sent Events, `event: aviso`. Cada `data` es JSON `{ tipo, titulo, cuerpo, pantalla?, autor?, proyecto, en, … }`. El usuario recibe los de su cuenta; el propietario, además, los avisos de su desarrollo; quien tiene `residentes` o `conta`, los del equipo (canal `gestion`). 401 sin sesión |
